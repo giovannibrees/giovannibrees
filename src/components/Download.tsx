@@ -9,7 +9,7 @@ const Download = () => {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center space-y-8">
           <h2 className="text-4xl md:text-5xl font-bold text-white">
-            Ready to Transform Your Product?
+            Ready to Transform Your Idea?
           </h2>
           <p className="text-xl text-white/60 max-w-2xl mx-auto">
             Let's discuss how we can turn your vision into a successful product. Book a strategy session today.

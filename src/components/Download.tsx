@@ -16,7 +16,7 @@ const Download = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button className="px-8 py-6 text-lg glass-effect hover:bg-white/10 flex items-center gap-2">
-              <span>Say hi</span>
+              <span>Let's Work Together</span>
               <ArrowRight className="w-5 h-5" />
             </Button>
           </div>

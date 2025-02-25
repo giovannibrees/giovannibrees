@@ -1,6 +1,6 @@
 
 import { Button } from "@/components/ui/button";
-import { Calendar, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const Download = () => {
   return (
@@ -15,10 +15,6 @@ const Download = () => {
             Let's discuss how we can turn your vision into a successful product. Book a strategy session today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2">
-              <Calendar className="w-5 h-5" />
-              Schedule a Call
-            </Button>
             <Button className="px-8 py-6 text-lg glass-effect hover:bg-white/10 flex items-center gap-2">
               <span>Learn More</span>
               <ArrowRight className="w-5 h-5" />

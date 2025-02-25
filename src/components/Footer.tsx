@@ -1,5 +1,5 @@
 
-import { Github, Twitter, Linkedin } from "lucide-react";
+import { Linkedin } from "lucide-react";
 import { Button } from "./ui/button";
 
 const Footer = () => {
@@ -10,12 +10,6 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           <div className="space-y-4">
             <div className="flex space-x-4">
-              <Button variant="ghost" size="icon" className="hover:bg-white/10">
-                <Twitter className="w-5 h-5" />
-              </Button>
-              <Button variant="ghost" size="icon" className="hover:bg-white/10">
-                <Github className="w-5 h-5" />
-              </Button>
               <Button variant="ghost" size="icon" className="hover:bg-white/10">
                 <Linkedin className="w-5 h-5" />
               </Button>

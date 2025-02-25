@@ -35,10 +35,8 @@ const Footer = () => {
           <div className="space-y-4">
             <h4 className="text-lg font-semibold text-white">Legal</h4>
             <ul className="space-y-2">
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">Terms</a></li>
               <li><a href="#" className="text-white/60 hover:text-white transition-colors">Privacy</a></li>
               <li><a href="#" className="text-white/60 hover:text-white transition-colors">Cookies</a></li>
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">Licenses</a></li>
             </ul>
           </div>
         </div>

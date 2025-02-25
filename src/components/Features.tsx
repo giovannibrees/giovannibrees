@@ -1,22 +1,23 @@
+
 import { Card } from "@/components/ui/card";
-import { Wallet, Shield, CreditCard } from "lucide-react";
+import { Rocket, Target, Lightbulb } from "lucide-react";
 
 const Features = () => {
   const features = [
     {
-      icon: <Wallet className="w-6 h-6 text-white" />,
-      title: "Mobile Banking",
-      description: "Manage your finances on the go with our secure mobile banking platform"
+      icon: <Rocket className="w-6 h-6 text-white" />,
+      title: "Product Strategy",
+      description: "Develop clear, actionable roadmaps that align with your business goals and market opportunities"
     },
     {
-      icon: <Shield className="w-6 h-6 text-white" />,
-      title: "Secure Transactions",
-      description: "Bank-grade security for all your transactions and personal data"
+      icon: <Target className="w-6 h-6 text-white" />,
+      title: "Launch Execution",
+      description: "Execute flawless product launches with proven methodologies and market-tested frameworks"
     },
     {
-      icon: <CreditCard className="w-6 h-6 text-white" />,
-      title: "Digital Cards",
-      description: "Virtual and physical cards with advanced control features"
+      icon: <Lightbulb className="w-6 h-6 text-white" />,
+      title: "Growth Consulting",
+      description: "Scale your product with data-driven strategies and optimize for sustainable growth"
     }
   ];
 
@@ -27,10 +28,10 @@ const Features = () => {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h2 className="text-4xl font-bold text-white">
-              All the experience in the new application
+              Expert Product Leadership
             </h2>
             <p className="text-xl text-white/60">
-              Simple transfers, payments for utilities, functional statements, card settings, for which you used to have to go to the branch online-banking
+              From concept to launch, I bring extensive experience in product development, go-to-market strategy, and startup scaling to help your business succeed.
             </p>
           </div>
           <div className="grid gap-6">

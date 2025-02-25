@@ -1,6 +1,6 @@
 
 import { Button } from "@/components/ui/button";
-import { Download } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const Hero = () => {
   return (
@@ -8,27 +8,27 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="space-y-8">
           <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight">
-            Responsible Banking Made Easier
+            Turning Ideas Into Successful Products
           </h1>
           <p className="text-lg text-white/80 max-w-xl">
-            Financial services, including P2P payments, balance check and top-ups - are now available from any mobile app, including all messaging ones.
+            As a startup founder and product launch specialist, I help entrepreneurs and businesses transform their visions into market-ready solutions.
           </p>
           <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2">
-            <Download className="w-5 h-5" />
-            Download Application
+            <span>Let's Work Together</span>
+            <ArrowRight className="w-5 h-5" />
           </Button>
           <div className="grid grid-cols-3 gap-8 pt-8">
             <div>
-              <div className="text-3xl font-bold text-white">5000+</div>
-              <div className="text-white/60">Active users</div>
+              <div className="text-3xl font-bold text-white">15+</div>
+              <div className="text-white/60">Startups Launched</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-white">30.3k</div>
-              <div className="text-white/60">Download</div>
+              <div className="text-3xl font-bold text-white">$30M+</div>
+              <div className="text-white/60">Revenue Generated</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-white">1200+</div>
-              <div className="text-white/60">Reviews</div>
+              <div className="text-3xl font-bold text-white">8+</div>
+              <div className="text-white/60">Years Experience</div>
             </div>
           </div>
         </div>
@@ -36,7 +36,7 @@ const Hero = () => {
           <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl">
             <img 
               src="/lovable-uploads/7c7f1f79-e483-4138-844d-58abb90cb34f.png"
-              alt="Two people in sunglasses"
+              alt="Giovanni Brees"
               className="w-full h-auto object-cover"
             />
           </div>

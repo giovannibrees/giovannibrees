@@ -4,41 +4,23 @@ import { Button } from "./ui/button";
 
 const Footer = () => {
   return (
-    <footer className="py-20 px-4 bg-background relative overflow-hidden">
+    <footer className="py-12 px-4 bg-background relative overflow-hidden">
       <div className="absolute inset-0 bg-accent/5 backdrop-blur-3xl"></div>
       <div className="max-w-7xl mx-auto relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-          <div className="space-y-4">
-            <div className="flex space-x-4">
-              <Button variant="ghost" size="icon" className="hover:bg-white/10">
-                <Linkedin className="w-5 h-5" />
-              </Button>
-            </div>
+        <div className="flex flex-col items-center space-y-6">
+          <div className="flex items-center space-x-8">
+            <a href="#" className="text-white/60 hover:text-white transition-colors">Privacy</a>
+            <a href="#" className="text-white/60 hover:text-white transition-colors">Cookies</a>
+            <Button variant="ghost" size="icon" className="hover:bg-white/10">
+              <Linkedin className="w-5 h-5" />
+            </Button>
           </div>
           
-          <div className="space-y-4">
-            <h4 className="text-lg font-semibold text-white">Company</h4>
-            <ul className="space-y-2">
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">About</a></li>
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">Careers</a></li>
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">Press</a></li>
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">Blog</a></li>
-            </ul>
+          <div className="pt-6 border-t border-white/10 w-full">
+            <p className="text-center text-white/60">
+              © 2025 Giovanni Brees. All rights reserved.
+            </p>
           </div>
-          
-          <div className="space-y-4">
-            <h4 className="text-lg font-semibold text-white">Legal</h4>
-            <ul className="space-y-2">
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">Privacy</a></li>
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors">Cookies</a></li>
-            </ul>
-          </div>
-        </div>
-        
-        <div className="mt-12 pt-8 border-t border-white/10">
-          <p className="text-center text-white/60">
-            © 2025 Giovanni Brees. All rights reserved.
-          </p>
         </div>
       </div>
     </footer>

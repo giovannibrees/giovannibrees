@@ -11,9 +11,15 @@ const Footer = () => {
           <div className="flex items-center space-x-8">
             <a href="#" className="text-white/60 hover:text-white transition-colors">Privacy</a>
             <a href="#" className="text-white/60 hover:text-white transition-colors">Cookies</a>
-            <Button variant="ghost" size="icon" className="hover:bg-white/10">
-              <Linkedin className="w-5 h-5" />
-            </Button>
+            <a 
+              href="https://www.linkedin.com/in/giovannibrees/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+            >
+              <Button variant="ghost" size="icon" className="hover:bg-white/10">
+                <Linkedin className="w-5 h-5" />
+              </Button>
+            </a>
           </div>
           
           <div className="pt-6 border-t border-white/10 w-full">

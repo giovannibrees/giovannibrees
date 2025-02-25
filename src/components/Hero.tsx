@@ -11,7 +11,7 @@ const Hero = () => {
             Turning Ideas Into Successful Products
           </h1>
           <p className="text-lg text-white/80 max-w-xl">
-            As a founder, product launch-, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.
+            As a founder, product launch expert, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.
           </p>
           <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2">
             <span>Let's Work Together</span>

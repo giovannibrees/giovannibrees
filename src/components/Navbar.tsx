@@ -8,9 +8,6 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <div></div>
         <div className="hidden md:flex items-center space-x-8">
-          <Button variant="outline" className="text-white border-white/20 hover:bg-white/10">
-            Reach Out
-          </Button>
           <Button className="bg-[#F2FF44] text-black hover:bg-[#E2EF34]">
             Sign in
             <LogIn className="w-4 h-4 ml-2" />

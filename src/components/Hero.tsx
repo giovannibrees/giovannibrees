@@ -8,7 +8,7 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="space-y-8">
           <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight">
-            Turning Ideas Into Successful Businesses
+            Turn Ideas Into Profit
           </h1>
           <p className="text-lg text-white/80 max-w-xl">
             As a founder, product launch expert, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.

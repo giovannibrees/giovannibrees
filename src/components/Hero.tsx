@@ -8,7 +8,7 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="space-y-8">
           <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight">
-            Turning Ideas Into Successful Products
+            Turning Ideas Into Successful Businesses
           </h1>
           <p className="text-lg text-white/80 max-w-xl">
             As a founder, product launch expert, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.
@@ -19,15 +19,15 @@ const Hero = () => {
           </Button>
           <div className="grid grid-cols-3 gap-8 pt-8">
             <div>
-              <div className="text-3xl font-bold text-white">15+</div>
-              <div className="text-white/60">Startups Launched</div>
+              <div className="text-3xl font-bold text-white">$1B+</div>
+              <div className="text-white/60">eCommerce Sales</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-white">$30M+</div>
-              <div className="text-white/60">Revenue Generated</div>
+              <div className="text-3xl font-bold text-white">$500M+</div>
+              <div className="text-white/60">Raised in Crowdfunding</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-white">8+</div>
+              <div className="text-3xl font-bold text-white">23+</div>
               <div className="text-white/60">Years Experience</div>
             </div>
           </div>

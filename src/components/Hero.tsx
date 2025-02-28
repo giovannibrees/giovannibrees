@@ -67,7 +67,7 @@ const Hero = () => {
           </footer>
         </article>
         <aside className="relative animate-fade-in flex justify-center items-center" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-3/4 max-w-md mx-auto">
+          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-3/4 md:w-2/3 lg:w-3/5 xl:w-1/2 max-w-md mx-auto">
             <img 
               src="/lovable-uploads/24e117d1-d69a-4745-b616-8c0f9d844a3e.png"
               alt="Giovanni Brees demonstrating product strategy with a space shuttle model against blue bokeh background"

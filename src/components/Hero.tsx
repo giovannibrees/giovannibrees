@@ -53,18 +53,18 @@ const Hero = () => {
             <h3 className="text-xl font-medium text-white/90 animate-fade-in" style={{ animationDelay: '0.5s' }}>
               My customers achieved:
             </h3>
-            <div className="grid grid-cols-3 gap-8">
-              <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
-                <div className="text-3xl font-bold text-white">$1B+</div>
-                <div className="text-white/60">eCommerce Sales</div>
+            <div className="space-y-4">
+              <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
+                <span className="text-2xl">🚀</span>
+                <div className="text-xl font-bold text-white">$1B+ in eCommerce Sales Generated for Clients</div>
               </div>
-              <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.7s' }}>
-                <div className="text-3xl font-bold text-white">$500M+</div>
-                <div className="text-white/60">Raised in Crowdfunding</div>
+              <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.7s' }}>
+                <span className="text-2xl">💰</span>
+                <div className="text-xl font-bold text-white">$500M+ Raised via Crowdfunding</div>
               </div>
-              <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.8s' }}>
-                <div className="text-3xl font-bold text-white">23+</div>
-                <div className="text-white/60">Years Experience</div>
+              <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.8s' }}>
+                <span className="text-2xl">⏱️</span>
+                <div className="text-xl font-bold text-white">23+ Years Experience</div>
               </div>
             </div>
           </footer>

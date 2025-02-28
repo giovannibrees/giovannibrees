@@ -2,10 +2,11 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
+import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 
 const Hero = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center px-4 pt-20 bg-background relative overflow-hidden">
+    <section className="min-h-screen flex items-center justify-center px-4 pt-20 bg-background relative overflow-hidden">
       {/* Enhanced gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/20"></div>
       
@@ -15,11 +16,28 @@ const Hero = () => {
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/5 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
       </div>
 
+      {/* Breadcrumb navigation */}
+      <div className="absolute top-2 left-4 md:left-8 z-20">
+        <Breadcrumb>
+          <BreadcrumbList>
+            <BreadcrumbItem>
+              <BreadcrumbLink href="/">Home</BreadcrumbLink>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbPage>Services</BreadcrumbPage>
+            </BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
+      </div>
+
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
-        <div className="space-y-8">
-          <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
-            Turn Ideas Into Profit
-          </h1>
+        <article className="space-y-8">
+          <header>
+            <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
+              Turn Ideas Into Profit
+            </h1>
+          </header>
           <p className="text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
             Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.
           </p>
@@ -31,7 +49,7 @@ const Hero = () => {
               </Button>
             }
           />
-          <div className="grid grid-cols-3 gap-8 pt-8">
+          <footer className="grid grid-cols-3 gap-8 pt-8">
             <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
               <div className="text-3xl font-bold text-white">$1B+</div>
               <div className="text-white/60">eCommerce Sales</div>
@@ -44,13 +62,13 @@ const Hero = () => {
               <div className="text-3xl font-bold text-white">23+</div>
               <div className="text-white/60">Years Experience</div>
             </div>
-          </div>
-        </div>
-        <div className="relative animate-fade-in flex justify-center items-center" style={{ animationDelay: '0.5s' }}>
+          </footer>
+        </article>
+        <aside className="relative animate-fade-in flex justify-center items-center" style={{ animationDelay: '0.5s' }}>
           <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-3/4 max-w-md mx-auto">
             <img 
               src="/lovable-uploads/24e117d1-d69a-4745-b616-8c0f9d844a3e.png"
-              alt="Hand holding a space shuttle model with blue bokeh background"
+              alt="Giovanni Brees demonstrating product strategy with a space shuttle model against blue bokeh background"
               className="w-full h-auto object-cover"
             />
             {/* Image overlay gradient */}
@@ -59,9 +77,9 @@ const Hero = () => {
           {/* Enhanced glow effects */}
           <div className="absolute -bottom-4 -right-4 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse"></div>
           <div className="absolute -top-4 -left-4 w-48 h-48 bg-accent/10 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
-        </div>
+        </aside>
       </div>
-    </div>
+    </section>
   );
 };
 

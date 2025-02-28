@@ -8,14 +8,14 @@ import { Toaster } from "@/components/ui/toaster";
 
 const Index = () => {
   return (
-    <div className="relative">
+    <main className="relative">
       <Navbar />
       <Hero />
       <Features />
       <Download />
       <Footer />
       <Toaster />
-    </div>
+    </main>
   );
 };
 

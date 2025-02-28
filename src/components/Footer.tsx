@@ -11,7 +11,7 @@ const Footer = () => {
         <div className="flex flex-col items-center space-y-6">
           <div className="flex items-center space-x-8">
             <Link to="/privacy" className="text-white/60 hover:text-white transition-colors">Privacy</Link>
-            <a href="#" className="text-white/60 hover:text-white transition-colors">Cookies</a>
+            <Link to="/cookies" className="text-white/60 hover:text-white transition-colors">Cookies</Link>
             <a 
               href="https://www.linkedin.com/in/giovannibrees/" 
               target="_blank" 

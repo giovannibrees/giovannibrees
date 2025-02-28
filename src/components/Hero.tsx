@@ -46,8 +46,8 @@ const Hero = () => {
             </div>
           </div>
         </div>
-        <div className="relative animate-fade-in" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500">
+        <div className="relative animate-fade-in flex justify-center items-center" style={{ animationDelay: '0.5s' }}>
+          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-3/4 max-w-md mx-auto">
             <img 
               src="/lovable-uploads/24e117d1-d69a-4745-b616-8c0f9d844a3e.png"
               alt="Hand holding a space shuttle model with blue bokeh background"

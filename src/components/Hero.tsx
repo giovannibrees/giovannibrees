@@ -50,9 +50,6 @@ const Hero = () => {
             }
           />
           <footer className="grid grid-cols-1 gap-8 pt-8">
-            <h3 className="text-xl font-medium text-white/90 animate-fade-in" style={{ animationDelay: '0.5s' }}>
-              My customers achieved:
-            </h3>
             <div className="space-y-4">
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
                 <span className="text-2xl">🚀</span>

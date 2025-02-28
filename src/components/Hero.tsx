@@ -21,7 +21,7 @@ const Hero = () => {
             Turn Ideas Into Profit
           </h1>
           <p className="text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            As a founder, product launch expert, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.
+            Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.
           </p>
           <ContactFormDialog
             trigger={

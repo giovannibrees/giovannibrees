@@ -81,13 +81,6 @@ const SignIn = () => {
           >
             {isLoading ? "Signing in..." : "Sign In"}
           </Button>
-          
-          <p className="text-center text-white/60 mt-6 text-sm animate-fade-in" style={{ animationDelay: '0.5s' }}>
-            Don't have an account?{" "}
-            <a href="#" className="text-accent hover:text-accent/80 transition-colors">
-              Sign up
-            </a>
-          </p>
         </form>
       </div>
     </div>

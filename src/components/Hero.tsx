@@ -49,8 +49,8 @@ const Hero = () => {
         <div className="relative animate-fade-in" style={{ animationDelay: '0.5s' }}>
           <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500">
             <img 
-              src="/lovable-uploads/7c7f1f79-e483-4138-844d-58abb90cb34f.png"
-              alt="Giovanni Brees"
+              src="/lovable-uploads/24e117d1-d69a-4745-b616-8c0f9d844a3e.png"
+              alt="Hand holding a space shuttle model with blue bokeh background"
               className="w-full h-auto object-cover"
             />
             {/* Image overlay gradient */}

@@ -1,6 +1,7 @@
 
 import { Linkedin } from "lucide-react";
 import { Button } from "./ui/button";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -9,7 +10,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="flex flex-col items-center space-y-6">
           <div className="flex items-center space-x-8">
-            <a href="#" className="text-white/60 hover:text-white transition-colors">Privacy</a>
+            <Link to="/privacy" className="text-white/60 hover:text-white transition-colors">Privacy</Link>
             <a href="#" className="text-white/60 hover:text-white transition-colors">Cookies</a>
             <a 
               href="https://www.linkedin.com/in/giovannibrees/" 

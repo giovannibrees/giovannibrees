@@ -1,5 +1,8 @@
+
 import React from "react";
 import Logo from "./Logo";
+import { Button } from "./ui/button";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
@@ -7,16 +10,14 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
           <Logo />
-          <div className="flex space-x-4">
-            <a href="#" className="text-white/60 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">
-              Services
-            </a>
-            <a href="#" className="text-white/60 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">
-              About
-            </a>
-            <a href="#" className="text-white/60 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">
-              Contact
-            </a>
+          <div>
+            <Link to="/signin">
+              <Button 
+                className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium"
+              >
+                Sign in
+              </Button>
+            </Link>
           </div>
         </div>
       </div>

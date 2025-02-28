@@ -5,6 +5,7 @@ import Download from "@/components/Download";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { Toaster } from "@/components/ui/toaster";
+import CookieBanner from "@/components/CookieBanner";
 
 const Index = () => {
   return (
@@ -14,6 +15,7 @@ const Index = () => {
       <Features />
       <Download />
       <Footer />
+      <CookieBanner />
       <Toaster />
     </main>
   );

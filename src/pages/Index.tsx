@@ -8,7 +8,7 @@ import { Toaster } from "@/components/ui/toaster";
 
 const Index = () => {
   return (
-    <main className="relative">
+    <main className="relative pt-16">
       <Navbar />
       <Hero />
       <Features />

@@ -49,18 +49,23 @@ const Hero = () => {
               </Button>
             }
           />
-          <footer className="grid grid-cols-3 gap-8 pt-8">
-            <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
-              <div className="text-3xl font-bold text-white">$1B+</div>
-              <div className="text-white/60">eCommerce Sales</div>
-            </div>
-            <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.7s' }}>
-              <div className="text-3xl font-bold text-white">$500M+</div>
-              <div className="text-white/60">Raised in Crowdfunding</div>
-            </div>
-            <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.8s' }}>
-              <div className="text-3xl font-bold text-white">23+</div>
-              <div className="text-white/60">Years Experience</div>
+          <footer className="grid grid-cols-1 gap-8 pt-8">
+            <h3 className="text-xl font-medium text-white/90 animate-fade-in" style={{ animationDelay: '0.5s' }}>
+              My customers achieved:
+            </h3>
+            <div className="grid grid-cols-3 gap-8">
+              <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
+                <div className="text-3xl font-bold text-white">$1B+</div>
+                <div className="text-white/60">eCommerce Sales</div>
+              </div>
+              <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.7s' }}>
+                <div className="text-3xl font-bold text-white">$500M+</div>
+                <div className="text-white/60">Raised in Crowdfunding</div>
+              </div>
+              <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.8s' }}>
+                <div className="text-3xl font-bold text-white">23+</div>
+                <div className="text-white/60">Years Experience</div>
+              </div>
             </div>
           </footer>
         </article>

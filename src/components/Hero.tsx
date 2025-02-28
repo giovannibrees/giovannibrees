@@ -1,10 +1,17 @@
 
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ChevronDown } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 
 const Hero = () => {
+  const scrollToFeatures = () => {
+    const featuresSection = document.getElementById('features');
+    if (featuresSection) {
+      featuresSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section className="min-h-screen flex items-center justify-center px-4 pt-20 bg-background relative overflow-hidden">
       {/* Enhanced gradient background */}
@@ -37,6 +44,9 @@ const Hero = () => {
             <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
               Turn Ideas Into Profit
             </h1>
+            <p className="text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
+              Launch, scale, and dominate your market
+            </p>
           </header>
           <p className="text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
             Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.
@@ -67,11 +77,17 @@ const Hero = () => {
           </footer>
         </article>
         <aside className="relative animate-fade-in flex justify-center items-center" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-3/4 md:w-2/3 lg:w-3/5 xl:w-1/2 max-w-md mx-auto">
+          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-3/4 md:w-2/3 lg:w-3/5 xl:w-1/2 max-w-md mx-auto group">
+            {/* Animated pulse overlay on hover */}
+            <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
+            
+            {/* Animated border */}
+            <div className="absolute -inset-0.5 bg-gradient-to-r from-accent/50 to-white/30 rounded-3xl blur opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-500 animate-pulse"></div>
+            
             <img 
               src="/lovable-uploads/24e117d1-d69a-4745-b616-8c0f9d844a3e.png"
               alt="Giovanni Brees demonstrating product strategy with a space shuttle model against blue bokeh background"
-              className="w-full h-auto object-cover"
+              className="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700"
             />
             {/* Image overlay gradient */}
             <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent opacity-60"></div>
@@ -80,6 +96,12 @@ const Hero = () => {
           <div className="absolute -bottom-4 -right-4 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse"></div>
           <div className="absolute -top-4 -left-4 w-48 h-48 bg-accent/10 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
         </aside>
+      </div>
+
+      {/* Scroll indicator - visual cue */}
+      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce cursor-pointer z-20" onClick={scrollToFeatures}>
+        <p className="text-white/70 font-medium text-sm">Scroll to explore</p>
+        <ChevronDown className="h-6 w-6 text-white/70" />
       </div>
     </section>
   );

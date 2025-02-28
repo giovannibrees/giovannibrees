@@ -1,4 +1,3 @@
-
 import { Card } from "@/components/ui/card";
 import { Rocket, Target, Lightbulb } from "lucide-react";
 
@@ -22,7 +21,7 @@ const Features = () => {
   ];
 
   return (
-    <div className="py-20 px-4 bg-background relative overflow-hidden">
+    <section id="features" className="py-24 bg-background relative">
       <div className="absolute inset-0 bg-accent/5 backdrop-blur-3xl"></div>
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -52,7 +51,7 @@ const Features = () => {
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

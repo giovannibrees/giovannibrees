@@ -1,6 +1,7 @@
 
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import ContactFormDialog from "./ContactFormDialog";
 
 const Hero = () => {
   return (
@@ -22,10 +23,14 @@ const Hero = () => {
           <p className="text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
             As a founder, product launch expert, and growth strategist, I help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth.
           </p>
-          <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
-            <span>Let's Work Together</span>
-            <ArrowRight className="w-5 h-5" />
-          </Button>
+          <ContactFormDialog
+            trigger={
+              <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
+                <span>Let's Work Together</span>
+                <ArrowRight className="w-5 h-5" />
+              </Button>
+            }
+          />
           <div className="grid grid-cols-3 gap-8 pt-8">
             <div className="animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
               <div className="text-3xl font-bold text-white">$1B+</div>

@@ -1,6 +1,7 @@
 
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import ContactFormDialog from "./ContactFormDialog";
 
 const Download = () => {
   return (
@@ -15,10 +16,14 @@ const Download = () => {
             Let's discuss how we can turn your vision into a successful business. Book a strategy session today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button className="px-8 py-6 text-lg glass-effect hover:bg-white/10 flex items-center gap-2">
-              <span>Let's Work Together</span>
-              <ArrowRight className="w-5 h-5" />
-            </Button>
+            <ContactFormDialog
+              trigger={
+                <Button className="px-8 py-6 text-lg glass-effect hover:bg-white/10 flex items-center gap-2">
+                  <span>Let's Work Together</span>
+                  <ArrowRight className="w-5 h-5" />
+                </Button>
+              }
+            />
           </div>
         </div>
       </div>

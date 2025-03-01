@@ -21,6 +21,7 @@ const CookieBanner = () => {
     toast({
       title: "Cookies accepted",
       description: "Your preferences have been saved.",
+      duration: 2000, // 2 seconds
     });
   };
 
@@ -30,6 +31,7 @@ const CookieBanner = () => {
     toast({
       title: "Cookies declined",
       description: "You can change your preferences anytime.",
+      duration: 2000, // 2 seconds
     });
   };
 

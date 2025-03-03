@@ -64,6 +64,11 @@ const FindMe = () => {
       icon: <ExternalLink className="w-5 h-5 mr-2" />,
     },
     {
+      name: "Dribbble",
+      url: "https://dribbble.com/giovannibrees/about",
+      icon: <ExternalLink className="w-5 h-5 mr-2" />,
+    },
+    {
       name: "Twitter",
       url: "https://x.com/Giovanni_Brees",
       icon: <Twitter className="w-5 h-5 mr-2" />,

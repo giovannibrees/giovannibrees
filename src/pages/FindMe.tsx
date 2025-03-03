@@ -38,6 +38,12 @@ const FindMe = () => {
     if (twitterTitle) twitterTitle.setAttribute("content", "Giovanni Brees | Connect on Social & Professional Networks");
     if (twitterDescription) twitterDescription.setAttribute("content", "Giovanni Brees - Connect with me across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
     
+    // Update canonical URL
+    const canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (canonicalLink) {
+      canonicalLink.setAttribute("href", "https://giovannibrees.com/find-me");
+    }
+    
     // Cleanup function to reset meta tags when component unmounts
     return () => {
       document.title = "Giovanni Brees - Product Strategy & Growth Consulting";
@@ -49,6 +55,7 @@ const FindMe = () => {
       if (ogUrl) ogUrl.setAttribute("content", "https://giovannibrees.com");
       if (twitterTitle) twitterTitle.setAttribute("content", "Giovanni Brees - Product Strategy & Growth Consulting");
       if (twitterDescription) twitterDescription.setAttribute("content", "Giovanni Brees has spent 15+ years driving product launches and scaling revenue for entrepreneurs, startups, and global brands. Learn more about his expertise in business growth and high-impact marketing.");
+      if (canonicalLink) canonicalLink.setAttribute("href", "https://giovannibrees.com");
     };
   }, []);
 

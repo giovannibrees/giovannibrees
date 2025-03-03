@@ -4,7 +4,8 @@ import {
   Twitter, 
   Instagram, 
   Github, 
-  ExternalLink
+  ExternalLink,
+  Linkedin
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -17,12 +18,12 @@ const FindMe = () => {
     },
     {
       name: "Twitter",
-      url: "https://twitter.com/giovannibrees",
+      url: "https://x.com/Giovanni_Brees",
       icon: <Twitter className="w-5 h-5 mr-2" />,
     },
     {
       name: "Instagram",
-      url: "https://instagram.com/giovannibrees",
+      url: "https://www.instagram.com/theindependentnomad/",
       icon: <Instagram className="w-5 h-5 mr-2" />,
     },
     {
@@ -34,6 +35,16 @@ const FindMe = () => {
       name: "GitHub",
       url: "https://github.com/giovannibrees",
       icon: <Github className="w-5 h-5 mr-2" />,
+    },
+    {
+      name: "LinkedIn",
+      url: "https://www.linkedin.com/in/giovannibrees",
+      icon: <Linkedin className="w-5 h-5 mr-2" />,
+    },
+    {
+      name: "Pinterest",
+      url: "https://www.pinterest.com/giovanni_brees/",
+      icon: <ExternalLink className="w-5 h-5 mr-2" />,
     },
   ];
 

@@ -5,7 +5,8 @@ import {
   Instagram, 
   Github, 
   ExternalLink,
-  Linkedin
+  Linkedin,
+  Code
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -71,6 +72,11 @@ const FindMe = () => {
       name: "Instagram",
       url: "https://www.instagram.com/theindependentnomad/",
       icon: <Instagram className="w-5 h-5 mr-2" />,
+    },
+    {
+      name: "Stack Overflow",
+      url: "https://stackoverflow.com/users/29873591/giovanni-brees",
+      icon: <Code className="w-5 h-5 mr-2" />,
     },
     {
       name: "Wikitia",

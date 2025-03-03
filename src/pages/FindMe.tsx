@@ -1,5 +1,5 @@
 
-import React from "react";
+import React, { useEffect } from "react";
 import { 
   Twitter, 
   Instagram, 
@@ -10,6 +10,47 @@ import {
 import { Button } from "@/components/ui/button";
 
 const FindMe = () => {
+  // Add meta tags dynamically when component mounts
+  useEffect(() => {
+    // Set page title
+    document.title = "Connect with Giovanni Brees | Social & Professional Networks";
+    
+    // Update meta description
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute("content", "Connect with Giovanni Brees across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
+    }
+    
+    // Update OG tags
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    const ogDescription = document.querySelector('meta[property="og:description"]');
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    
+    if (ogTitle) ogTitle.setAttribute("content", "Connect with Giovanni Brees | Social & Professional Networks");
+    if (ogDescription) ogDescription.setAttribute("content", "Connect with Giovanni Brees across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
+    if (ogUrl) ogUrl.setAttribute("content", "https://giovannibrees.com/find-me");
+    
+    // Update Twitter tags
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+    
+    if (twitterTitle) twitterTitle.setAttribute("content", "Connect with Giovanni Brees | Social & Professional Networks");
+    if (twitterDescription) twitterDescription.setAttribute("content", "Connect with Giovanni Brees across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
+    
+    // Cleanup function to reset meta tags when component unmounts
+    return () => {
+      document.title = "Giovanni Brees - Product Strategy & Growth Consulting";
+      if (metaDescription) {
+        metaDescription.setAttribute("content", "Giovanni Brees has spent 15+ years driving product launches and scaling revenue for entrepreneurs, startups, and global brands. Learn more about his expertise in business growth and high-impact marketing.");
+      }
+      if (ogTitle) ogTitle.setAttribute("content", "Giovanni Brees - Product Strategy & Growth Consulting");
+      if (ogDescription) ogDescription.setAttribute("content", "Giovanni Brees has spent 15+ years driving product launches and scaling revenue for entrepreneurs, startups, and global brands. Learn more about his expertise in business growth and high-impact marketing.");
+      if (ogUrl) ogUrl.setAttribute("content", "https://giovannibrees.com");
+      if (twitterTitle) twitterTitle.setAttribute("content", "Giovanni Brees - Product Strategy & Growth Consulting");
+      if (twitterDescription) twitterDescription.setAttribute("content", "Giovanni Brees has spent 15+ years driving product launches and scaling revenue for entrepreneurs, startups, and global brands. Learn more about his expertise in business growth and high-impact marketing.");
+    };
+  }, []);
+
   const socialLinks = [
     {
       name: "Crunchbase",

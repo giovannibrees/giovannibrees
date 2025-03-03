@@ -13,12 +13,12 @@ const FindMe = () => {
   // Add meta tags dynamically when component mounts
   useEffect(() => {
     // Set page title
-    document.title = "Connect with Giovanni Brees | Social & Professional Networks";
+    document.title = "Giovanni Brees | Connect on Social & Professional Networks";
     
     // Update meta description
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Connect with Giovanni Brees across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
+      metaDescription.setAttribute("content", "Giovanni Brees - Connect with me across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
     }
     
     // Update OG tags
@@ -26,16 +26,16 @@ const FindMe = () => {
     const ogDescription = document.querySelector('meta[property="og:description"]');
     const ogUrl = document.querySelector('meta[property="og:url"]');
     
-    if (ogTitle) ogTitle.setAttribute("content", "Connect with Giovanni Brees | Social & Professional Networks");
-    if (ogDescription) ogDescription.setAttribute("content", "Connect with Giovanni Brees across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
+    if (ogTitle) ogTitle.setAttribute("content", "Giovanni Brees | Connect on Social & Professional Networks");
+    if (ogDescription) ogDescription.setAttribute("content", "Giovanni Brees - Connect with me across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
     if (ogUrl) ogUrl.setAttribute("content", "https://giovannibrees.com/find-me");
     
     // Update Twitter tags
     const twitterTitle = document.querySelector('meta[name="twitter:title"]');
     const twitterDescription = document.querySelector('meta[name="twitter:description"]');
     
-    if (twitterTitle) twitterTitle.setAttribute("content", "Connect with Giovanni Brees | Social & Professional Networks");
-    if (twitterDescription) twitterDescription.setAttribute("content", "Connect with Giovanni Brees across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
+    if (twitterTitle) twitterTitle.setAttribute("content", "Giovanni Brees | Connect on Social & Professional Networks");
+    if (twitterDescription) twitterDescription.setAttribute("content", "Giovanni Brees - Connect with me across various professional and social networks including LinkedIn, Twitter, GitHub, Crunchbase, Instagram, and more.");
     
     // Cleanup function to reset meta tags when component unmounts
     return () => {

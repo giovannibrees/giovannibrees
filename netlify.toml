@@ -1,0 +1,13 @@
+
+# netlify.toml
+# This file tells Netlify how to handle routing for single page applications
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# The following redirect is crucial for single page applications
+# It tells Netlify to serve the index.html for any route that doesn't exist
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

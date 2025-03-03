@@ -53,6 +53,11 @@ const FindMe = () => {
 
   const socialLinks = [
     {
+      name: "Behance",
+      url: "https://www.behance.net/giovannibrees",
+      icon: <ExternalLink className="w-5 h-5 mr-2" />,
+    },
+    {
       name: "Crunchbase",
       url: "https://www.crunchbase.com/person/giovanni-brees",
       icon: <ExternalLink className="w-5 h-5 mr-2" />,

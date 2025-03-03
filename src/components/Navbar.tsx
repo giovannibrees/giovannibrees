@@ -12,7 +12,15 @@ const Navbar = () => {
           <Link to="/">
             <Logo />
           </Link>
-          <div>
+          <div className="flex gap-4">
+            <Link to="/find-me">
+              <Button 
+                variant="ghost"
+                className="text-white hover:text-yellow-400"
+              >
+                Connect With Me
+              </Button>
+            </Link>
             <Link to="/signin">
               <Button 
                 className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium"

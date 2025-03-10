@@ -48,13 +48,13 @@ const FindMe = () => {
     return () => {
       document.title = "Giovanni Brees - Product Strategy & Growth Consulting";
       if (metaDescription) {
-        metaDescription.setAttribute("content", "Giovanni Brees has spent 15+ years driving product launches and scaling revenue for entrepreneurs, startups, and global brands. Learn more about his expertise in business growth and high-impact marketing.");
+        metaDescription.setAttribute("content", "Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.");
       }
       if (ogTitle) ogTitle.setAttribute("content", "Giovanni Brees - Product Strategy & Growth Consulting");
-      if (ogDescription) ogDescription.setAttribute("content", "Giovanni Brees has spent 15+ years driving product launches and scaling revenue for entrepreneurs, startups, and global brands. Learn more about his expertise in business growth and high-impact marketing.");
+      if (ogDescription) ogDescription.setAttribute("content", "Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.");
       if (ogUrl) ogUrl.setAttribute("content", "https://giovannibrees.com");
       if (twitterTitle) twitterTitle.setAttribute("content", "Giovanni Brees - Product Strategy & Growth Consulting");
-      if (twitterDescription) twitterDescription.setAttribute("content", "Giovanni Brees has spent 15+ years driving product launches and scaling revenue for entrepreneurs, startups, and global brands. Learn more about his expertise in business growth and high-impact marketing.");
+      if (twitterDescription) twitterDescription.setAttribute("content", "Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.");
       if (canonicalLink) canonicalLink.setAttribute("href", "https://giovannibrees.com");
     };
   }, []);

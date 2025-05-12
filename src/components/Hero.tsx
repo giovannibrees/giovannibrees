@@ -25,24 +25,32 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
         <article className="space-y-8">
           <header>
+            <div className="mb-4 inline-flex items-center px-3 py-1 rounded-full bg-white/10 text-white text-xs font-medium">
+              <span className="mr-1">⭐️</span> Trusted by Fortune 500 companies & fast-growing startups
+            </div>
             <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
-              Turn Ideas Into Profit
+              Turn <span className="text-yellow-400">Ideas</span> Into <span className="text-yellow-400">Profit</span>
             </h1>
-            <p className="text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
-              Launch, scale, and dominate your market
+            <p className="text-xl text-accent/80 mt-4 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
+              Launch, scale, and dominate your market with proven systems
             </p>
           </header>
           <p className="text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
             Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.
           </p>
-          <ContactFormDialog
-            trigger={
-              <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
-                <span>Let's Work Together</span>
-                <ArrowRight className="w-5 h-5" />
-              </Button>
-            }
-          />
+          <div className="flex flex-col sm:flex-row gap-4">
+            <ContactFormDialog
+              trigger={
+                <Button className="px-8 py-6 text-lg bg-yellow-500 text-black hover:bg-yellow-400 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
+                  <span>Let's Work Together</span>
+                  <ArrowRight className="w-5 h-5" />
+                </Button>
+              }
+            />
+            <Button variant="outline" className="px-8 py-6 text-lg border-white/20 text-white hover:bg-white/10 animate-fade-in" style={{ animationDelay: '0.5s' }}>
+              Watch Case Study
+            </Button>
+          </div>
           <footer className="grid grid-cols-1 gap-8 pt-8">
             <div className="space-y-4">
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>

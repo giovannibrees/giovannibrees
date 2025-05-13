@@ -12,56 +12,58 @@ const Hero = () => {
   };
 
   return (
-    <section className="min-h-screen flex items-center justify-center px-4 pt-20 bg-background relative overflow-hidden">
+    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-16 pb-12 bg-background relative overflow-hidden">
       {/* Enhanced gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/20"></div>
       
       {/* Animated background elements */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-20 left-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/5 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
       </div>
 
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
-        <article className="space-y-8">
+      <div className="container max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
+        <article className="space-y-6 md:space-y-8 px-2">
           <header>
-            <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
               Turn Ideas Into Profit
             </h1>
-            <p className="text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
+            <p className="text-lg sm:text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
               Launch, scale, and dominate your market
             </p>
           </header>
-          <p className="text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
+          <p className="text-base sm:text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
             Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.
           </p>
-          <ContactFormDialog
-            trigger={
-              <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
-                <span>Let's Work Together</span>
-                <ArrowRight className="w-5 h-5" />
-              </Button>
-            }
-          />
-          <footer className="grid grid-cols-1 gap-8 pt-8">
-            <div className="space-y-4">
+          <div className="flex items-center">
+            <ContactFormDialog
+              trigger={
+                <Button className="px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
+                  <span>Let's Work Together</span>
+                  <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
+                </Button>
+              }
+            />
+          </div>
+          <footer className="grid grid-cols-1 gap-6 sm:gap-8 pt-6 sm:pt-8">
+            <div className="space-y-3 sm:space-y-4">
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
-                <span className="text-2xl">🚀</span>
-                <div className="text-xl font-bold text-white">$1B+ in eCommerce Sales Generated for Clients</div>
+                <span className="text-xl sm:text-2xl">🚀</span>
+                <div className="text-lg sm:text-xl font-bold text-white">$1B+ in eCommerce Sales Generated for Clients</div>
               </div>
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.7s' }}>
-                <span className="text-2xl">💰</span>
-                <div className="text-xl font-bold text-white">$500M+ Raised via Crowdfunding</div>
+                <span className="text-xl sm:text-2xl">💰</span>
+                <div className="text-lg sm:text-xl font-bold text-white">$500M+ Raised via Crowdfunding</div>
               </div>
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.8s' }}>
-                <span className="text-2xl">⏱️</span>
-                <div className="text-xl font-bold text-white">23+ Years Experience</div>
+                <span className="text-xl sm:text-2xl">⏱️</span>
+                <div className="text-lg sm:text-xl font-bold text-white">23+ Years Experience</div>
               </div>
             </div>
           </footer>
         </article>
-        <aside className="relative animate-fade-in flex justify-center items-center" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-3/4 md:w-2/3 lg:w-3/5 xl:w-1/2 max-w-md mx-auto group">
+        <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
+          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-full max-w-xs sm:max-w-sm md:max-w-md mx-auto group">
             {/* Animated pulse overlay on hover */}
             <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
             
@@ -83,9 +85,9 @@ const Hero = () => {
       </div>
 
       {/* Scroll indicator - visual cue */}
-      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce cursor-pointer z-20" onClick={scrollToFeatures}>
-        <p className="text-white/70 font-medium text-sm">Scroll to explore</p>
-        <ChevronDown className="h-6 w-6 text-white/70" />
+      <div className="absolute bottom-6 sm:bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce cursor-pointer z-20" onClick={scrollToFeatures}>
+        <p className="text-white/70 font-medium text-xs sm:text-sm">Scroll to explore</p>
+        <ChevronDown className="h-5 w-5 sm:h-6 sm:w-6 text-white/70" />
       </div>
     </section>
   );

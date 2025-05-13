@@ -9,6 +9,7 @@ import SignInPage from "./pages/SignInPage";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import CookiePolicy from "@/pages/CookiePolicy";
 import FindMe from "@/pages/FindMe";
+import Sitemap from "@/pages/Sitemap";
 // Removing CookieBanner import here since we're already including it in Index.tsx
 
 const queryClient = new QueryClient();
@@ -27,6 +28,7 @@ function App() {
               <Route path="/privacy" element={<PrivacyPolicy />} />
               <Route path="/cookies" element={<CookiePolicy />} />
               <Route path="/find-me" element={<FindMe />} />
+              <Route path="/sitemap" element={<Sitemap />} />
             </Routes>
             {/* Removing CookieBanner from here to prevent duplicate instances */}
           </BrowserRouter>

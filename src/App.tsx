@@ -10,7 +10,7 @@ import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import CookiePolicy from "@/pages/CookiePolicy";
 import FindMe from "@/pages/FindMe";
 import Sitemap from "@/pages/Sitemap";
-// Removing CookieBanner import here since we're already including it in Index.tsx
+import ScrollToTop from "@/components/ScrollToTop";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +22,7 @@ function App() {
           <Toaster />
           <Sonner />
           <BrowserRouter>
+            <ScrollToTop />
             <Routes>
               <Route path="/" element={<Index />} />
               <Route path="/signin" element={<SignInPage />} />
@@ -30,7 +31,6 @@ function App() {
               <Route path="/find-me" element={<FindMe />} />
               <Route path="/sitemap" element={<Sitemap />} />
             </Routes>
-            {/* Removing CookieBanner from here to prevent duplicate instances */}
           </BrowserRouter>
         </TooltipProvider>
       </QueryClientProvider>

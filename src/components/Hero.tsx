@@ -56,7 +56,7 @@ const Hero = () => {
           </footer>
         </article>
         <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-full max-w-xs sm:max-w-sm md:max-w-md mx-auto group">
+          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-full max-w-md md:max-w-lg lg:max-w-xl mx-auto group">
             {/* Animated pulse overlay on hover */}
             <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
             

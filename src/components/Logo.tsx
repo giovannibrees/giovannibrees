@@ -7,9 +7,9 @@ const Logo: React.FC = () => {
       <img 
         src="/lovable-uploads/0d987092-86a6-4cf3-9049-078b98abee17.png" 
         alt="Giovanni Brees Logo" 
-        className="h-8 mr-2"
+        className="h-8 w-auto mr-2"
       />
-      <span className="text-xl font-semibold text-white font-logo">Giovanni Brees</span>
+      <span className="text-xl font-semibold text-white font-logo whitespace-nowrap">Giovanni Brees</span>
     </div>
   );
 };

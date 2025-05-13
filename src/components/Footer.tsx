@@ -10,21 +10,21 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="flex flex-col items-center space-y-6">
           <div className="flex items-center space-x-8">
-            <Link to="/privacy" className="text-foreground/60 hover:text-foreground transition-colors">Privacy</Link>
-            <Link to="/cookies" className="text-foreground/60 hover:text-foreground transition-colors">Cookies</Link>
+            <Link to="/privacy" className="text-white/60 hover:text-white transition-colors">Privacy</Link>
+            <Link to="/cookies" className="text-white/60 hover:text-white transition-colors">Cookies</Link>
             <a 
               href="https://www.linkedin.com/in/giovannibrees/" 
               target="_blank" 
               rel="noopener noreferrer"
             >
-              <Button variant="ghost" size="icon" className="hover:bg-accent/10">
-                <Linkedin className="w-5 h-5 text-foreground" />
+              <Button variant="ghost" size="icon" className="hover:bg-white/10">
+                <Linkedin className="w-5 h-5" />
               </Button>
             </a>
           </div>
           
-          <div className="pt-6 border-t border-accent/10 w-full">
-            <p className="text-center text-foreground/60">
+          <div className="pt-6 border-t border-white/10 w-full">
+            <p className="text-center text-white/60">
               © 2025 Giovanni Brees. All rights reserved.
             </p>
           </div>

@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -23,23 +22,23 @@ export default {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
-        background: "#F7F7F9", // Light background
-        foreground: "#333333", // Dark text for readability
+        background: "#0F1115",
+        foreground: "#FFFFFF",
         primary: {
-          DEFAULT: "#FFFFFF", // White background
-          foreground: "#141413", // Dark text
+          DEFAULT: "#141413",
+          foreground: "#FFFFFF",
         },
         secondary: {
           DEFAULT: "#E6E4DD",
           foreground: "#141413",
         },
         accent: {
-          DEFAULT: "#6366F1", // Purple accent
+          DEFAULT: "#8989DE",
           foreground: "#FFFFFF",
         },
         muted: {
           DEFAULT: "#828179",
-          foreground: "#333333", // Darker text
+          foreground: "#FAFAF8",
         },
         card: {
           DEFAULT: "#FFFFFF",

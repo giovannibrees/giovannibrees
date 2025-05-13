@@ -24,7 +24,7 @@
 }
 
 .glass-effect {
-  @apply bg-accent/10 backdrop-blur-lg border border-accent/20;
+  @apply bg-white/5 backdrop-blur-lg border border-white/10;
 }
 
 .hover-lift {

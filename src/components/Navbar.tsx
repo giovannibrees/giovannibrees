@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-accent/10">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
           <Link to="/">
@@ -15,7 +15,7 @@ const Navbar = () => {
           <div className="flex gap-4">
             <Link to="/signin">
               <Button 
-                className="bg-accent hover:bg-accent/90 text-white font-medium"
+                className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium"
               >
                 Sign in
               </Button>

@@ -38,14 +38,14 @@ const CookieBanner = () => {
   if (!showBanner) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 bg-primary/90 backdrop-blur-md border-t border-accent/10 shadow-lg z-50 p-4">
+    <div className="fixed bottom-0 left-0 right-0 bg-background/90 backdrop-blur-md border-t border-white/10 shadow-lg z-50 p-4">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-        <div className="text-sm text-foreground/80 flex-1">
+        <div className="text-sm text-gray-300 flex-1">
           <p>
             We use cookies to enhance your browsing experience, serve personalized
             ads or content, and analyze our traffic. By clicking "Accept All", you
             consent to our use of cookies.{" "}
-            <Link to="/cookies" className="text-accent hover:underline">
+            <Link to="/cookies" className="text-yellow-500 hover:underline">
               Cookie Policy
             </Link>
           </p>
@@ -60,7 +60,7 @@ const CookieBanner = () => {
             Decline
           </Button>
           <Button
-            className="bg-accent hover:bg-accent/90 text-white text-xs"
+            className="bg-yellow-500 hover:bg-yellow-600 text-black text-xs"
             size="sm"
             onClick={acceptCookies}
           >

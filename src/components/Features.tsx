@@ -1,21 +1,20 @@
-
 import { Card } from "@/components/ui/card";
 import { Rocket, Target, Lightbulb } from "lucide-react";
 
 const Features = () => {
   const features = [
     {
-      icon: <Rocket className="w-6 h-6 text-accent" />,
+      icon: <Rocket className="w-6 h-6 text-white" />,
       title: "Product Strategy",
       description: "Develop clear, actionable roadmaps that align with your business goals and market opportunities"
     },
     {
-      icon: <Target className="w-6 h-6 text-accent" />,
+      icon: <Target className="w-6 h-6 text-white" />,
       title: "Launch Execution",
       description: "Execute flawless product launches with proven methodologies and market-tested frameworks"
     },
     {
-      icon: <Lightbulb className="w-6 h-6 text-accent" />,
+      icon: <Lightbulb className="w-6 h-6 text-white" />,
       title: "Growth Consulting",
       description: "Scale your product with data-driven strategies and optimize for sustainable growth"
     }
@@ -27,10 +26,10 @@ const Features = () => {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
-            <h2 className="text-4xl font-bold text-foreground">
+            <h2 className="text-4xl font-bold text-white">
               Expert Product Leadership
             </h2>
-            <p className="text-xl text-foreground/60">
+            <p className="text-xl text-white/60">
               From concept to launch, I bring extensive experience in product development, go-to-market strategy, and startup scaling to help your business succeed.
             </p>
           </div>
@@ -44,8 +43,8 @@ const Features = () => {
                   {feature.icon}
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2 text-foreground">{feature.title}</h3>
-                  <p className="text-foreground/70">{feature.description}</p>
+                  <h3 className="text-xl font-semibold mb-2 text-white">{feature.title}</h3>
+                  <p className="text-white/60">{feature.description}</p>
                 </div>
               </Card>
             ))}

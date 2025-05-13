@@ -6,10 +6,10 @@ import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
-    <nav className="bg-background/80 backdrop-blur-md border-b border-white/10">
+    <nav className="bg-background/80 backdrop-blur-md border-b border-white/10 w-full">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
-          <div className="flex-shrink-0">
+          <div className="flex-shrink-0 mr-auto">
             <Link to="/" className="flex items-center">
               <Logo />
             </Link>

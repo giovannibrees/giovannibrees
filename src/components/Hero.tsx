@@ -1,16 +1,9 @@
 
 import { Button } from "@/components/ui/button";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
 
 const Hero = () => {
-  const scrollToFeatures = () => {
-    const featuresSection = document.getElementById('features');
-    if (featuresSection) {
-      featuresSection.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-16 pb-20 bg-background relative overflow-hidden">
       {/* Enhanced gradient background */}
@@ -82,15 +75,6 @@ const Hero = () => {
           <div className="absolute -bottom-4 -right-4 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse"></div>
           <div className="absolute -top-4 -left-4 w-48 h-48 bg-accent/10 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
         </aside>
-      </div>
-
-      {/* Repositioned scroll indicator - now below the content grid */}
-      <div 
-        className="absolute left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce cursor-pointer z-20 bottom-4 sm:bottom-6 md:bottom-8"
-        onClick={scrollToFeatures}
-      >
-        <p className="text-white/70 font-medium text-xs sm:text-sm">Scroll to explore</p>
-        <ChevronDown className="h-5 w-5 sm:h-6 sm:w-6 text-white/70" />
       </div>
     </section>
   );

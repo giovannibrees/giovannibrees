@@ -5,7 +5,7 @@ import ContactFormDialog from "./ContactFormDialog";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-16 pb-20 bg-background relative overflow-hidden">
+    <section className="min-h-[90vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-10 pb-16 bg-background relative overflow-hidden">
       {/* Enhanced gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/20"></div>
       
@@ -56,7 +56,7 @@ const Hero = () => {
           </footer>
         </article>
         <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-full max-w-md md:max-w-lg lg:max-w-xl mx-auto group">
+          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-full max-w-md md:max-w-md lg:max-w-lg mx-auto group">
             {/* Animated pulse overlay on hover */}
             <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
             
@@ -66,7 +66,7 @@ const Hero = () => {
             <img 
               src="/lovable-uploads/24e117d1-d69a-4745-b616-8c0f9d844a3e.png"
               alt="Giovanni Brees demonstrating product strategy with a space shuttle model against blue bokeh background"
-              className="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700"
+              className="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700 max-h-[450px]"
             />
             {/* Image overlay gradient */}
             <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent opacity-60"></div>

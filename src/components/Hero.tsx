@@ -12,7 +12,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-16 pb-12 bg-background relative overflow-hidden">
+    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-16 pb-20 bg-background relative overflow-hidden">
       {/* Enhanced gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/20"></div>
       
@@ -84,8 +84,11 @@ const Hero = () => {
         </aside>
       </div>
 
-      {/* Scroll indicator - visual cue */}
-      <div className="absolute bottom-6 sm:bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce cursor-pointer z-20" onClick={scrollToFeatures}>
+      {/* Repositioned scroll indicator - now below the content grid */}
+      <div 
+        className="absolute left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce cursor-pointer z-20 bottom-4 sm:bottom-6 md:bottom-8"
+        onClick={scrollToFeatures}
+      >
         <p className="text-white/70 font-medium text-xs sm:text-sm">Scroll to explore</p>
         <ChevronDown className="h-5 w-5 sm:h-6 sm:w-6 text-white/70" />
       </div>

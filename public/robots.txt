@@ -20,5 +20,4 @@ Allow: /
 
 # Sitemaps
 Sitemap: https://giovannibrees.com/sitemap.xml
-Sitemap: https://www.giovannibrees.com/sitemap.xml
 

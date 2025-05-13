@@ -3,13 +3,14 @@ import React, { useEffect } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { Link } from "react-router-dom";
-import { FileText } from "lucide-react";
+import { FileText, FileCode } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const Sitemap = () => {
   // Add meta tags dynamically when component mounts
   useEffect(() => {
     // Set page title
-    document.title = "Sitemap | Giovanni Brees";
+    document.title = "Sitemap | Giovanni Brees - Turn Ideas Into Profit";
     
     // Update meta description
     const metaDescription = document.querySelector('meta[name="description"]');
@@ -25,7 +26,7 @@ const Sitemap = () => {
     
     // Cleanup function to reset meta tags when component unmounts
     return () => {
-      document.title = "Giovanni Brees - Product Strategy & Growth Consulting";
+      document.title = "Giovanni Brees - Turn Ideas Into Profit";
       if (metaDescription) {
         metaDescription.setAttribute("content", "Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.");
       }
@@ -52,8 +53,31 @@ const Sitemap = () => {
             <h1 className="text-3xl font-bold text-white">Sitemap</h1>
           </div>
           
+          <div className="bg-amber-500/10 border border-amber-500/30 rounded-lg p-4 mb-8">
+            <div className="flex items-center mb-2">
+              <FileCode className="w-5 h-5 mr-2 text-amber-400" />
+              <p className="font-medium text-amber-400">For Search Engines</p>
+            </div>
+            <p className="text-white/80 mb-3">
+              If you're a search engine crawler looking for our XML sitemap, please use:
+            </p>
+            <code className="block bg-black/30 p-3 rounded text-amber-300 mb-3 overflow-x-auto">
+              https://giovannibrees.com/sitemap.xml
+            </code>
+            <a 
+              href="/sitemap.xml" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-block"
+            >
+              <Button variant="outline" size="sm" className="border-amber-500/50 text-amber-400 hover:bg-amber-500/10">
+                View XML Sitemap
+              </Button>
+            </a>
+          </div>
+          
           <p className="mb-8">
-            This sitemap provides links to all pages on the Giovanni Brees website to help you navigate 
+            This human-friendly sitemap provides links to all pages on the Giovanni Brees website to help you navigate 
             and find the information you're looking for.
           </p>
 

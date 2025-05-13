@@ -9,9 +9,11 @@ const Navbar = () => {
     <nav className="bg-background/80 backdrop-blur-md border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
-          <Link to="/">
-            <Logo />
-          </Link>
+          <div className="flex-shrink-0">
+            <Link to="/">
+              <Logo />
+            </Link>
+          </div>
           <div className="flex gap-4">
             <Link to="/signin">
               <Button 

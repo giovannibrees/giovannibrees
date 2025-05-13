@@ -1,4 +1,3 @@
-
 # netlify.toml
 # This file tells Netlify how to handle routing for single page applications
 [build]
@@ -16,10 +15,11 @@
 [[headers]]
   for = "*.xml"
   [headers.values]
-    Content-Type = "application/xml"
+    Content-Type = "application/xml; charset=UTF-8"
 
 # Specific rule for sitemap.xml to ensure it's properly served
 [[headers]]
   for = "/sitemap.xml"
   [headers.values]
-    Content-Type = "application/xml"
+    Content-Type = "application/xml; charset=UTF-8"
+    X-Content-Type-Options = "nosniff"

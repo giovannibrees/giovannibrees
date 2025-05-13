@@ -3,7 +3,7 @@ import React, { useEffect } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { Link } from "react-router-dom";
-import { FileText, FileCode } from "lucide-react";
+import { FileText, FileCode, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Sitemap = () => {
@@ -64,16 +64,28 @@ const Sitemap = () => {
             <code className="block bg-black/30 p-3 rounded text-amber-300 mb-3 overflow-x-auto">
               https://giovannibrees.com/sitemap.xml
             </code>
-            <a 
-              href="/sitemap.xml" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="inline-block"
-            >
-              <Button variant="outline" size="sm" className="border-amber-500/50 text-amber-400 hover:bg-amber-500/10">
-                View XML Sitemap
-              </Button>
-            </a>
+            <div className="flex gap-3">
+              <a 
+                href="/sitemap.xml" 
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <Button variant="outline" size="sm" className="border-amber-500/50 text-amber-400 hover:bg-amber-500/10 flex items-center gap-2">
+                  <span>View XML Sitemap</span>
+                  <ExternalLink className="w-4 h-4" />
+                </Button>
+              </a>
+              <a 
+                href="https://search.google.com/search-console/welcome"
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <Button variant="outline" size="sm" className="border-white/20 text-white/80 hover:bg-white/10 flex items-center gap-2">
+                  <span>Submit to Google</span>
+                  <ExternalLink className="w-4 h-4" />
+                </Button>
+              </a>
+            </div>
           </div>
           
           <p className="mb-8">

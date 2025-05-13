@@ -65,17 +65,17 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>{trigger}</DialogTrigger>
-      <DialogContent className="sm:max-w-[425px] glass-effect border border-white/10 backdrop-blur-xl">
+      <DialogContent className="sm:max-w-[425px] glass-effect border border-accent/20 backdrop-blur-xl bg-white/90">
         <form onSubmit={handleSubmit}>
           <DialogHeader>
-            <DialogTitle className="text-white text-xl">Let's Work Together</DialogTitle>
-            <DialogDescription className="text-white/60">
+            <DialogTitle className="text-foreground text-xl">Let's Work Together</DialogTitle>
+            <DialogDescription className="text-foreground/60">
               Fill out the form below and we'll get back to you soon.
             </DialogDescription>
           </DialogHeader>
           <div className="grid gap-4 py-4">
             <div className="grid grid-cols-4 items-center gap-4">
-              <Label htmlFor="name" className="text-right text-white/80">
+              <Label htmlFor="name" className="text-right text-foreground/80">
                 Name
               </Label>
               <Input
@@ -83,12 +83,12 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                className="col-span-3 bg-white/5 border border-white/10 text-white"
+                className="col-span-3 bg-white/50 border border-accent/20 text-foreground"
                 required
               />
             </div>
             <div className="grid grid-cols-4 items-center gap-4">
-              <Label htmlFor="email" className="text-right text-white/80">
+              <Label htmlFor="email" className="text-right text-foreground/80">
                 Email
               </Label>
               <Input
@@ -97,12 +97,12 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
                 type="email"
                 value={formData.email}
                 onChange={handleChange}
-                className="col-span-3 bg-white/5 border border-white/10 text-white"
+                className="col-span-3 bg-white/50 border border-accent/20 text-foreground"
                 required
               />
             </div>
             <div className="grid grid-cols-4 items-center gap-4">
-              <Label htmlFor="phone" className="text-right text-white/80">
+              <Label htmlFor="phone" className="text-right text-foreground/80">
                 Phone
               </Label>
               <Input
@@ -111,12 +111,12 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
                 type="tel"
                 value={formData.phone}
                 onChange={handleChange}
-                className="col-span-3 bg-white/5 border border-white/10 text-white"
+                className="col-span-3 bg-white/50 border border-accent/20 text-foreground"
                 required
               />
             </div>
             <div className="grid grid-cols-4 items-center gap-4">
-              <Label htmlFor="message" className="text-right text-white/80">
+              <Label htmlFor="message" className="text-right text-foreground/80">
                 Message
               </Label>
               <Textarea
@@ -124,7 +124,7 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
                 name="message"
                 value={formData.message}
                 onChange={handleChange}
-                className="col-span-3 bg-white/5 border border-white/10 text-white min-h-[100px]"
+                className="col-span-3 bg-white/50 border border-accent/20 text-foreground min-h-[100px]"
                 placeholder="Tell us about your project..."
               />
             </div>
@@ -133,7 +133,7 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
             <Button 
               type="submit" 
               disabled={isSubmitting}
-              className="bg-white text-black hover:bg-white/90 hover:scale-105 transition-all duration-300"
+              className="bg-accent text-white hover:bg-accent/90 hover:scale-105 transition-all duration-300"
             >
               {isSubmitting ? "Submitting..." : "Submit"}
             </Button>

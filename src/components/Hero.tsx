@@ -14,7 +14,7 @@ const Hero = () => {
   return (
     <section className="min-h-screen flex items-center justify-center px-4 pt-20 bg-background relative overflow-hidden">
       {/* Enhanced gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/20"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/10"></div>
       
       {/* Animated background elements */}
       <div className="absolute inset-0">
@@ -25,19 +25,19 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
         <article className="space-y-8">
           <header>
-            <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
+            <h1 className="text-5xl md:text-6xl font-bold text-foreground leading-tight animate-fade-in">
               Turn Ideas Into Profit
             </h1>
             <p className="text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
               Launch, scale, and dominate your market
             </p>
           </header>
-          <p className="text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
+          <p className="text-lg text-foreground/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
             Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.
           </p>
           <ContactFormDialog
             trigger={
-              <Button className="px-8 py-6 text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
+              <Button className="px-8 py-6 text-lg bg-accent text-white hover:bg-accent/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
                 <span>Let's Work Together</span>
                 <ArrowRight className="w-5 h-5" />
               </Button>
@@ -47,15 +47,15 @@ const Hero = () => {
             <div className="space-y-4">
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
                 <span className="text-2xl">🚀</span>
-                <div className="text-xl font-bold text-white">$1B+ in eCommerce Sales Generated for Clients</div>
+                <div className="text-xl font-bold text-foreground">$1B+ in eCommerce Sales Generated for Clients</div>
               </div>
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.7s' }}>
                 <span className="text-2xl">💰</span>
-                <div className="text-xl font-bold text-white">$500M+ Raised via Crowdfunding</div>
+                <div className="text-xl font-bold text-foreground">$500M+ Raised via Crowdfunding</div>
               </div>
               <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.8s' }}>
                 <span className="text-2xl">⏱️</span>
-                <div className="text-xl font-bold text-white">23+ Years Experience</div>
+                <div className="text-xl font-bold text-foreground">23+ Years Experience</div>
               </div>
             </div>
           </footer>
@@ -66,7 +66,7 @@ const Hero = () => {
             <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
             
             {/* Animated border */}
-            <div className="absolute -inset-0.5 bg-gradient-to-r from-accent/50 to-white/30 rounded-3xl blur opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-500 animate-pulse"></div>
+            <div className="absolute -inset-0.5 bg-gradient-to-r from-accent/50 to-accent/30 rounded-3xl blur opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-500 animate-pulse"></div>
             
             <img 
               src="/lovable-uploads/24e117d1-d69a-4745-b616-8c0f9d844a3e.png"
@@ -84,8 +84,8 @@ const Hero = () => {
 
       {/* Scroll indicator - visual cue */}
       <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce cursor-pointer z-20" onClick={scrollToFeatures}>
-        <p className="text-white/70 font-medium text-sm">Scroll to explore</p>
-        <ChevronDown className="h-6 w-6 text-white/70" />
+        <p className="text-foreground/70 font-medium text-sm">Scroll to explore</p>
+        <ChevronDown className="h-6 w-6 text-foreground/70" />
       </div>
     </section>
   );

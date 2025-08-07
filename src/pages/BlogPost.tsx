@@ -101,7 +101,6 @@ const BlogPost = () => {
 
               <p>
                 I ended up living in a favela in Rio. Not metaphorically. Literally.<br />
-                A mattress on the floor. My laptop barely working.<br />
                 Waking up with a mix of panic and shame that most business books don't cover.
               </p>
 

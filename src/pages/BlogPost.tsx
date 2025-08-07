@@ -305,8 +305,12 @@ const BlogPost = () => {
               {/* Author Box */}
               <div className="bg-gradient-to-r from-primary/10 to-accent/10 p-8 rounded-lg border border-accent/20 mt-16">
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="w-16 h-16 bg-gradient-to-r from-accent to-secondary rounded-full flex items-center justify-center">
-                    <span className="text-2xl font-bold text-white">GB</span>
+                  <div className="w-16 h-16 rounded-full overflow-hidden">
+                    <img 
+                      src="/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png" 
+                      alt="Giovanni Brees"
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-foreground">About Giovanni Brees</h3>

@@ -8,18 +8,26 @@ import { Clock, Calendar, User } from "lucide-react";
 const BlogPost = () => {
   useEffect(() => {
     // Set meta tags for SEO
-    document.title = "I Lost Everything. Twice. That's Why I Know How to Build for Real | Giovanni Brees";
+    document.title = "I Lost Everything. Twice. Here's How I Rebuilt It All – Giovanni Brees";
     
     const metaDescription = document.querySelector('meta[name="description"]') || document.createElement('meta');
     metaDescription.setAttribute('name', 'description');
-    metaDescription.setAttribute('content', 'A raw story of losing everything twice and rebuilding from a favela in Rio to owning BYC Group with 5 companies and $500M+ in crowdfunding. Learn the real strategies that work.');
+    metaDescription.setAttribute('content', 'From rock bottom in a Rio favela to leading 5 companies. Learn how Giovanni Brees rebuilt, raised $500M+, and created real results—no fluff.');
     if (!document.querySelector('meta[name="description"]')) {
       document.head.appendChild(metaDescription);
     }
 
+    // Add meta keywords
+    const metaKeywords = document.querySelector('meta[name="keywords"]') || document.createElement('meta');
+    metaKeywords.setAttribute('name', 'keywords');
+    metaKeywords.setAttribute('content', 'Giovanni Brees, entrepreneur story, lost everything, rebuilt business, marketing strategy, AI businesses, crowdfunding expert, Meet Oscar, Veyra, BYC Group, Cafe Lucetti');
+    if (!document.querySelector('meta[name="keywords"]')) {
+      document.head.appendChild(metaKeywords);
+    }
+
     const canonicalUrl = document.querySelector('link[rel="canonical"]') || document.createElement('link');
     canonicalUrl.setAttribute('rel', 'canonical');
-    canonicalUrl.setAttribute('href', 'https://www.giovannibrees.com/blog/lost-everything-twice');
+    canonicalUrl.setAttribute('href', 'https://www.giovannibrees.com/blog/giovanni-brees-lost-everything-twice');
     if (!document.querySelector('link[rel="canonical"]')) {
       document.head.appendChild(canonicalUrl);
     }
@@ -27,14 +35,14 @@ const BlogPost = () => {
     // Set Open Graph tags
     const ogTitle = document.querySelector('meta[property="og:title"]') || document.createElement('meta');
     ogTitle.setAttribute('property', 'og:title');
-    ogTitle.setAttribute('content', 'I Lost Everything. Twice. That\'s Why I Know How to Build for Real');
+    ogTitle.setAttribute('content', 'I Lost Everything. Twice. Here\'s How I Rebuilt It All – Giovanni Brees');
     if (!document.querySelector('meta[property="og:title"]')) {
       document.head.appendChild(ogTitle);
     }
 
     const ogDescription = document.querySelector('meta[property="og:description"]') || document.createElement('meta');
     ogDescription.setAttribute('property', 'og:description');
-    ogDescription.setAttribute('content', 'A raw story of losing everything twice and rebuilding from a favela in Rio to owning BYC Group with 5 companies and $500M+ in crowdfunding.');
+    ogDescription.setAttribute('content', 'From rock bottom in a Rio favela to leading 5 companies. Learn how Giovanni Brees rebuilt, raised $500M+, and created real results—no fluff.');
     if (!document.querySelector('meta[property="og:description"]')) {
       document.head.appendChild(ogDescription);
     }
@@ -44,6 +52,33 @@ const BlogPost = () => {
     ogType.setAttribute('content', 'article');
     if (!document.querySelector('meta[property="og:type"]')) {
       document.head.appendChild(ogType);
+    }
+
+    // Add JSON-LD structured data
+    const jsonLd = document.querySelector('script[type="application/ld+json"]') || document.createElement('script');
+    jsonLd.setAttribute('type', 'application/ld+json');
+    jsonLd.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "I Lost Everything. Twice. That's Why I Know How to Build for Real.",
+      "description": "From rock bottom in Rio to founder of BYC Group, Giovanni Brees shares how he rebuilt and grew real companies using tested strategies.",
+      "author": {
+        "@type": "Person",
+        "name": "Giovanni Brees"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Giovanni Brees",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.giovannibrees.com/logo.png"
+        }
+      },
+      "datePublished": "2025-08-07",
+      "url": "https://www.giovannibrees.com/blog/giovanni-brees-lost-everything-twice"
+    });
+    if (!document.querySelector('script[type="application/ld+json"]')) {
+      document.head.appendChild(jsonLd);
     }
 
     // Cleanup function
@@ -95,6 +130,7 @@ const BlogPost = () => {
           {/* Article Content */}
           <article className="prose prose-lg max-w-none">
             <div className="space-y-8 text-lg leading-relaxed">
+              <h2 className="text-3xl font-bold mb-4 text-foreground">My Story – From Favela to Founder</h2>
               <p className="text-xl font-medium text-foreground">
                 The second time was worse.
               </p>
@@ -135,6 +171,7 @@ const BlogPost = () => {
                 </ul>
               </div>
 
+              <h2 className="text-3xl font-bold mb-4 text-foreground">Why This Blog Exists</h2>
               <p className="text-xl font-medium">
                 This blog isn't a humblebrag. It's a promise.
               </p>
@@ -149,7 +186,7 @@ const BlogPost = () => {
               </p>
 
               <div className="bg-gradient-to-r from-secondary/10 to-accent/10 p-8 rounded-lg border border-secondary/20 my-12">
-                <h3 className="text-xl font-bold mb-6 text-foreground">What you'll learn:</h3>
+                <h2 className="text-xl font-bold mb-6 text-foreground">What You'll Learn:</h2>
                 <ul className="space-y-3 text-foreground">
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
@@ -180,7 +217,8 @@ const BlogPost = () => {
               </p>
 
               <div className="bg-gradient-to-r from-primary/5 to-accent/5 p-8 rounded-lg border border-primary/20 my-12">
-                <h3 className="text-xl font-bold mb-4 text-foreground">If you've ever:</h3>
+                <h2 className="text-xl font-bold mb-4 text-foreground">Who This Is For:</h2>
+                <p className="mb-4 text-foreground">If you've ever:</p>
                 <ul className="space-y-3 text-foreground">
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
@@ -209,6 +247,23 @@ const BlogPost = () => {
               <div className="text-right mt-12">
                 <p className="text-2xl font-bold bg-gradient-to-r from-accent to-secondary bg-clip-text text-transparent">
                   — Giovanni
+                </p>
+              </div>
+
+              {/* Author Box */}
+              <div className="bg-gradient-to-r from-primary/10 to-accent/10 p-8 rounded-lg border border-accent/20 mt-16">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="w-16 h-16 bg-gradient-to-r from-accent to-secondary rounded-full flex items-center justify-center">
+                    <span className="text-2xl font-bold text-white">GB</span>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-foreground">About Giovanni Brees</h3>
+                    <p className="text-muted">Founder & Entrepreneur</p>
+                  </div>
+                </div>
+                <p className="text-foreground leading-relaxed">
+                  Giovanni Brees is the founder of BYC Group, Meet Oscar, Veyra and Cafe Lucetti. He's helped launch 4,500+ products and rebuild businesses from scratch. 
+                  <a href="/" className="text-accent hover:underline ml-1">Learn more at giovannibrees.com</a>
                 </p>
               </div>
             </div>

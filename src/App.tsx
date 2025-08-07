@@ -10,6 +10,7 @@ import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import CookiePolicy from "@/pages/CookiePolicy";
 import FindMe from "@/pages/FindMe";
 import Sitemap from "@/pages/Sitemap";
+import BlogPost from "@/pages/BlogPost";
 import ScrollToTop from "@/components/ScrollToTop";
 
 const queryClient = new QueryClient();
@@ -30,6 +31,7 @@ function App() {
               <Route path="/cookies" element={<CookiePolicy />} />
               <Route path="/find-me" element={<FindMe />} />
               <Route path="/sitemap" element={<Sitemap />} />
+              <Route path="/blog/lost-everything-twice" element={<BlogPost />} />
             </Routes>
           </BrowserRouter>
         </TooltipProvider>

@@ -1,0 +1,225 @@
+import { useEffect } from "react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { Badge } from "@/components/ui/badge";
+import { Separator } from "@/components/ui/separator";
+import { Clock, Calendar, User } from "lucide-react";
+
+const BlogPost = () => {
+  useEffect(() => {
+    // Set meta tags for SEO
+    document.title = "I Lost Everything. Twice. That's Why I Know How to Build for Real | Giovanni Brees";
+    
+    const metaDescription = document.querySelector('meta[name="description"]') || document.createElement('meta');
+    metaDescription.setAttribute('name', 'description');
+    metaDescription.setAttribute('content', 'A raw story of losing everything twice and rebuilding from a favela in Rio to owning BYC Group with 5 companies and $500M+ in crowdfunding. Learn the real strategies that work.');
+    if (!document.querySelector('meta[name="description"]')) {
+      document.head.appendChild(metaDescription);
+    }
+
+    const canonicalUrl = document.querySelector('link[rel="canonical"]') || document.createElement('link');
+    canonicalUrl.setAttribute('rel', 'canonical');
+    canonicalUrl.setAttribute('href', 'https://www.giovannibrees.com/blog/lost-everything-twice');
+    if (!document.querySelector('link[rel="canonical"]')) {
+      document.head.appendChild(canonicalUrl);
+    }
+
+    // Set Open Graph tags
+    const ogTitle = document.querySelector('meta[property="og:title"]') || document.createElement('meta');
+    ogTitle.setAttribute('property', 'og:title');
+    ogTitle.setAttribute('content', 'I Lost Everything. Twice. That\'s Why I Know How to Build for Real');
+    if (!document.querySelector('meta[property="og:title"]')) {
+      document.head.appendChild(ogTitle);
+    }
+
+    const ogDescription = document.querySelector('meta[property="og:description"]') || document.createElement('meta');
+    ogDescription.setAttribute('property', 'og:description');
+    ogDescription.setAttribute('content', 'A raw story of losing everything twice and rebuilding from a favela in Rio to owning BYC Group with 5 companies and $500M+ in crowdfunding.');
+    if (!document.querySelector('meta[property="og:description"]')) {
+      document.head.appendChild(ogDescription);
+    }
+
+    const ogType = document.querySelector('meta[property="og:type"]') || document.createElement('meta');
+    ogType.setAttribute('property', 'og:type');
+    ogType.setAttribute('content', 'article');
+    if (!document.querySelector('meta[property="og:type"]')) {
+      document.head.appendChild(ogType);
+    }
+
+    // Cleanup function
+    return () => {
+      document.title = "Giovanni Brees - Digital Marketing & AI Expert";
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', 'Digital Marketing & AI Expert helping businesses grow through innovative strategies and cutting-edge technology solutions.');
+    };
+  }, []);
+
+  return (
+    <main className="relative w-full overflow-x-hidden pt-16">
+      <Navbar />
+      
+      {/* Hero Section */}
+      <section className="min-h-screen bg-gradient-to-br from-background via-primary/5 to-accent/10 py-20">
+        <div className="container mx-auto px-4 max-w-4xl">
+          {/* Article Meta */}
+          <div className="flex flex-wrap items-center gap-4 mb-8 text-muted">
+            <Badge variant="secondary" className="bg-accent/10 text-accent">
+              Entrepreneurship
+            </Badge>
+            <div className="flex items-center gap-2">
+              <User className="w-4 h-4" />
+              <span>Giovanni Brees</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Calendar className="w-4 h-4" />
+              <span>March 10, 2025</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Clock className="w-4 h-4" />
+              <span>8 min read</span>
+            </div>
+          </div>
+
+          {/* Main Title */}
+          <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-8 bg-gradient-to-r from-foreground via-foreground to-accent bg-clip-text text-transparent">
+            I Lost Everything. Twice. That's Why I Know How to Build for Real.
+          </h1>
+
+          {/* Subtitle */}
+          <p className="text-xl md:text-2xl text-muted leading-relaxed mb-12">
+            Most people tell their success story when they've won. I'm writing this because I didn't just lose once—I lost everything twice.
+          </p>
+
+          <Separator className="mb-12" />
+
+          {/* Article Content */}
+          <article className="prose prose-lg max-w-none">
+            <div className="space-y-8 text-lg leading-relaxed">
+              <p className="text-xl font-medium text-foreground">
+                The second time was worse.
+              </p>
+
+              <p>
+                I ended up living in a favela in Rio. Not metaphorically. Literally.<br />
+                A mattress on the floor. My laptop barely working.<br />
+                Waking up with a mix of panic and shame that most business books don't cover.
+              </p>
+
+              <p>
+                No capital. No co-founders. No safety net.<br />
+                Just one question repeating in my head: <em>"Can I really rebuild again?"</em>
+              </p>
+
+              <div className="bg-gradient-to-r from-accent/5 to-secondary/5 p-8 rounded-lg border border-accent/20 my-12">
+                <h2 className="text-2xl font-bold mb-6 text-foreground">Fast-forward to today:</h2>
+                <ul className="space-y-3 text-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    I own the BYC Group, a group of 5 companies in the marketing and AI space
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    We've raised over $500 million in crowdfunding alone
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    Trusted by some of the world's most iconic brands
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    I run new business like Meet Oscar and Veyra
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    And somehow, I even started a premium coffee brand (Cafe Lucetti) because… why not
+                  </li>
+                </ul>
+              </div>
+
+              <p className="text-xl font-medium">
+                This blog isn't a humblebrag. It's a promise.
+              </p>
+
+              <p>
+                I'm not here to sell you the "morning routine of millionaires."
+              </p>
+
+              <p>
+                I'm here to show you how I actually did it.<br />
+                And how you can too.
+              </p>
+
+              <div className="bg-gradient-to-r from-secondary/10 to-accent/10 p-8 rounded-lg border border-secondary/20 my-12">
+                <h3 className="text-xl font-bold mb-6 text-foreground">What you'll learn:</h3>
+                <ul className="space-y-3 text-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    The Reddit strategy we used to get 5,704 leads—before spending a cent on ads
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    The influencer playbook that works even when no one knows your name
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    What 4,500+ product launches taught me about human behavior
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    Why AI isn't a gimmick—and how we're using it inside real businesses
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    How to build back better when the first version breaks you
+                  </li>
+                </ul>
+              </div>
+
+              <p>
+                And yeah, I'll talk about failure.<br />
+                Because that's where the sharpest edges of growth live.
+              </p>
+
+              <div className="bg-gradient-to-r from-primary/5 to-accent/5 p-8 rounded-lg border border-primary/20 my-12">
+                <h3 className="text-xl font-bold mb-4 text-foreground">If you've ever:</h3>
+                <ul className="space-y-3 text-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    Hit rock bottom
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    Looking to build from nothing
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    Or want to grow something real
+                  </li>
+                </ul>
+                <p className="mt-6 text-lg font-medium">You'll feel at home here.</p>
+              </div>
+
+              <p className="text-xl font-medium">
+                Let's build smart, bold, and for the long haul.
+              </p>
+
+              <p className="text-lg">
+                See you in the next post.
+              </p>
+
+              <div className="text-right mt-12">
+                <p className="text-2xl font-bold bg-gradient-to-r from-accent to-secondary bg-clip-text text-transparent">
+                  — Giovanni
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+};
+
+export default BlogPost;

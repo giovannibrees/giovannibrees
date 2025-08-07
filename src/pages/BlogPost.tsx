@@ -86,7 +86,7 @@ const BlogPost = () => {
           </h1>
 
           {/* Subtitle */}
-          <p className="text-xl md:text-2xl text-muted leading-relaxed mb-12">
+          <p className="text-xl md:text-2xl text-foreground leading-relaxed mb-12">
             Most people tell their success story when they've won. I'm writing this because I didn't just lose once—I lost everything twice.
           </p>
 

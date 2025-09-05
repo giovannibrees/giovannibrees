@@ -11,6 +11,7 @@ import CookiePolicy from "@/pages/CookiePolicy";
 import FindMe from "@/pages/FindMe";
 import Sitemap from "@/pages/Sitemap";
 import BlogPost from "@/pages/BlogPost";
+import BlogPostReddit from "@/pages/BlogPostReddit";
 import ScrollToTop from "@/components/ScrollToTop";
 
 const queryClient = new QueryClient();
@@ -33,6 +34,7 @@ function App() {
               <Route path="/sitemap" element={<Sitemap />} />
               <Route path="/blog/lost-everything-twice" element={<BlogPost />} />
               <Route path="/blog/giovanni-brees-lost-everything-twice" element={<BlogPost />} />
+              <Route path="/blog/reddit-strategy-32k-month" element={<BlogPostReddit />} />
             </Routes>
           </BrowserRouter>
         </TooltipProvider>

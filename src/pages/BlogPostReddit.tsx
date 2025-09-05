@@ -414,7 +414,7 @@ const BlogPostReddit = () => {
                   </div>
                 </div>
                 <p className="text-foreground leading-relaxed">
-                  I own the BYC Group, a group of 6 companies in the marketing and AI space and am an expert in unconventional marketing strategies. He's helped businesses generate millions in revenue through platforms like Reddit, crowdfunding, and AI-powered tools.
+                  Giovanni owns the BYC Group, a group of 6 companies in the marketing and AI space and is an expert in unconventional marketing strategies. He's helped businesses generate millions in revenue through platforms like Reddit, crowdfunding, and AI-powered tools. 
                   <a href="/" className="text-accent hover:underline ml-1">Learn more at giovannibrees.com</a>
                 </p>
               </div>

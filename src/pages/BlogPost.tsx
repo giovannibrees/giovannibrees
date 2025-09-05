@@ -238,7 +238,7 @@ const BlogPost = () => {
                 <ul className="space-y-3 text-foreground">
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    The Reddit strategy we used to get 5,704 leads—before spending a cent on ads
+                    The Reddit strategy we used to get 5,704 leads, before spending a cent on ads
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>

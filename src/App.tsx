@@ -32,7 +32,6 @@ function App() {
               <Route path="/cookies" element={<CookiePolicy />} />
               <Route path="/find-me" element={<FindMe />} />
               <Route path="/sitemap" element={<Sitemap />} />
-              <Route path="/blog/lost-everything-twice" element={<BlogPost />} />
               <Route path="/blog/giovanni-brees-lost-everything-twice" element={<BlogPost />} />
               <Route path="/blog/reddit-strategy-32k-month" element={<BlogPostReddit />} />
             </Routes>

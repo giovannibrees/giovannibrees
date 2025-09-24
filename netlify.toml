@@ -4,9 +4,28 @@
   publish = "dist"
   command = "npm run build"
 
-# The following redirect is crucial for single page applications
-# It tells Netlify to serve the index.html for any route that doesn't exist
-# But excludes files with extensions to prevent redirect issues with search engines
+# Exclude static files and XML from SPA redirect
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap.xml"
+  status = 200
+  force = false
+
+[[redirects]]
+  from = "/robots.txt"
+  to = "/robots.txt"
+  status = 200
+  force = false
+
+# SPA redirect for all other routes (excluding static files)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
+  conditions = {Role = ["admin"]}
+
+# Main SPA redirect with proper exclusions
 [[redirects]]
   from = "/*"
   to = "/index.html"

@@ -1,4 +1,4 @@
-
+# Allow all web crawlers
 User-agent: *
 Allow: /
 
@@ -18,6 +18,9 @@ Allow: /
 User-agent: AdsBot-Google
 Allow: /
 
+# Disallow crawling of admin areas (if any)
+Disallow: /admin/
+Disallow: /_netlify/
+
 # Sitemaps
 Sitemap: https://giovannibrees.com/sitemap.xml
-

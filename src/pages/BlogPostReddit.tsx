@@ -191,7 +191,7 @@ const BlogPostReddit = () => {
               </p>
 
               <p>
-                <strong>A simple AI headshot generator we acquired for $2K.</strong>
+                <strong>A simple AI profile generator we acquired for $2K or Meet Oscar, The AI Agent for High-Stakes Communication.</strong>
               </p>
 
               <p>

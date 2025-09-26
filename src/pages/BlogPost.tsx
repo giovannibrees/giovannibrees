@@ -198,7 +198,7 @@ const BlogPost = () => {
                 <ul className="space-y-3 text-foreground">
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    I own the BYC Group, a group of 5 companies in the marketing and AI space
+                    I own the BYC Group, a group of 6 companies in the marketing and AI space
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
@@ -224,11 +224,11 @@ const BlogPost = () => {
                 This blog isn't a humblebrag. It's a promise.
               </p>
 
-              <p>
+              <p className="text-xl font-medium">
                 I'm not here to sell you the "morning routine of millionaires."
               </p>
 
-              <p>
+              <p className="text-xl font-medium">
                 I'm here to show you how I actually did it.<br />
                 And how you can too.
               </p>

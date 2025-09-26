@@ -4,6 +4,13 @@
   publish = "dist"
   command = "npm run build"
 
+# Redirect www to non-www (canonical domain)
+[[redirects]]
+  from = "https://www.giovannibrees.com/*"
+  to = "https://giovannibrees.com/:splat"
+  status = 301
+  force = true
+
 # Exclude static files and XML from SPA redirect
 [[redirects]]
   from = "/sitemap.xml"

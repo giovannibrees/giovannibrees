@@ -40,7 +40,6 @@ const Sitemap = () => {
     { title: "Find Me", path: "/find-me", description: "Connect with Giovanni Brees across social and professional networks." },
     { title: "Privacy Policy", path: "/privacy", description: "Review our privacy practices and how we protect your information." },
     { title: "Cookie Policy", path: "/cookies", description: "Learn about how we use cookies and similar technologies." },
-    { title: "Sitemap", path: "/sitemap", description: "Navigate to all pages on the Giovanni Brees website." },
   ];
 
   const blogPosts = [

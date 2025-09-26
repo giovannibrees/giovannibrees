@@ -26,7 +26,7 @@ const Hero = () => {
             </p>
           </header>
           <p className="text-base sm:text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            Hi, I'm Giovanni Brees. As a founder, product launch expert, and growth strategist, I've built and scaled multiple ventures, and help entrepreneurs and businesses bring ideas to market, scale their brands, and drive explosive growth, sustained growth.
+            Hi, I'm Giovanni Brees. You have a brilliant idea, but the gap between 'idea' and 'profitable business' can feel impossible to cross. I know that feeling, I've lived it. As a founder and growth strategist, I've spent the last 23 years not just launching, but scaling multiple ventures to market dominance. Now, I help entrepreneurs and established businesses finally close that gap: bringing their ideas to market, skyrocketing their brands, and driving sustainable, explosive growth.
           </p>
           <div className="flex items-center">
             <ContactFormDialog

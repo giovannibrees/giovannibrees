@@ -43,6 +43,12 @@ const Sitemap = () => {
     { title: "Sitemap", path: "/sitemap", description: "Navigate to all pages on the Giovanni Brees website." },
   ];
 
+  const blogPosts = [
+    { title: "Giovanni Brees Lost Everything Twice", path: "/blog/giovanni-brees-lost-everything-twice", description: "The entrepreneurial journey of Giovanni Brees through failures and successes." },
+    { title: "Reddit Strategy: $32K/Month", path: "/blog/reddit-strategy-32k-month", description: "How we used Reddit to generate $32,605 per month with strategic marketing." },
+    { title: "Reddit Playbook: 5-Step Strategy", path: "/blog/reddit-playbook-32k-month", description: "Complete playbook for using Reddit comments to generate consistent revenue." },
+  ];
+
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Navbar />
@@ -68,6 +74,7 @@ const Sitemap = () => {
               href="/sitemap.xml" 
               target="_blank" 
               rel="noopener noreferrer"
+              className="inline-block"
             >
               <Button variant="outline" size="sm" className="border-amber-500/50 text-amber-400 hover:bg-amber-500/10 flex items-center gap-2">
                 <span>View XML Sitemap</span>
@@ -93,6 +100,22 @@ const Sitemap = () => {
                   >
                     <h3 className="font-medium mb-2 text-white">{page.title}</h3>
                     <p className="text-sm text-white/70">{page.description}</p>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <h2 className="text-xl font-semibold mb-4 text-white">Blog Posts</h2>
+              <div className="grid md:grid-cols-2 gap-4">
+                {blogPosts.map((post) => (
+                  <Link 
+                    key={post.path} 
+                    to={post.path}
+                    className="p-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-lg transition-colors"
+                  >
+                    <h3 className="font-medium mb-2 text-white">{post.title}</h3>
+                    <p className="text-sm text-white/70">{post.description}</p>
                   </Link>
                 ))}
               </div>

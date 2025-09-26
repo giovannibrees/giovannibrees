@@ -13,7 +13,7 @@ const Download = () => {
             Ready to Transform Your Idea?
           </h2>
           <p className="text-xl text-white/60 max-w-2xl mx-auto">
-            Let's discuss how we can turn your vision into a successful business. Book a strategy session today.
+            Stop guessing and start executing. Let's discuss how we can turn your vision into a successful, scalable business. Your strategy session is the first step to guaranteed growth.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <ContactFormDialog

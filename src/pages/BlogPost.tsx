@@ -178,7 +178,7 @@ const BlogPost = () => {
           {/* Article Content */}
           <article className="prose prose-lg max-w-none">
             <div className="space-y-8 text-lg leading-relaxed">
-              <h2 className="text-3xl font-bold mb-4 text-foreground">My Story – From Favela to Founder</h2>
+              <h2 className="text-3xl font-bold mb-4 text-foreground">My Story</h2>
               <p className="text-xl font-medium text-foreground">
                 The second time was worse.
               </p>

@@ -425,7 +425,7 @@ const BlogPostRedditPlaybook = () => {
                 <img 
                   src="/lovable-uploads/b1a5eac0-185d-45fc-9739-28b7b67ba00b.png" 
                   alt="Giovanni Brees" 
-                  className="w-16 h-16 rounded-full object-cover"
+                  className="w-16 h-16 rounded-full object-cover object-top"
                 />
                 <div>
                   <p className="font-semibold text-lg">— Giovanni</p>

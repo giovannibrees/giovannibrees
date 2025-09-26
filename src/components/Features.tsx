@@ -5,17 +5,17 @@ const Features = () => {
   const features = [
     {
       icon: <Rocket className="w-6 h-6 text-white" />,
-      title: "Product Strategy",
+      title: "Craft a Bulletproof Product Roadmap",
       description: "Develop clear, actionable roadmaps that align with your business goals and market opportunities"
     },
     {
       icon: <Target className="w-6 h-6 text-white" />,
-      title: "Launch Execution",
+      title: "Execute Flawless, High-Impact Launches",
       description: "Execute flawless product launches with proven methodologies and market-tested frameworks"
     },
     {
       icon: <Lightbulb className="w-6 h-6 text-white" />,
-      title: "Growth Consulting",
+      title: "Engineer Sustainable, Data-Driven Growth",
       description: "Scale your product with data-driven strategies and optimize for sustainable growth"
     }
   ];

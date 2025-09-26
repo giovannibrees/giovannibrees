@@ -388,7 +388,7 @@ const BlogPostReddit = () => {
                 It just rewards effort most marketers won't put in.
               </p>
 
-              <p className="text-lg">
+              <p className="text-xl font-medium">
                 Which is exactly why it works.
               </p>
 

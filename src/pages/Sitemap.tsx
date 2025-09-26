@@ -45,7 +45,6 @@ const Sitemap = () => {
   const blogPosts = [
     { title: "I lost everything twice", path: "/blog/giovanni-brees-lost-everything-twice", description: "The entrepreneurial journey of Giovanni Brees through failures and successes." },
     { title: "Reddit Strategy: $32K/Month", path: "/blog/reddit-strategy-32k-month", description: "How we used Reddit to generate $32,605 per month with strategic marketing." },
-    { title: "Reddit Playbook: 5-Step Strategy", path: "/blog/reddit-playbook-32k-month", description: "Complete playbook for using Reddit comments to generate consistent revenue." },
   ];
 
   return (

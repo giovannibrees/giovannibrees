@@ -32,11 +32,21 @@
   status = 200
   force = false
 
+# SEO and tracking optimization headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Robots-Tag = "index, follow, max-snippet:-1, max-image-preview:large"
+
 # Make sure XML files are served with the correct content type
 [[headers]]
   for = "*.xml"
   [headers.values]
     Content-Type = "application/xml; charset=UTF-8"
+    Cache-Control = "public, max-age=86400"
 
 # Specific rule for sitemap.xml to ensure it's properly served
 [[headers]]
@@ -44,3 +54,11 @@
   [headers.values]
     Content-Type = "application/xml; charset=UTF-8"
     X-Content-Type-Options = "nosniff"
+    Cache-Control = "public, max-age=86400"
+
+# Blog post specific headers for better SEO indexing
+[[headers]]
+  for = "/blog/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Robots-Tag = "index, follow, max-snippet:-1, max-image-preview:large"

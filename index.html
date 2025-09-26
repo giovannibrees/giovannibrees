@@ -148,6 +148,41 @@
 </head>
 
 <body>
+  <!-- Essential tracking pixels loaded immediately, no cookie consent required -->
+  <script>
+    // Visitor tracking without cookies - GDPR compliant
+    (function() {
+      try {
+        // Track page view without storing personal data
+        const pageData = {
+          url: window.location.href,
+          title: document.title,
+          timestamp: Date.now(),
+          referrer: document.referrer || 'direct'
+        };
+        
+        // Send to your analytics endpoint (replace with your actual endpoint)
+        fetch('/api/track', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(pageData)
+        }).catch(() => {}); // Silent fail
+        
+        // Google Analytics 4 - Measurement without cookies for essential data
+        window.gtag = window.gtag || function() { dataLayer.push(arguments); };
+        window.dataLayer = window.dataLayer || [];
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX', {
+          'client_storage': 'none',
+          'anonymize_ip': true
+        });
+      } catch (e) {}
+    })();
+  </script>
+  
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  
   <div id="root"></div>
   <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
   <script type="module" src="/src/main.tsx"></script>

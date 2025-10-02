@@ -22,7 +22,7 @@ const Hero = () => {
               Turn Ideas Into Profit
             </h1>
             <p className="text-lg sm:text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
-              Launch, scale, and dominate your market
+              20+ Years of Founder-Led Product & Growth Strategy.
             </p>
           </header>
           <p className="text-base sm:text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>

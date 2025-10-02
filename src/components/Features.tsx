@@ -21,46 +21,41 @@ const Features = () => {
   ];
 
   return (
-    <section id="features" className="py-32 bg-background relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-secondary/50 via-background to-background"></div>
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,hsl(45_93%_47%/0.05),transparent_70%)]"></div>
+    <section id="features" className="py-24 bg-background relative overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-b from-secondary/30 via-background to-background"></div>
       
       <div className="max-w-7xl mx-auto px-4 relative z-10">
-        {/* Premium Centered Header */}
-        <div className="text-center space-y-6 mb-20">
-          <h2 className="text-5xl md:text-6xl font-bold text-white tracking-tight">
-            Expert Product <span className="text-gradient">Leadership</span>
+        {/* Centered Header */}
+        <div className="text-center space-y-4 mb-16">
+          <h2 className="text-4xl md:text-5xl font-bold text-white">
+            Expert Product Leadership
           </h2>
-          <p className="text-xl md:text-2xl text-white/70 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl text-white/80 max-w-3xl mx-auto leading-relaxed">
             From concept to launch, I bring extensive experience in product development, go-to-market strategy, and startup scaling to help your business succeed.
           </p>
         </div>
         
-        {/* Premium Three Column Layout */}
-        <div className="grid md:grid-cols-3 gap-8 lg:gap-10">
+        {/* Three Column Layout */}
+        <div className="grid md:grid-cols-3 gap-8">
           {features.map((feature, index) => (
             <Card 
               key={index} 
-              className="relative p-10 hover-lift glass-premium group transition-all duration-500 border-white/20 hover:border-accent/50 overflow-hidden"
+              className="p-8 bg-secondary/50 backdrop-blur-sm hover:-translate-y-2 transition-all duration-300 border-white/10 hover:border-accent/50"
             >
-              {/* Premium background glow */}
-              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              
-              {/* Premium Icon with Enhanced Glow */}
-              <div className="relative mb-8">
-                <div className="absolute inset-0 bg-gradient-to-br from-accent/40 to-accent/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500"></div>
-                <div className="relative w-24 h-24 rounded-3xl bg-gradient-to-br from-accent/30 to-accent/10 flex items-center justify-center group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 border-2 border-accent/30 group-hover:border-accent/50 shadow-2xl">
+              {/* Icon */}
+              <div className="relative mb-6">
+                <div className="w-16 h-16 rounded-2xl bg-accent/20 flex items-center justify-center border border-accent/30">
                   <div className="text-accent">
                     {feature.icon}
                   </div>
                 </div>
               </div>
               
-              <div className="space-y-4 relative">
-                <h3 className="text-2xl md:text-3xl font-bold text-white group-hover:text-accent transition-colors duration-500 leading-tight">
+              <div className="space-y-3">
+                <h3 className="text-2xl font-bold text-white">
                   {feature.title}
                 </h3>
-                <p className="text-white/80 text-lg leading-relaxed">
+                <p className="text-white/80 leading-relaxed">
                   {feature.description}
                 </p>
               </div>

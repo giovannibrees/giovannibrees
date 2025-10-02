@@ -39,6 +39,10 @@ export default {
           DEFAULT: "#8989DE",
           foreground: "#FFFFFF",
         },
+        highlight: {
+          DEFAULT: "#F59E0B",
+          foreground: "#000000",
+        },
         muted: {
           DEFAULT: "#828179",
           foreground: "#FAFAF8",

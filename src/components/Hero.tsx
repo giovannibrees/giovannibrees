@@ -38,22 +38,33 @@ const Hero = () => {
               }
             />
           </div>
-          <footer className="grid grid-cols-1 gap-6 sm:gap-8 pt-6 sm:pt-8">
-            <div className="space-y-3 sm:space-y-4">
-              <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.6s' }}>
-                <span className="text-xl sm:text-2xl">🚀</span>
-                <div className="text-lg sm:text-xl font-bold text-white">$1B+ in eCommerce Sales Generated for Clients</div>
-              </div>
-              <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.7s' }}>
-                <span className="text-xl sm:text-2xl">💰</span>
-                <div className="text-lg sm:text-xl font-bold text-white">$500M+ Raised via Crowdfunding</div>
-              </div>
-              <div className="flex items-center gap-3 animate-fade-in hover-lift" style={{ animationDelay: '0.8s' }}>
-                <span className="text-xl sm:text-2xl">⏱️</span>
-                <div className="text-lg sm:text-xl font-bold text-white">23+ Years Experience</div>
+          
+          {/* Dedicated Metrics Bar */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-8 sm:pt-10 animate-fade-in" style={{ animationDelay: '0.6s' }}>
+            <div className="relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-highlight/20 to-highlight/10 rounded-xl blur-xl group-hover:blur-2xl transition-all duration-300"></div>
+              <div className="relative glass-effect rounded-xl p-6 text-center hover-lift border-highlight/20 hover:border-highlight/40 transition-all duration-300">
+                <div className="text-3xl sm:text-4xl font-bold text-highlight mb-2">$1B+</div>
+                <div className="text-sm sm:text-base text-white/80 font-medium">eCommerce Sales Generated</div>
               </div>
             </div>
-          </footer>
+            
+            <div className="relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-highlight/20 to-highlight/10 rounded-xl blur-xl group-hover:blur-2xl transition-all duration-300"></div>
+              <div className="relative glass-effect rounded-xl p-6 text-center hover-lift border-highlight/20 hover:border-highlight/40 transition-all duration-300">
+                <div className="text-3xl sm:text-4xl font-bold text-highlight mb-2">$500M+</div>
+                <div className="text-sm sm:text-base text-white/80 font-medium">Raised via Crowdfunding</div>
+              </div>
+            </div>
+            
+            <div className="relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-highlight/20 to-highlight/10 rounded-xl blur-xl group-hover:blur-2xl transition-all duration-300"></div>
+              <div className="relative glass-effect rounded-xl p-6 text-center hover-lift border-highlight/20 hover:border-highlight/40 transition-all duration-300">
+                <div className="text-3xl sm:text-4xl font-bold text-highlight mb-2">23+</div>
+                <div className="text-sm sm:text-base text-white/80 font-medium">Years Experience</div>
+              </div>
+            </div>
+          </div>
         </article>
         <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
           <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-full max-w-md mx-auto group max-h-[350px]">

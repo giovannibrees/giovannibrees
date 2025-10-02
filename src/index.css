@@ -5,8 +5,36 @@
  
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 20 14.3% 4.1%;
+    /* Background colors */
+    --background: 210 19% 5%;
+    --background-elevated: 216 22% 9%;
+    --panel-card: 213 23% 8%;
+    
+    /* Text colors */
+    --foreground: 212 52% 94%;
+    --text-primary: 212 52% 94%;
+    --text-secondary: 218 19% 71%;
+    --text-muted: 217 10% 53%;
+    --text-disabled: 213 12% 43%;
+    
+    /* Brand colors */
+    --primary: 188 86% 53%;
+    --primary-hover: 189 84% 45%;
+    --primary-pressed: 194 86% 43%;
+    
+    /* Accent colors */
+    --accent-warm: 40 87% 70%;
+    --accent-warm-hover: 38 76% 65%;
+    
+    /* UI elements */
+    --border: 213 25% 16%;
+    --input: 212 32% 8%;
+    --input-stroke: 213 29% 20%;
+    
+    /* Gradient colors */
+    --gradient-start: 187 92% 69%;
+    --gradient-end: 188 86% 53%;
+    
     --radius: 1.2rem;
   }
   body {
@@ -24,7 +52,8 @@
 }
 
 .glass-effect {
-  @apply bg-white/5 backdrop-blur-lg border border-white/10;
+  @apply bg-panel-card/80 backdrop-blur-lg border border-border;
+  box-shadow: 0 8px 32px rgba(2, 12, 20, 0.6);
 }
 
 .hover-lift {

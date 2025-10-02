@@ -20,35 +20,37 @@ export default {
     extend: {
       fontFamily: {
         'logo': ['Playfair Display', 'serif'],
-        'sans': ['Inter', 'sans-serif'],
-        'serif': ['Source Serif 4', 'serif'],
       },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
-        background: "hsl(var(--background))",
-        'background-elevated': "hsl(var(--background-elevated))",
-        'panel-card': "hsl(var(--panel-card))",
-        foreground: "hsl(var(--foreground))",
-        'text-primary': "hsl(var(--text-primary))",
-        'text-secondary': "hsl(var(--text-secondary))",
-        'text-muted': "hsl(var(--text-muted))",
-        'text-disabled': "hsl(var(--text-disabled))",
+        background: "#0F1115",
+        foreground: "#FFFFFF",
         primary: {
-          DEFAULT: "hsl(var(--primary))",
-          hover: "hsl(var(--primary-hover))",
-          pressed: "hsl(var(--primary-pressed))",
-          foreground: "hsl(var(--text-primary))",
+          DEFAULT: "#141413",
+          foreground: "#FFFFFF",
         },
-        'accent-warm': {
-          DEFAULT: "hsl(var(--accent-warm))",
-          hover: "hsl(var(--accent-warm-hover))",
-          foreground: "hsl(var(--background))",
+        secondary: {
+          DEFAULT: "#E6E4DD",
+          foreground: "#141413",
         },
-        'input-stroke': "hsl(var(--input-stroke))",
-        'gradient-start': "hsl(var(--gradient-start))",
-        'gradient-end': "hsl(var(--gradient-end))",
+        accent: {
+          DEFAULT: "#8989DE",
+          foreground: "#FFFFFF",
+        },
+        highlight: {
+          DEFAULT: "#F59E0B",
+          foreground: "#000000",
+        },
+        muted: {
+          DEFAULT: "#828179",
+          foreground: "#FAFAF8",
+        },
+        card: {
+          DEFAULT: "#FFFFFF",
+          foreground: "#141413",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",

@@ -6,17 +6,17 @@ const Features = () => {
     {
       icon: <Rocket className="w-6 h-6 text-white" />,
       title: "Craft a Bulletproof Product Roadmap",
-      description: "Develop clear, actionable roadmaps that align with your business goals and market opportunities"
+      description: "Develop the winning strategy: Stop guessing. Develop clear, de-risked roadmaps that perfectly align your business goals with proven market opportunities."
     },
     {
       icon: <Target className="w-6 h-6 text-white" />,
       title: "Execute Flawless, High-Impact Launches",
-      description: "Execute flawless product launches with proven methodologies and market-tested frameworks"
+      description: "Guarantee your market entry: Execute flawless product launches using market-tested framework to maximize immediate impact and traction."
     },
     {
       icon: <Lightbulb className="w-6 h-6 text-white" />,
       title: "Engineer Sustainable, Data-Driven Growth",
-      description: "Scale your product with data-driven strategies and optimize for sustainable growth"
+      description: "Optimize for long-term profit: Implement data-driven growth loops and scaling strategies to ensure your product delivers predictable, sustainable, and explosive long-term profit."
     }
   ];
 

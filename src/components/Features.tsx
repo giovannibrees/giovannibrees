@@ -21,16 +21,15 @@ const Features = () => {
   ];
 
   return (
-    <section id="features" className="py-24 bg-background relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-secondary/30 via-background to-background"></div>
-      
+    <section id="features" className="py-24 bg-background relative">
+      <div className="absolute inset-0 bg-accent/5 backdrop-blur-3xl"></div>
       <div className="max-w-7xl mx-auto px-4 relative z-10">
         {/* Centered Header */}
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white">
             Expert Product Leadership
           </h2>
-          <p className="text-xl text-white/80 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl text-white/60 max-w-3xl mx-auto">
             From concept to launch, I bring extensive experience in product development, go-to-market strategy, and startup scaling to help your business succeed.
           </p>
         </div>
@@ -40,22 +39,23 @@ const Features = () => {
           {features.map((feature, index) => (
             <Card 
               key={index} 
-              className="p-8 bg-secondary/50 backdrop-blur-sm hover:-translate-y-2 transition-all duration-300 border-white/10 hover:border-accent/50"
+              className="p-8 hover-lift glass-effect group transition-all duration-300 border-white/10 hover:border-highlight/30"
             >
-              {/* Icon */}
+              {/* Prominent Icon with Gold Accent */}
               <div className="relative mb-6">
-                <div className="w-16 h-16 rounded-2xl bg-accent/20 flex items-center justify-center border border-accent/30">
-                  <div className="text-accent">
+                <div className="absolute inset-0 bg-gradient-to-br from-highlight/30 to-highlight/10 rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-300"></div>
+                <div className="relative w-20 h-20 rounded-2xl bg-gradient-to-br from-highlight/20 to-highlight/5 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 border border-highlight/20">
+                  <div className="text-highlight">
                     {feature.icon}
                   </div>
                 </div>
               </div>
               
               <div className="space-y-3">
-                <h3 className="text-2xl font-bold text-white">
+                <h3 className="text-2xl font-bold text-white group-hover:text-highlight transition-colors duration-300">
                   {feature.title}
                 </h3>
-                <p className="text-white/80 leading-relaxed">
+                <p className="text-white/70 leading-relaxed">
                   {feature.description}
                 </p>
               </div>

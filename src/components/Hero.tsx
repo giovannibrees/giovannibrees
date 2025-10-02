@@ -44,28 +44,49 @@ const Hero = () => {
           
           {/* Dedicated Metrics Bar */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-8 sm:pt-10 animate-fade-in" style={{ animationDelay: '0.6s' }}>
-            <div className="relative group">
-              <div className="absolute inset-0 bg-gradient-to-r from-accent-warm/20 to-accent-warm/10 rounded-xl blur-xl group-hover:blur-2xl transition-all duration-300"></div>
-              <div className="relative glass-effect rounded-xl p-6 text-center hover-lift transition-all duration-300">
-                <div className="text-3xl sm:text-4xl font-black text-accent-warm mb-2 tabular-nums">$1B+</div>
-                <div className="text-sm sm:text-base text-text-secondary font-medium">eCommerce Sales Generated</div>
-              </div>
+            <div 
+              className="group bg-[#0F141B] border border-[#243141] rounded-[20px] py-7 px-7 text-center transition-all duration-300 min-h-[44px] hover:border-[#2A3A4A]"
+              style={{
+                boxShadow: '0 10px 30px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633',
+              }}
+              onMouseDown={(e) => e.currentTarget.style.boxShadow = '0 6px 18px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633'}
+              onMouseUp={(e) => e.currentTarget.style.boxShadow = '0 12px 36px rgba(2, 12, 20, 0.5), inset 0 1px 0 #1B2633'}
+              onMouseEnter={(e) => e.currentTarget.style.boxShadow = '0 12px 36px rgba(2, 12, 20, 0.5), inset 0 1px 0 #1B2633'}
+              onMouseLeave={(e) => e.currentTarget.style.boxShadow = '0 10px 30px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633'}
+            >
+              <div className="text-4xl sm:text-5xl font-black text-[#22D3EE] mb-3 tabular-nums" style={{ letterSpacing: '-0.025em', textShadow: '0 2px 8px rgba(9, 151, 175, 0.25)' }}>$1B+</div>
+              <div className="text-sm font-medium text-[#C9D4E1] mb-1.5">eCommerce Sales</div>
+              <div className="text-sm font-normal text-[#93A0B2]">Generated</div>
             </div>
             
-            <div className="relative group">
-              <div className="absolute inset-0 bg-gradient-to-r from-accent-warm/20 to-accent-warm/10 rounded-xl blur-xl group-hover:blur-2xl transition-all duration-300"></div>
-              <div className="relative glass-effect rounded-xl p-6 text-center hover-lift transition-all duration-300">
-                <div className="text-3xl sm:text-4xl font-black text-accent-warm mb-2 tabular-nums">$500M+</div>
-                <div className="text-sm sm:text-base text-text-secondary font-medium">Raised via Crowdfunding</div>
-              </div>
+            <div 
+              className="group bg-[#0F141B] border border-[#243141] rounded-[20px] py-7 px-7 text-center transition-all duration-300 min-h-[44px] hover:border-[#2A3A4A]"
+              style={{
+                boxShadow: '0 10px 30px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633',
+              }}
+              onMouseDown={(e) => e.currentTarget.style.boxShadow = '0 6px 18px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633'}
+              onMouseUp={(e) => e.currentTarget.style.boxShadow = '0 12px 36px rgba(2, 12, 20, 0.5), inset 0 1px 0 #1B2633'}
+              onMouseEnter={(e) => e.currentTarget.style.boxShadow = '0 12px 36px rgba(2, 12, 20, 0.5), inset 0 1px 0 #1B2633'}
+              onMouseLeave={(e) => e.currentTarget.style.boxShadow = '0 10px 30px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633'}
+            >
+              <div className="text-4xl sm:text-5xl font-black text-[#22D3EE] mb-3 tabular-nums" style={{ letterSpacing: '-0.025em', textShadow: '0 2px 8px rgba(9, 151, 175, 0.25)' }}>$500M+</div>
+              <div className="text-sm font-medium text-[#C9D4E1] mb-1.5">Raised via</div>
+              <div className="text-sm font-normal text-[#93A0B2]">Crowdfunding</div>
             </div>
             
-            <div className="relative group">
-              <div className="absolute inset-0 bg-gradient-to-r from-accent-warm/20 to-accent-warm/10 rounded-xl blur-xl group-hover:blur-2xl transition-all duration-300"></div>
-              <div className="relative glass-effect rounded-xl p-6 text-center hover-lift transition-all duration-300">
-                <div className="text-3xl sm:text-4xl font-black text-accent-warm mb-2 tabular-nums">23+</div>
-                <div className="text-sm sm:text-base text-text-secondary font-medium">Years Experience</div>
-              </div>
+            <div 
+              className="group bg-[#0F141B] border border-[#243141] rounded-[20px] py-7 px-7 text-center transition-all duration-300 min-h-[44px] hover:border-[#2A3A4A]"
+              style={{
+                boxShadow: '0 10px 30px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633',
+              }}
+              onMouseDown={(e) => e.currentTarget.style.boxShadow = '0 6px 18px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633'}
+              onMouseUp={(e) => e.currentTarget.style.boxShadow = '0 12px 36px rgba(2, 12, 20, 0.5), inset 0 1px 0 #1B2633'}
+              onMouseEnter={(e) => e.currentTarget.style.boxShadow = '0 12px 36px rgba(2, 12, 20, 0.5), inset 0 1px 0 #1B2633'}
+              onMouseLeave={(e) => e.currentTarget.style.boxShadow = '0 10px 30px rgba(2, 12, 20, 0.45), inset 0 1px 0 #1B2633'}
+            >
+              <div className="text-4xl sm:text-5xl font-black text-[#22D3EE] mb-3 tabular-nums" style={{ letterSpacing: '-0.025em', textShadow: '0 2px 8px rgba(9, 151, 175, 0.25)' }}>23+</div>
+              <div className="text-sm font-medium text-[#C9D4E1] mb-1.5">Years</div>
+              <div className="text-sm font-normal text-[#93A0B2]">Experience</div>
             </div>
           </div>
         </article>

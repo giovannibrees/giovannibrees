@@ -19,7 +19,7 @@ const Hero = () => {
         <article className="space-y-6 md:space-y-8 px-2">
           <header>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
-              Turn Ideas Into Profit
+              From Idea to Dominating Your Market
             </h1>
             <p className="text-lg sm:text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
               20+ Years of Founder-Led Product & Growth Strategy.

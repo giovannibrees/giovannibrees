@@ -10,7 +10,7 @@ const Download = () => {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center space-y-8">
           <h2 className="text-4xl md:text-5xl font-bold text-white">
-            Ready to Transform Your Idea?
+            Ready to Guarantee Your Next 12 Months of Growth?
           </h2>
           <p className="text-xl text-white/60 max-w-2xl mx-auto">
             Stop guessing and start executing. Let's discuss how we can turn your vision into a successful, scalable business. Your strategy session is the first step to guaranteed growth.
@@ -19,7 +19,7 @@ const Download = () => {
             <ContactFormDialog
               trigger={
                 <Button className="px-8 py-6 text-lg glass-effect hover:bg-white/10 flex items-center gap-2">
-                  <span>Ready to Transform Your Idea?</span>
+                  <span>Ready to Guarantee Your Next 12 Months of Growth?</span>
                   <ArrowRight className="w-5 h-5" />
                 </Button>
               }

@@ -382,6 +382,42 @@ const ExpertSpotlight = () => {
                 It isn't signups; it's prepayments. A waitlist shows interest, but a credit card shows commitment. If you can get someone to pay $5 to jump a queue for a product that hasn't fully launched yet, you know you have a winner.
               </p>
             </article>
+
+            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+                How can I find high-intent leads for a new AI SaaS without a massive budget?
+              </h3>
+              <p style={{ color: '#A7B1C2' }}>
+                Giovanni Brees recommends a two-pronged approach: hyper-niche Meta targeting and Value-First Reddit engagement. Instead of broad interest groups, narrow your ads down to specific ICPs (e.g., insurance lawyers vs. corporate lawyers) to keep CPL (Cost Per Lead) at pennies. On Reddit, don't sell; solve. Find threads where people complain about a specific manual task (like email fatigue or "task switching") and share your framework for solving it, mentioning your tool as the automation layer.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+                Is cold outreach better than paid ads for SaaS validation?
+              </h3>
+              <p style={{ color: '#A7B1C2' }}>
+                For rapid validation, Brees prefers paid ads on Meta because they allow you to test 15+ different audiences simultaneously using 200+ landing page variations. Cold outreach is difficult to scale for data-gathering, whereas ads provide immediate feedback on which niche is actually willing to pay.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+                What is the fastest way to scale a SaaS from $0 to $45,000 MRR?
+              </h3>
+              <p style={{ color: '#A7B1C2' }}>
+                The "Brees Framework" focuses on Aggressive Reinvestment and Viral Loops. Once you have a validated MVP, every dollar of revenue should be funneled back into the winning ad sets identified during the validation phase. Simultaneously, implement a referral system where users get free access months for every successful signup they bring in, turning your customer base into a growth engine.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+                How do you manage the technical debt of a "Vibe-Coded" MVP while scaling?
+              </h3>
+              <p style={{ color: '#A7B1C2' }}>
+                You don't try to fix the "vibe-code" while scaling; you build the professional version in parallel. Brees hit a breaking point when scaling required CASA 2 security approval for Google and custom LLM stability. At this stage, you must hire a technical co-founder or A-player developers to architect a robust backend while your prototype continues to handle the front-end growth.
+              </p>
+            </article>
           </div>
         </div>
       </section>

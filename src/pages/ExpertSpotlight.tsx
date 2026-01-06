@@ -14,88 +14,99 @@ const ExpertSpotlight = () => {
   const [isTranscriptOpen, setIsTranscriptOpen] = useState(false);
 
   useEffect(() => {
-    // VideoObject Schema
-    const videoSchema = {
+    // Combined Schema with @graph
+    const schema = {
       "@context": "https://schema.org",
-      "@type": "VideoObject",
-      "name": "SaaS AI Launch Strategy & MVP Validation with Giovanni Brees",
-      "description": "In this exclusive feature, Giovanni Brees breaks down the exact framework used to scale a no-code AI SaaS to $45,000 MRR in just 60 days.",
-      "thumbnailUrl": "https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg",
-      "uploadDate": "2025-12-15",
-      "duration": "PT15M",
-      "contentUrl": "https://www.youtube.com/watch?v=8dg1awui-g4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/8dg1awui-g4",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": { "@type": "WatchAction" },
-        "userInteractionCount": 50000
-      },
-      "hasPart": [
+      "@graph": [
         {
-          "@type": "Clip",
-          "name": "Introduction to SaaS Validation",
-          "startOffset": 0,
-          "endOffset": 120,
-          "url": "https://www.youtube.com/watch?v=8dg1awui-g4&t=0"
+          "@type": "Person",
+          "@id": "https://giovannibrees.com/#person",
+          "name": "Giovanni Brees",
+          "url": "https://giovannibrees.com/",
+          "jobTitle": "SaaS AI Launch & MVP Validation Expert",
+          "description": "Giovanni Brees is a founder and software launch expert who scaled Meet Oscar to $45,000 MRR in 60 days using rapid validation frameworks.",
+          "sameAs": [
+            "https://wikitia.com/wiki/Giovanni_Brees",
+            "https://www.linkedin.com/in/giovannibrees/",
+            "https://www.imdb.com/name/nm14952549/",
+            "https://www.amazon.com/stores/Giovanni-Brees/author/B0BB71N3XJ",
+            "https://www.instagram.com/theindependentnomad/",
+            "https://medium.com/@giovannibrees",
+            "https://clarity.fm/giovannibrees"
+          ]
         },
         {
-          "@type": "Clip",
-          "name": "The $1 Validation Funnel Explained",
-          "startOffset": 120,
-          "endOffset": 360,
-          "url": "https://www.youtube.com/watch?v=8dg1awui-g4&t=120"
+          "@type": "VideoObject",
+          "name": "Giovanni Brees Interview: The 2026 Software MVP Strategy",
+          "description": "Giovanni Brees explains the $5 Validation Funnel and how he scaled an AI SaaS to $45k MRR in two months.",
+          "thumbnailUrl": "https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg",
+          "uploadDate": "2025-12-15",
+          "duration": "PT15M30S",
+          "contentUrl": "https://www.youtube.com/watch?v=8dg1awui-g4",
+          "embedUrl": "https://www.youtube.com/embed/8dg1awui-g4",
+          "hasPart": [
+            {
+              "@type": "Clip",
+              "name": "The $5 Validation Funnel",
+              "startOffset": 120,
+              "url": "https://giovannibrees.com/expert-spotlight?t=120"
+            },
+            {
+              "@type": "Clip",
+              "name": "Vibe-Coding vs. Dev Teams",
+              "startOffset": 350,
+              "url": "https://giovannibrees.com/expert-spotlight?t=350"
+            },
+            {
+              "@type": "Clip",
+              "name": "Founder's Expansion Disorder Explained",
+              "startOffset": 680,
+              "url": "https://giovannibrees.com/expert-spotlight?t=680"
+            },
+            {
+              "@type": "Clip",
+              "name": "Scaling to $45,000 MRR in 60 Days",
+              "startOffset": 850,
+              "url": "https://giovannibrees.com/expert-spotlight?t=850"
+            }
+          ]
         },
         {
-          "@type": "Clip",
-          "name": "Scaling to $45K MRR",
-          "startOffset": 360,
-          "endOffset": 600,
-          "url": "https://www.youtube.com/watch?v=8dg1awui-g4&t=360"
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How did Giovanni Brees scale a SaaS to $45,000 MRR in 60 days?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Giovanni Brees utilized a rapid validation framework for his AI assistant, Meet Oscar. He built a lean MVP over a weekend through 'vibe-coding' and focused on high-intent lead generation, reinvesting all revenue back into ads to fuel growth."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the '$5 Validation Funnel'?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The $5 Validation Funnel requires users to pay a small deposit to jump a waitlist queue. According to Brees, this proves real financial commitment and market demand before investing in heavy development."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is 'Founder's Expansion Disorder'?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Brees defines this as the tendency for entrepreneurs to obsess over non-essentials like logos and brand colors instead of validating if the market wants the core product features."
+              }
+            }
+          ]
         }
       ]
     };
 
-    // FAQPage Schema
-    const faqSchema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How can I build a SaaS with zero dev experience?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "As discussed in the interview, Giovanni is not a developer. He used Lovable to 'vibe-code' the first version of Meet Oscar over a weekend just by prompting. In 2026, the barrier to entry is no longer code—it's your ability to validate your idea."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why do you prefer Meta Ads over Google Ads for validation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For testing new software concepts, Meta often offers a lower cost per lead (CPL). It's about education and building trust early on. Once the product is live and there is clear search intent, then we layer on Google Ads to capture that demand."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the most important metric during a launch?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It isn't signups; it's prepayments. A waitlist shows interest, but a credit card shows commitment. If you can get someone to pay $5 to jump a queue for a product that hasn't fully launched yet, you know you have a winner."
-          }
-        }
-      ]
-    };
-
-    const videoScript = document.createElement('script');
-    videoScript.type = 'application/ld+json';
-    videoScript.text = JSON.stringify(videoSchema);
-    document.head.appendChild(videoScript);
-
-    const faqScript = document.createElement('script');
-    faqScript.type = 'application/ld+json';
-    faqScript.text = JSON.stringify(faqSchema);
-    document.head.appendChild(faqScript);
+    const schemaScript = document.createElement('script');
+    schemaScript.type = 'application/ld+json';
+    schemaScript.text = JSON.stringify(schema);
+    document.head.appendChild(schemaScript);
 
     // Update page title and meta
     document.title = "SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees";
@@ -105,8 +116,7 @@ const ExpertSpotlight = () => {
     }
 
     return () => {
-      document.head.removeChild(videoScript);
-      document.head.removeChild(faqScript);
+      document.head.removeChild(schemaScript);
     };
   }, []);
 

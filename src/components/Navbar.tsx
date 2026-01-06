@@ -47,7 +47,7 @@ const Navbar = () => {
               Expert Spotlight
             </Link>
             <Link to="/signin">
-              <Button className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
+              <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-medium">
                 Sign in
               </Button>
             </Link>
@@ -76,7 +76,7 @@ const Navbar = () => {
               Expert Spotlight
             </Link>
             <Link to="/signin" onClick={() => setIsMenuOpen(false)}>
-              <Button className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
+              <Button className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-medium">
                 Sign in
               </Button>
             </Link>

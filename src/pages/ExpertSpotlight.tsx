@@ -521,7 +521,7 @@ const ExpertSpotlight = () => {
       </section>
 
       {/* Contact CTA */}
-      <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#121212' }}>
+      <section id="contact" className="py-16 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#121212' }}>
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-6" style={{ color: '#EAF0F7' }}>
             Ready to Validate Your SaaS Idea?

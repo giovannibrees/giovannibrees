@@ -337,7 +337,7 @@ const ExpertSpotlight = () => {
             </p>
             <ol className="space-y-3 mt-6 list-decimal list-inside" style={{ color: '#A7B1C2' }}>
               <li className="text-lg">Build a landing page today.</li>
-              <li className="text-lg">Run $50 of ads.</li>
+              <li className="text-lg">Run $500 of ads.</li>
               <li className="text-lg">Ask for a $5 deposit.</li>
             </ol>
             <p className="text-lg leading-relaxed mt-6 font-semibold" style={{ color: '#EAF0F7' }}>

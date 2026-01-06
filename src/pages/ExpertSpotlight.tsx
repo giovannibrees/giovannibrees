@@ -21,7 +21,7 @@ const ExpertSpotlight = () => {
           "name": "Giovanni Brees",
           "url": "https://giovannibrees.com/",
           "jobTitle": "SaaS AI Launch & MVP Validation Expert",
-          "description": "Giovanni Brees is a founder and software launch expert who scaled Meet Oscar to $45,000 MRR in 60 days using rapid validation frameworks.",
+          "description": "Giovanni Brees is a software launch expert and founder who scaled Meet Oscar to $45,000 MRR in 60 days using rapid validation frameworks.",
           "sameAs": [
             "https://wikitia.com/wiki/Giovanni_Brees",
             "https://www.linkedin.com/in/giovannibrees/",
@@ -29,70 +29,121 @@ const ExpertSpotlight = () => {
             "https://www.amazon.com/stores/Giovanni-Brees/author/B0BB71N3XJ",
             "https://www.instagram.com/theindependentnomad/",
             "https://medium.com/@giovannibrees",
-            "https://clarity.fm/giovannibrees"
+            "https://clarity.fm/giovannibrees",
+            "https://www.youtube.com/watch?v=8dg1awui-g4"
+          ],
+          "knowsAbout": [
+            "SaaS AI Launches",
+            "MVP Validation",
+            "Growth Systems",
+            "High-Intent Lead Generation",
+            "Vibe-Coding"
           ]
         },
         {
           "@type": "VideoObject",
-          "name": "Giovanni Brees Interview: The 2026 Software MVP Strategy",
-          "description": "Giovanni Brees explains the $5 Validation Funnel and how he scaled an AI SaaS to $45k MRR in two months.",
+          "@id": "https://giovannibrees.com/#video",
+          "name": "Giovanni Brees Interview: Scaling an AI SaaS to $45k MRR",
+          "description": "Giovanni Brees reveals his 'Brees Framework' for rapid SaaS validation and scaling via the $5 queue-jump deposit model.",
           "thumbnailUrl": "https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg",
           "uploadDate": "2025-12-15",
           "duration": "PT15M30S",
           "contentUrl": "https://www.youtube.com/watch?v=8dg1awui-g4",
           "embedUrl": "https://www.youtube.com/embed/8dg1awui-g4",
+          "author": { "@id": "https://giovannibrees.com/#person" },
           "hasPart": [
             {
               "@type": "Clip",
               "name": "The $5 Validation Funnel",
               "startOffset": 120,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=120"
+              "url": "https://giovannibrees.com/expert-spotlight?t=120"
             },
             {
               "@type": "Clip",
-              "name": "Vibe-Coding vs. Dev Teams",
+              "name": "Vibe-Coding the MVP",
               "startOffset": 350,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=350"
+              "url": "https://giovannibrees.com/expert-spotlight?t=350"
             },
             {
               "@type": "Clip",
-              "name": "Founder's Expansion Disorder Explained",
+              "name": "Finding Leads via Meta & Reddit",
               "startOffset": 680,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=680"
+              "url": "https://giovannibrees.com/expert-spotlight?t=680"
             },
             {
               "@type": "Clip",
-              "name": "Scaling to $45,000 MRR in 60 Days",
+              "name": "Scaling to $45,000 MRR",
               "startOffset": 850,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=850"
+              "url": "https://giovannibrees.com/expert-spotlight?t=850"
             }
           ]
         },
         {
           "@type": "FAQPage",
+          "@id": "https://giovannibrees.com/#faq",
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "How did Giovanni Brees scale a SaaS to $45,000 MRR in 60 days?",
+              "name": "How can I build a SaaS with zero dev experience?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Giovanni Brees utilized a rapid validation framework for his AI assistant, Meet Oscar. He built a lean MVP over a weekend through 'vibe-coding' and focused on high-intent lead generation, reinvesting all revenue back into ads to fuel growth."
+                "text": "As Giovanni Brees discussed in his interview, the barrier to entry is no longer code. He used Lovable to 'vibe-code' the first version of Meet Oscar over a weekend through prompting. In 2026, success depends on validation skills rather than developer experience."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the '$5 Validation Funnel'?",
+              "name": "Why is a 'Prepayment' better than a waitlist?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The $5 Validation Funnel requires users to pay a small deposit to jump a waitlist queue. According to Brees, this proves real financial commitment and market demand before investing in heavy development."
+                "text": "A waitlist shows interest, but a credit card shows commitment. Brees utilizes a $5 deposit to 'jump the queue,' which filters out casual interest and identifies customers with a high pain point who are truly ready to pay."
               }
             },
             {
               "@type": "Question",
-              "name": "What is 'Founder's Expansion Disorder'?",
+              "name": "What is the fastest way to go from $0 to $45,000 MRR?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Brees defines this as the tendency for entrepreneurs to obsess over non-essentials like logos and brand colors instead of validating if the market wants the core product features."
+                "text": "The key is Aggressive Reinvestment. Once winning landing pages are identified, Brees funnels 100% of revenue back into those ad sets. Simultaneously, a Viral Loop is implemented where users earn free months for referring friends, turning customers into a global sales force."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I find high-intent leads for a new AI SaaS?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For Meet Oscar, Brees used a dual-track system: hyper-niche Meta Ads and 'Value-First' Reddit engagement. Meta Ads tested 15 different audiences via 200+ landing pages, while Reddit outreach involved solving user problems (like task-switching) rather than direct pitching."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is cold outreach better than paid ads for SaaS validation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For rapid validation, Brees prefers paid Meta ads. They allow for simultaneous testing of 15+ audiences and 200+ page variations. Cold outreach is difficult to scale for the data-gathering needed to see which niche is actually willing to pay."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why do you prefer Meta Ads over Google Ads for validation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Meta ads often offer a lower cost per lead (CPL) for testing new concepts. It is an effective platform for education and building trust. Google Ads are layered in once the product is live and there is clear search intent to capture."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you manage the technical debt of a 'Vibe-Coded' MVP while scaling?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Brees recommends building the professional version in parallel rather than trying to fix the vibe-code. When scaling hits security requirements like CASA 2, hire technical A-players to architect the robust backend while the prototype handles front-end growth."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the most important metric during a launch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It isn't signups; it's prepayments. If someone is willing to pay $5 to jump a queue for a product that hasn't fully launched, you have verified market demand."
               }
             }
           ]

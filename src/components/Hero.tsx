@@ -31,7 +31,7 @@ const Hero = () => {
           <div className="flex items-center">
             <ContactFormDialog
               trigger={
-                <Button className="px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg bg-accent text-accent-foreground hover:bg-accent/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
+                <Button className="px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>
                   <span>Let's Work Together</span>
                   <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
                 </Button>

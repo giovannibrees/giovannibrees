@@ -43,6 +43,7 @@ const Sitemap = () => {
   ];
 
   const blogPosts = [
+    { title: "SaaS AI Launch Framework", path: "/saas-ai-launch-framework", description: "How I scaled Meet Oscar to $45k MRR in 60 days without writing a single line of code." },
     { title: "I lost everything twice", path: "/blog/giovanni-brees-lost-everything-twice", description: "The entrepreneurial journey of Giovanni Brees through failures and successes." },
     { title: "Reddit Strategy: $32K/Month", path: "/blog/reddit-strategy-32k-month", description: "How we used Reddit to generate $32,605 per month with strategic marketing." },
   ];

@@ -6,6 +6,7 @@ import "@fontsource/outfit/600.css";
 import "@fontsource/outfit/700.css";
 import "@fontsource/outfit/800.css";
 import Footer from "@/components/Footer";
+import Logo from "@/components/Logo";
 
 const ExpertSpotlight = () => {
   useEffect(() => {
@@ -112,32 +113,19 @@ const ExpertSpotlight = () => {
     }
   ];
 
-  const logos = [
-    { name: "YouTube", src: "https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" },
-    { name: "Indiegogo", src: "https://upload.wikimedia.org/wikipedia/commons/0/00/Indiegogo_logo.svg" },
-    { name: "Google", src: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" },
-    { name: "Best Buy", src: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Best_Buy_Logo.svg" }
-  ];
-
   return (
     <main className="min-h-screen font-outfit" style={{ backgroundColor: '#121212' }}>
       {/* Header Navigation */}
       <header className="fixed top-0 left-0 right-0 z-50 border-b" style={{ backgroundColor: 'rgba(18, 18, 18, 0.95)', borderColor: '#1E2732', backdropFilter: 'blur(12px)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16 items-center">
-            <Link to="/" className="text-xl font-semibold" style={{ color: '#EAF0F7' }}>
-              Giovanni Brees
+            <Link to="/" className="flex items-center">
+              <Logo />
             </Link>
-            <nav className="hidden md:flex items-center gap-8">
-              <a href="#report" className="text-sm font-medium transition-colors hover:opacity-80" style={{ color: '#A7B1C2' }}>
-                2026 Report
-              </a>
-              <a href="#validation" className="text-sm font-medium transition-colors hover:opacity-80" style={{ color: '#A7B1C2' }}>
-                SaaS Validation
-              </a>
-              <a href="#media" className="text-sm font-medium transition-colors hover:opacity-80" style={{ color: '#A7B1C2' }}>
-                Media
-              </a>
+            <nav className="flex items-center gap-6">
+              <Link to="/" className="text-sm font-medium transition-colors hover:opacity-80" style={{ color: '#A7B1C2' }}>
+                Home
+              </Link>
               <a href="#contact" className="text-sm font-medium transition-colors px-4 py-2 rounded-lg" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
                 Contact
               </a>
@@ -290,26 +278,6 @@ const ExpertSpotlight = () => {
                 A high-intent lead gen strategy requiring micro-payments to prove purchase intent before building. By collecting $1 deposits from potential customers, founders can validate real market demand and build a pre-launch revenue base, significantly reducing launch risk.
               </p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      {/* Social Proof - As Seen On */}
-      <section id="media" className="py-16 px-4 sm:px-6 lg:px-8 border-t border-b" style={{ borderColor: '#1E2732' }}>
-        <div className="max-w-7xl mx-auto">
-          <p className="text-center text-sm font-medium uppercase tracking-wider mb-8" style={{ color: '#7A8494' }}>
-            As Seen On
-          </p>
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
-            {logos.map((logo, index) => (
-              <img
-                key={index}
-                src={logo.src}
-                alt={logo.name}
-                className="h-8 md:h-10 opacity-60 hover:opacity-100 transition-opacity grayscale hover:grayscale-0"
-                loading="lazy"
-              />
-            ))}
           </div>
         </div>
       </section>

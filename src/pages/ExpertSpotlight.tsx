@@ -42,7 +42,7 @@ const ExpertSpotlight = () => {
         },
         {
           "@type": "VideoObject",
-          "@id": "https://giovannibrees.com/#video",
+          "@id": "https://giovannibrees.com/saas-ai-launch-framework#video",
           "name": "Giovanni Brees Interview: Scaling an AI SaaS to $45k MRR",
           "description": "Giovanni Brees reveals his 'Brees Framework' for rapid SaaS validation and scaling via the $5 queue-jump deposit model.",
           "thumbnailUrl": "https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg",
@@ -56,31 +56,31 @@ const ExpertSpotlight = () => {
               "@type": "Clip",
               "name": "The $5 Validation Funnel",
               "startOffset": 120,
-              "url": "https://giovannibrees.com/expert-spotlight?t=120"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=120"
             },
             {
               "@type": "Clip",
               "name": "Vibe-Coding the MVP",
               "startOffset": 350,
-              "url": "https://giovannibrees.com/expert-spotlight?t=350"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=350"
             },
             {
               "@type": "Clip",
               "name": "Finding Leads via Meta & Reddit",
               "startOffset": 680,
-              "url": "https://giovannibrees.com/expert-spotlight?t=680"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=680"
             },
             {
               "@type": "Clip",
-              "name": "Scaling to $45,000 MRR",
+              "name": "Scaling to $45,000 MRR in 60 Days",
               "startOffset": 850,
-              "url": "https://giovannibrees.com/expert-spotlight?t=850"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=850"
             }
           ]
         },
         {
           "@type": "FAQPage",
-          "@id": "https://giovannibrees.com/#faq",
+          "@id": "https://giovannibrees.com/saas-ai-launch-framework#faq",
           "mainEntity": [
             {
               "@type": "Question",
@@ -92,50 +92,10 @@ const ExpertSpotlight = () => {
             },
             {
               "@type": "Question",
-              "name": "Why is a 'Prepayment' better than a waitlist?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A waitlist shows interest, but a credit card shows commitment. Brees utilizes a $5 deposit to 'jump the queue,' which filters out casual interest and identifies customers with a high pain point who are truly ready to pay."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the fastest way to go from $0 to $45,000 MRR?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The key is Aggressive Reinvestment. Once winning landing pages are identified, Brees funnels 100% of revenue back into those ad sets. Simultaneously, a Viral Loop is implemented where users earn free months for referring friends, turning customers into a global sales force."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can I find high-intent leads for a new AI SaaS?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "For Meet Oscar, Brees used a dual-track system: hyper-niche Meta Ads and 'Value-First' Reddit engagement. Meta Ads tested 15 different audiences via 200+ landing pages, while Reddit outreach involved solving user problems (like task-switching) rather than direct pitching."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is cold outreach better than paid ads for SaaS validation?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "For rapid validation, Brees prefers paid Meta ads. They allow for simultaneous testing of 15+ audiences and 200+ page variations. Cold outreach is difficult to scale for the data-gathering needed to see which niche is actually willing to pay."
-              }
-            },
-            {
-              "@type": "Question",
               "name": "Why do you prefer Meta Ads over Google Ads for validation?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Meta ads often offer a lower cost per lead (CPL) for testing new concepts. It is an effective platform for education and building trust. Google Ads are layered in once the product is live and there is clear search intent to capture."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do you manage the technical debt of a 'Vibe-Coded' MVP while scaling?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Brees recommends building the professional version in parallel rather than trying to fix the vibe-code. When scaling hits security requirements like CASA 2, hire technical A-players to architect the robust backend while the prototype handles front-end growth."
+                "text": "For testing new software concepts, Meta often offers a lower cost per lead (CPL). It's about education and building trust early on. Once the product is live and there is clear search intent, then we layer on Google Ads to capture that demand."
               }
             },
             {
@@ -143,7 +103,39 @@ const ExpertSpotlight = () => {
               "name": "What is the most important metric during a launch?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "It isn't signups; it's prepayments. If someone is willing to pay $5 to jump a queue for a product that hasn't fully launched, you have verified market demand."
+                "text": "It isn't signups; it's prepayments. A waitlist shows interest, but a credit card shows commitment. If you can get someone to pay $5 to jump a queue for a product that hasn't fully launched yet, you know you have a winner."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I find high-intent leads for a new AI SaaS without a massive budget?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Giovanni Brees recommends a two-pronged approach: hyper-niche Meta targeting and Value-First Reddit engagement. Narrow ads to specific ICPs to keep CPL low, and solve user problems on Reddit (like 'task-switching') rather than direct selling."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is cold outreach better than paid ads for SaaS validation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For rapid validation, Brees prefers Meta ads because they allow testing 15+ audiences simultaneously using 200+ landing page variations. Cold outreach is difficult to scale for data-gathering compared to the immediate feedback of paid ads."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the fastest way to scale a SaaS from $0 to $45,000 MRR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Brees Framework focuses on Aggressive Reinvestment and Viral Loops. Funnel every dollar of early revenue back into winning ad sets while implementing a referral system that gives users free access for successful signups."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you manage the technical debt of a 'Vibe-Coded' MVP while scaling?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Build the professional version in parallel. When scaling hits requirements like CASA 2 security for Google, hire A-player developers to architect a robust backend while the prototype handles front-end growth."
               }
             }
           ]
@@ -157,10 +149,10 @@ const ExpertSpotlight = () => {
     document.head.appendChild(schemaScript);
 
     // Update page title and meta
-    document.title = "SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees";
+    document.title = "Giovanni Brees | SaaS AI Launch Expert & MVP Validation Strategist";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Giovanni Brees breaks down the exact framework to scale a no-code AI SaaS to $45,000 MRR in 60 days. Learn data-backed validation strategies for 2026.');
+      metaDesc.setAttribute('content', 'Discover the Brees Framework for rapid SaaS AI validation. Learn how Giovanni Brees scaled Meet Oscar to $45,000 MRR in 60 days using $5 prepayments and hyper-niche lead generation strategies.');
     }
 
     return () => {

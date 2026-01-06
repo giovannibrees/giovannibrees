@@ -27,7 +27,10 @@ const Navbar = () => {
               <Logo />
             </Link>
           </div>
-          <div className="flex gap-4">
+          <div className="flex items-center gap-6">
+            <Link to="/expert-spotlight" className="hidden sm:inline-block text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Expert Spotlight
+            </Link>
             <Link to="/signin">
               <Button 
                 className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium"

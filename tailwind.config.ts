@@ -20,6 +20,7 @@ export default {
     extend: {
       fontFamily: {
         'logo': ['Playfair Display', 'serif'],
+        'outfit': ['Outfit', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

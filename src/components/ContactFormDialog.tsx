@@ -15,18 +15,22 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
 
 type ContactFormDialogProps = {
   trigger: React.ReactNode;
+  sourcePage?: string;
 };
 
-const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
+const ZAPIER_WEBHOOK_URL = "https://hooks.zapier.com/hooks/catch/YOUR_WEBHOOK_ID"; // Replace with actual webhook
+
+const ContactFormDialog = ({ trigger, sourcePage = "unknown" }: ContactFormDialogProps) => {
   const [open, setOpen] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    phone: "",
+    company: "",
     message: "",
   });
 
@@ -37,29 +41,69 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Simulate API call
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      // Save to database
+      const { error: dbError } = await supabase
+        .from('form_submissions')
+        .insert({
+          name: formData.name,
+          email: formData.email,
+          company: formData.company || null,
+          message: formData.message || null,
+          source_page: sourcePage,
+        });
+
+      if (dbError) {
+        console.error("Database error:", dbError);
+      }
+
+      // Also trigger Zapier webhook (no-cors mode)
+      try {
+        await fetch(ZAPIER_WEBHOOK_URL, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          mode: "no-cors",
+          body: JSON.stringify({
+            name: formData.name,
+            email: formData.email,
+            company: formData.company,
+            message: formData.message,
+            source_page: sourcePage,
+            timestamp: new Date().toISOString(),
+          }),
+        });
+      } catch (webhookError) {
+        console.log("Zapier webhook call attempted:", webhookError);
+      }
+
       setOpen(false);
-      
-      // Reset form
       setFormData({
         name: "",
         email: "",
-        phone: "",
+        company: "",
         message: "",
       });
-      
-      // Show success message
+
       toast({
         title: "Form Submitted Successfully",
         description: "We'll get back to you as soon as possible!",
       });
-    }, 1500);
+    } catch (error) {
+      console.error("Submission error:", error);
+      toast({
+        title: "Submission Error",
+        description: "Something went wrong. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -102,17 +146,15 @@ const ContactFormDialog = ({ trigger }: ContactFormDialogProps) => {
               />
             </div>
             <div className="grid grid-cols-4 items-center gap-4">
-              <Label htmlFor="phone" className="text-right text-white/80">
-                Phone
+              <Label htmlFor="company" className="text-right text-white/80">
+                Company
               </Label>
               <Input
-                id="phone"
-                name="phone"
-                type="tel"
-                value={formData.phone}
+                id="company"
+                name="company"
+                value={formData.company}
                 onChange={handleChange}
                 className="col-span-3 bg-white/5 border border-white/10 text-white"
-                required
               />
             </div>
             <div className="grid grid-cols-4 items-center gap-4">

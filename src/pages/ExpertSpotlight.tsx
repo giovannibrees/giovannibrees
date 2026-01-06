@@ -190,7 +190,7 @@ const ExpertSpotlight = () => {
       <section id="mastery-breakdown" className="py-20 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#0D0D0D' }}>
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-bold mb-8" style={{ color: '#EAF0F7' }}>
-            The Mastery Breakdown
+            The Giovanni Brees Framework: Scaling SaaS AI to $45k MRR
           </h2>
 
           {/* Intro Content */}
@@ -352,7 +352,7 @@ const ExpertSpotlight = () => {
       <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-bold mb-12" style={{ color: '#EAF0F7' }}>
-            SaaS AI Launch & Validation: Expert Q&A
+            Common Questions on SaaS AI Validation & Growth
           </h2>
           
           <div className="space-y-6">

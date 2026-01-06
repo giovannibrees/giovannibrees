@@ -1,11 +1,12 @@
-
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Logo from "./Logo";
 import { Button } from "./ui/button";
 import { Link } from "react-router-dom";
+import { Menu, X } from "lucide-react";
 
 const Navbar = () => {
   const navRef = useRef<HTMLElement>(null);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   // Prevent layout shifts after page load
   useEffect(() => {
@@ -13,6 +14,18 @@ const Navbar = () => {
       navRef.current.style.opacity = "1";
     }
   }, []);
+
+  // Close menu when clicking outside
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isMenuOpen]);
 
   return (
     <nav 
@@ -27,20 +40,49 @@ const Navbar = () => {
               <Logo />
             </Link>
           </div>
-          <div className="flex items-center gap-6">
-            <Link to="/expert-spotlight" className="hidden sm:inline-block text-sm text-muted-foreground hover:text-foreground transition-colors">
+          
+          {/* Desktop Navigation */}
+          <div className="hidden sm:flex items-center gap-6">
+            <Link to="/expert-spotlight" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Expert Spotlight
             </Link>
             <Link to="/signin">
-              <Button 
-                className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium"
-              >
+              <Button className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
+                Sign in
+              </Button>
+            </Link>
+          </div>
+
+          {/* Mobile Hamburger Button */}
+          <button
+            className="sm:hidden p-2 text-foreground"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label="Toggle menu"
+          >
+            {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Menu */}
+      {isMenuOpen && (
+        <div className="sm:hidden bg-background border-t border-white/10">
+          <div className="px-4 py-4 space-y-4">
+            <Link 
+              to="/expert-spotlight" 
+              className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Expert Spotlight
+            </Link>
+            <Link to="/signin" onClick={() => setIsMenuOpen(false)}>
+              <Button className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
                 Sign in
               </Button>
             </Link>
           </div>
         </div>
-      </div>
+      )}
     </nav>
   );
 };

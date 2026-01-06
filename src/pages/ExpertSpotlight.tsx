@@ -278,20 +278,6 @@ const ExpertSpotlight = () => {
               I am not a developer. I have zero coding experience. But in 2026, that isn't a barrier. I built the first version of Meet Oscar over a single weekend using Lovable.
             </p>
 
-            {/* Lisbon Studio Image */}
-            <figure className="my-8">
-              <div className="rounded-2xl overflow-hidden" style={{ boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.5)' }}>
-                <img 
-                  src="/lovable-uploads/giovanni-brees-interview-in-studio.jpg" 
-                  alt="Giovanni Brees on-set in Lisbon discussing SaaS validation framework"
-                  className="w-full h-auto"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption className="mt-4 text-center text-sm italic" style={{ color: '#A7B1C2' }}>
-                On-set in Lisbon: Discussing why "Vibe-Coding" requires a disciplined validation framework to succeed.
-              </figcaption>
-            </figure>
 
             <p className="text-lg leading-relaxed" style={{ color: '#A7B1C2' }}>
               I didn't worry about perfect architecture. I prompted the front end, connected it to the ChatGPT API, and launched. It was "vibe-coded"—held together by API keys and optimism—but it worked. It solved the core problem: drafting replies in my voice.

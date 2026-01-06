@@ -112,33 +112,20 @@ const ExpertSpotlight = () => {
     }
   ];
 
-  const logos = [
-    { name: "YouTube", src: "https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" },
-    { name: "Indiegogo", src: "https://upload.wikimedia.org/wikipedia/commons/0/00/Indiegogo_logo.svg" },
-    { name: "Google", src: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" },
-    { name: "Best Buy", src: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Best_Buy_Logo.svg" }
-  ];
-
   return (
-    <main className="min-h-screen font-outfit" style={{ backgroundColor: '#121212' }}>
+    <main className="min-h-screen font-outfit bg-background">
       {/* Header Navigation */}
-      <header className="fixed top-0 left-0 right-0 z-50 border-b" style={{ backgroundColor: 'rgba(18, 18, 18, 0.95)', borderColor: '#1E2732', backdropFilter: 'blur(12px)' }}>
+      <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-background/95 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16 items-center">
-            <Link to="/" className="text-xl font-semibold" style={{ color: '#EAF0F7' }}>
+            <Link to="/" className="text-xl font-semibold text-foreground">
               Giovanni Brees
             </Link>
-            <nav className="hidden md:flex items-center gap-8">
-              <a href="#report" className="text-sm font-medium transition-colors hover:opacity-80" style={{ color: '#A7B1C2' }}>
-                2026 Report
-              </a>
-              <a href="#validation" className="text-sm font-medium transition-colors hover:opacity-80" style={{ color: '#A7B1C2' }}>
-                SaaS Validation
-              </a>
-              <a href="#media" className="text-sm font-medium transition-colors hover:opacity-80" style={{ color: '#A7B1C2' }}>
-                Media
-              </a>
-              <a href="#contact" className="text-sm font-medium transition-colors px-4 py-2 rounded-lg" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
+            <nav className="flex items-center gap-4">
+              <Link to="/" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+                Home
+              </Link>
+              <a href="#contact" className="text-sm font-medium px-4 py-2 rounded-lg bg-highlight text-highlight-foreground hover:bg-highlight/90 transition-colors">
                 Contact
               </a>
             </nav>
@@ -151,25 +138,23 @@ const ExpertSpotlight = () => {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight" style={{ color: '#EAF0F7' }}>
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-foreground">
                 SaaS AI Launch Strategy & MVP Validation with{' '}
-                <span style={{ color: '#00F0FF' }}>Giovanni Brees</span>
+                <span className="text-highlight">Giovanni Brees</span>
               </h1>
-              <p className="text-lg leading-relaxed" style={{ color: '#A7B1C2' }}>
-                In this exclusive feature, Giovanni Brees breaks down the exact framework used to scale a no-code AI SaaS to <strong style={{ color: '#00F0FF' }}>$45,000 MRR</strong> in just 60 days. Learn why the 'Build-First' model is dead in 2026 and how to use data-backed validation to secure your launch.
+              <p className="text-lg leading-relaxed text-muted-foreground">
+                In this exclusive feature, Giovanni Brees breaks down the exact framework used to scale a no-code AI SaaS to <strong className="text-highlight">$45,000 MRR</strong> in just 60 days. Learn why the 'Build-First' model is dead in 2026 and how to use data-backed validation to secure your launch.
               </p>
               <div className="flex flex-wrap gap-4">
                 <a 
                   href="#validation" 
-                  className="inline-flex items-center px-6 py-3 rounded-lg font-semibold transition-all hover:scale-105"
-                  style={{ backgroundColor: '#00F0FF', color: '#121212' }}
+                  className="inline-flex items-center px-6 py-3 rounded-lg font-semibold transition-all hover:scale-105 bg-highlight text-highlight-foreground"
                 >
                   Learn the Framework
                 </a>
                 <a 
                   href="#faq" 
-                  className="inline-flex items-center px-6 py-3 rounded-lg font-semibold border transition-all hover:opacity-80"
-                  style={{ borderColor: '#1E2732', color: '#EAF0F7' }}
+                  className="inline-flex items-center px-6 py-3 rounded-lg font-semibold border border-white/20 text-foreground transition-all hover:bg-white/5"
                 >
                   Read FAQ
                 </a>
@@ -177,7 +162,7 @@ const ExpertSpotlight = () => {
             </div>
             
             {/* Video Embed - Above the Fold */}
-            <div className="relative aspect-video rounded-2xl overflow-hidden" style={{ boxShadow: '0 25px 50px -12px rgba(0, 240, 255, 0.15)' }}>
+            <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/8dg1awui-g4?rel=0&modestbranding=1"
                 title="SaaS AI Launch Strategy with Giovanni Brees"
@@ -192,12 +177,12 @@ const ExpertSpotlight = () => {
       </section>
 
       {/* Validation Pillar Section */}
-      <section id="validation" className="py-20 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#0D0D0D' }}>
+      <section id="validation" className="py-20 px-4 sm:px-6 lg:px-8 bg-primary">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4" style={{ color: '#EAF0F7' }}>
+          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4 text-foreground">
             The Framework for Data-Backed Software Growth
           </h2>
-          <p className="text-center mb-12 max-w-2xl mx-auto" style={{ color: '#A7B1C2' }}>
+          <p className="text-center mb-12 max-w-2xl mx-auto text-muted-foreground">
             Move from idea to validated product with a proven methodology
           </p>
           
@@ -205,20 +190,15 @@ const ExpertSpotlight = () => {
             {pillars.map((pillar, index) => (
               <article 
                 key={index}
-                className="p-8 rounded-2xl border transition-all hover:scale-[1.02]"
-                style={{ 
-                  backgroundColor: '#161616', 
-                  borderColor: '#1E2732',
-                  boxShadow: '0 4px 24px rgba(0, 0, 0, 0.3)'
-                }}
+                className="p-8 rounded-2xl border border-white/10 transition-all hover:scale-[1.02] bg-background"
               >
-                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-6" style={{ backgroundColor: 'rgba(0, 240, 255, 0.1)' }}>
-                  <span className="text-2xl font-bold" style={{ color: '#00F0FF' }}>{index + 1}</span>
+                <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-6 bg-highlight/10">
+                  <span className="text-2xl font-bold text-highlight">{index + 1}</span>
                 </div>
-                <h3 className="text-xl font-bold mb-3" style={{ color: '#EAF0F7' }}>
+                <h3 className="text-xl font-bold mb-3 text-foreground">
                   {pillar.title}
                 </h3>
-                <p style={{ color: '#A7B1C2' }}>
+                <p className="text-muted-foreground">
                   {pillar.description}
                 </p>
               </article>
@@ -228,36 +208,36 @@ const ExpertSpotlight = () => {
       </section>
 
       {/* Deep Dive Content Section */}
-      <section id="report" className="py-20 px-4 sm:px-6 lg:px-8">
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-12" style={{ color: '#EAF0F7' }}>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-12 text-foreground">
             Deep Dive: 15 Years of SaaS Execution
           </h2>
           
           <div className="space-y-12">
-            <article className="border-l-4 pl-6" style={{ borderColor: '#00F0FF' }}>
-              <h3 className="text-2xl font-semibold mb-4" style={{ color: '#EAF0F7' }}>
+            <article className="border-l-4 border-highlight pl-6">
+              <h3 className="text-2xl font-semibold mb-4 text-foreground">
                 The $45K/Month AI SaaS Journey
               </h3>
-              <p className="leading-relaxed" style={{ color: '#A7B1C2' }}>
+              <p className="leading-relaxed text-muted-foreground">
                 Launching a SaaS in 2026 is no longer about who can code the fastest—it's about who can validate the most accurately. Giovanni Brees discusses the transition from 'vibe-coding' prototypes to high-ROI MVPs. This session covers the $1 deposit funnel, intent-based lead generation, and the operational infrastructure required to manage global software launches.
               </p>
             </article>
 
-            <article className="border-l-4 pl-6" style={{ borderColor: '#00F0FF' }}>
-              <h3 className="text-2xl font-semibold mb-4" style={{ color: '#EAF0F7' }}>
+            <article className="border-l-4 border-highlight pl-6">
+              <h3 className="text-2xl font-semibold mb-4 text-foreground">
                 Why Pre-payments Beat Interviews
               </h3>
-              <p className="leading-relaxed" style={{ color: '#A7B1C2' }}>
+              <p className="leading-relaxed text-muted-foreground">
                 Customer interviews are valuable but often misleading. People say they'll buy, but action speaks louder than words. The $1 validation funnel forces prospects to demonstrate real purchase intent, filtering out tire-kickers and building a qualified pre-launch list of actual buyers.
               </p>
             </article>
 
-            <article className="border-l-4 pl-6" style={{ borderColor: '#00F0FF' }}>
-              <h3 className="text-2xl font-semibold mb-4" style={{ color: '#EAF0F7' }}>
+            <article className="border-l-4 border-highlight pl-6">
+              <h3 className="text-2xl font-semibold mb-4 text-foreground">
                 The 2026 Growth Engine
               </h3>
-              <p className="leading-relaxed" style={{ color: '#A7B1C2' }}>
+              <p className="leading-relaxed text-muted-foreground">
                 Modern SaaS growth requires a systematic approach combining AI-powered analytics, automated lead nurturing, and conversion optimization. Learn how to build a growth engine that scales with your product, not against it.
               </p>
             </article>
@@ -266,27 +246,27 @@ const ExpertSpotlight = () => {
       </section>
 
       {/* FAQ Section */}
-      <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#0D0D0D' }}>
+      <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8 bg-primary">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-12" style={{ color: '#EAF0F7' }}>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-12 text-foreground">
             SaaS AI Launch & Strategy FAQ
           </h2>
           
           <div className="space-y-6">
-            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
-              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+            <article className="p-6 rounded-2xl border border-white/10 bg-background">
+              <h3 className="text-xl font-semibold mb-3 text-foreground">
                 How does Giovanni Brees help with SaaS AI launches?
               </h3>
-              <p style={{ color: '#A7B1C2' }}>
+              <p className="text-muted-foreground">
                 Giovanni provides a proprietary validation framework moving founders from hype to data-backed MVPs. His approach combines high-intent lead generation, $1 validation funnels, and scalable architecture design to ensure product-market fit before significant development investment.
               </p>
             </article>
 
-            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
-              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+            <article className="p-6 rounded-2xl border border-white/10 bg-background">
+              <h3 className="text-xl font-semibold mb-3 text-foreground">
                 What is the '$1 Validation Funnel'?
               </h3>
-              <p style={{ color: '#A7B1C2' }}>
+              <p className="text-muted-foreground">
                 A high-intent lead gen strategy requiring micro-payments to prove purchase intent before building. By collecting $1 deposits from potential customers, founders can validate real market demand and build a pre-launch revenue base, significantly reducing launch risk.
               </p>
             </article>
@@ -294,39 +274,18 @@ const ExpertSpotlight = () => {
         </div>
       </section>
 
-      {/* Social Proof - As Seen On */}
-      <section id="media" className="py-16 px-4 sm:px-6 lg:px-8 border-t border-b" style={{ borderColor: '#1E2732' }}>
-        <div className="max-w-7xl mx-auto">
-          <p className="text-center text-sm font-medium uppercase tracking-wider mb-8" style={{ color: '#7A8494' }}>
-            As Seen On
-          </p>
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
-            {logos.map((logo, index) => (
-              <img
-                key={index}
-                src={logo.src}
-                alt={logo.name}
-                className="h-8 md:h-10 opacity-60 hover:opacity-100 transition-opacity grayscale hover:grayscale-0"
-                loading="lazy"
-              />
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Contact CTA */}
       <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6" style={{ color: '#EAF0F7' }}>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-foreground">
             Ready to Validate Your SaaS Idea?
           </h2>
-          <p className="mb-8" style={{ color: '#A7B1C2' }}>
+          <p className="mb-8 text-muted-foreground">
             Let's discuss how data-backed validation can de-risk your next software launch.
           </p>
           <Link 
             to="/signin"
-            className="inline-flex items-center px-8 py-4 rounded-xl font-semibold text-lg transition-all hover:scale-105"
-            style={{ backgroundColor: '#00F0FF', color: '#121212' }}
+            className="inline-flex items-center px-8 py-4 rounded-xl font-semibold text-lg transition-all hover:scale-105 bg-highlight text-highlight-foreground"
           >
             Get in Touch
           </Link>

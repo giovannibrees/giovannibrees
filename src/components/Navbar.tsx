@@ -43,8 +43,8 @@ const Navbar = () => {
           
           {/* Desktop Navigation */}
           <div className="hidden sm:flex items-center gap-6">
-            <Link to="/expert-spotlight" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Expert Spotlight
+            <Link to="/saas-ai-launch-framework" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              SaaS AI Framework
             </Link>
             <Link to="/signin">
               <Button className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
@@ -69,11 +69,11 @@ const Navbar = () => {
         <div className="sm:hidden bg-background border-t border-white/10">
           <div className="px-4 py-4 space-y-4">
             <Link 
-              to="/expert-spotlight" 
+              to="/saas-ai-launch-framework" 
               className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >
-              Expert Spotlight
+              SaaS AI Framework
             </Link>
             <Link to="/signin" onClick={() => setIsMenuOpen(false)}>
               <Button className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-medium">

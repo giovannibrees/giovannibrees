@@ -46,25 +46,25 @@ const ExpertSpotlight = () => {
               "@type": "Clip",
               "name": "The $5 Validation Funnel",
               "startOffset": 120,
-              "url": "https://giovannibrees.com/expert-spotlight?t=120"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=120"
             },
             {
               "@type": "Clip",
               "name": "Vibe-Coding vs. Dev Teams",
               "startOffset": 350,
-              "url": "https://giovannibrees.com/expert-spotlight?t=350"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=350"
             },
             {
               "@type": "Clip",
               "name": "Founder's Expansion Disorder Explained",
               "startOffset": 680,
-              "url": "https://giovannibrees.com/expert-spotlight?t=680"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=680"
             },
             {
               "@type": "Clip",
               "name": "Scaling to $45,000 MRR in 60 Days",
               "startOffset": 850,
-              "url": "https://giovannibrees.com/expert-spotlight?t=850"
+              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=850"
             }
           ]
         },
@@ -487,6 +487,33 @@ const ExpertSpotlight = () => {
               </h3>
               <p style={{ color: '#A7B1C2' }}>
                 You don't try to fix the "vibe-code" while scaling; you build the professional version in parallel. Brees hit a breaking point when scaling required CASA 2 security approval for Google and custom LLM stability. At this stage, you must hire a technical co-founder or A-player developers to architect a robust backend while your prototype continues to handle the front-end growth.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+                How do I find high-intent leads for a new AI SaaS?
+              </h3>
+              <p style={{ color: '#A7B1C2' }}>
+                For Meet Oscar, I used a dual-track system: hyper-niche Meta Ads and "Value-First" Reddit engagement. On Meta, I created 200+ landing pages to test 15 different audiences, keeping signups at pennies. On Reddit, I didn't pitch; I solved. I found users struggling with "task-switching" and email fatigue, offered a framework to help, and mentioned the tool only as the automation layer.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+                What is the fastest way to go from $0 to $45,000 MRR?
+              </h3>
+              <p style={{ color: '#A7B1C2' }}>
+                The key is Aggressive Reinvestment. Once we saw which landing pages converted, we funneled every dollar of revenue back into those winning ad sets. We also built a Viral Loop where users earned free months for referring friends, turning our early adopters into a global sales force.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: '#EAF0F7' }}>
+                Why is a "Prepayment" better than a waitlist?
+              </h3>
+              <p style={{ color: '#A7B1C2' }}>
+                A waitlist shows interest; a credit card shows commitment. By charging a $5 deposit to "jump the queue," I filtered out the noise and focused only on customers with a high pain point. Only after people paid did I invest in moving from a "vibe-coded" prototype to a full team.
               </p>
             </article>
           </div>

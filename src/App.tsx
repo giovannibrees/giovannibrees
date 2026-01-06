@@ -36,7 +36,7 @@ function App() {
               <Route path="/sitemap" element={<Sitemap />} />
               <Route path="/blog/giovanni-brees-lost-everything-twice" element={<BlogPost />} />
               <Route path="/blog/reddit-strategy-32k-month" element={<BlogPostReddit />} />
-              <Route path="/expert-spotlight" element={<ExpertSpotlight />} />
+              <Route path="/saas-ai-launch-framework" element={<ExpertSpotlight />} />
             </Routes>
           </BrowserRouter>
         </TooltipProvider>

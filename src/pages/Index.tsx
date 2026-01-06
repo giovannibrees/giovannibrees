@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
+import SaasShowcase from "@/components/SaasShowcase";
 import Download from "@/components/Download";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -51,6 +52,7 @@ const Index = () => {
       <Navbar />
       <Hero />
       <Features />
+      <SaasShowcase />
       <Download />
       <Footer />
       <CookieBanner />

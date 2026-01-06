@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import "@fontsource/outfit/400.css";
 import "@fontsource/outfit/500.css";
@@ -7,11 +7,8 @@ import "@fontsource/outfit/700.css";
 import "@fontsource/outfit/800.css";
 import Footer from "@/components/Footer";
 import Logo from "@/components/Logo";
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
-import { ChevronDown } from "lucide-react";
 
 const ExpertSpotlight = () => {
-  const [isTranscriptOpen, setIsTranscriptOpen] = useState(false);
 
   useEffect(() => {
     // Combined Schema with @graph
@@ -348,140 +345,6 @@ const ExpertSpotlight = () => {
             </p>
           </div>
 
-          {/* Accordion for Full Transcript */}
-          <div className="mt-12">
-            <Collapsible open={isTranscriptOpen} onOpenChange={setIsTranscriptOpen}>
-              <CollapsibleTrigger className="flex items-center justify-between w-full p-6 rounded-xl border transition-all hover:border-opacity-60" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
-                <span className="text-lg font-semibold" style={{ color: '#EAF0F7' }}>
-                  Read the Full 7,000-Word Interview Transcript
-                </span>
-                <ChevronDown 
-                  className={`w-5 h-5 transition-transform duration-200 ${isTranscriptOpen ? 'rotate-180' : ''}`}
-                  style={{ color: '#00F0FF' }}
-                />
-              </CollapsibleTrigger>
-              <CollapsibleContent>
-                <div className="mt-4 p-6 rounded-xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
-                  <div className="prose prose-lg max-w-none space-y-6" style={{ color: '#A7B1C2' }}>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H1: SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code</strong>
-                    </p>
-                    <p>
-                      I've spent 15 years at the intersection of growth systems and rapid validation. In that time, I've helped bring over 4,500 products to market and raised more than $504 million in crowdfunding. When people ask me what the secret is, they expect a complex answer about algorithms or secret ad hacks.
-                    </p>
-                    <p>
-                      The truth is much simpler: I don't guess. In 2026, "vibe-coding" and AI make it possible to build a product in a weekend. But building isn't the challenge. The challenge is validating the market before you burn your capital. When I built Meet Oscar, my AI email assistant, I didn't start with a dev team or a venture round. I started with a $5,000 budget and a refusal to build anything until the market proved it wanted it.
-                    </p>
-                    <p>
-                      Here is the exact framework I used to scale Meet Oscar to $45,000 in Monthly Recurring Revenue (MRR) in just 60 days.
-                    </p>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H2: The Trap: Founder's Expansion Disorder</strong>
-                    </p>
-                    <p>
-                      Most founders suffer from what I call "Founder's Expansion Disorder." They spend weeks fine-tuning a logo, finding the perfect brand colors, and debating features that don't exist yet.
-                    </p>
-                    <p>
-                      When I started Meet Oscar, my logo took five minutes in PowerPoint. I took a print screen and threw it on a page. Why? Because a logo doesn't validate a business.
-                    </p>
-                    <p>
-                      If you're spending more than a few hours on your "brand" before you have a single signup, you're playing house. You're avoiding the scary part: finding out if people actually care about your solution.
-                    </p>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H2: The Validation Funnel: Why Interest is a Lie</strong>
-                    </p>
-                    <p>
-                      The biggest mistake founders make is asking friends and family for feedback. They'll tell you "it's a great idea" because they like you. That is not validation; that is a polite conversation.
-                    </p>
-                    <p>
-                      For Meet Oscar, we didn't build an MVP first. We built a Validation Funnel.
-                    </p>
-                    <p>
-                      The Landing Page: A simple one-pager that clearly explained the pain point (email overload).
-                    </p>
-                    <p>
-                      The Waiting List: We invited people to sign up for early access. This proved interest, but interest is still a "soft" signal.
-                    </p>
-                    <p>
-                      The Prepayment (The Truth Anchor): This is the key. When someone signed up, they were placed at the back of the line (e.g., number 1,000). We offered them a deal: "Pay $5 now to jump the queue." If you put $5 down, you moved into the first 100 users. That $5 deposit is the difference between a "fan" and a "customer." When people are willing to open their wallets—even for a small amount—before the product is even live, you have found a real problem.
-                    </p>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H2: Testing 15 Niches with 200 Landing Pages</strong>
-                    </p>
-                    <p>
-                      We didn't just throw spaghetti at the wall. We used tools like Lovable to create over 200 variations of our landing pages. We targeted 15 distinct Ideal Customer Profiles (ICPs), from lawyers and insurance agents to support teams and B2C Gmail users.
-                    </p>
-                    <p>
-                      Each page was precisely tailored. If we were talking to lawyers, we used legal-specific imagery and language. We used Meta Ads for this initial phase because the cost per lead (CPL) was significantly lower than Google Ads.
-                    </p>
-                    <p>
-                      We monitored which ICPs had the highest prepayment rates. Surprisingly, we found that B2C users were desperate for email help, while the "support agent" market we initially favored had a lead time that was too long for a lean startup. We followed the data, not our assumptions.
-                    </p>
-                    <p>
-                      Caption: On-set in Lisbon: Discussing why "Vibe-Coding" requires a disciplined validation framework to succeed.
-                    </p>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H2: Vibe-Coding: The Weekend MVP</strong>
-                    </p>
-                    <p>
-                      I am not a developer. I have zero coding experience. But in 2026, that isn't a barrier. I built the first version of Meet Oscar over a single weekend using Lovable.
-                    </p>
-                    <p>
-                      I didn't worry about perfect architecture. I prompted the front end, connected it to the ChatGPT API, and launched. It was "vibe-coded"—held together by API keys and optimism—but it worked. It solved the core problem: drafting replies in my voice.
-                    </p>
-                    <p>
-                      The first MVP didn't have WhatsApp or Instagram integrations, even though our "ego" told us we needed them. We focused on one thing: the quality of the email reply.
-                    </p>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H2: Scaling the Engine to $45k MRR</strong>
-                    </p>
-                    <p>
-                      Once the MVP was live and the waitlist was converting, we moved into the "Growth Engine" phase.
-                    </p>
-                    <p>
-                      Reinvest Everything: Every dollar that came in from subscriptions went straight back into Meta and Google Ads. We weren't looking to take a salary; we were looking to own the market.
-                    </p>
-                    <p>
-                      Reddit Marketing: We didn't just spam links. We engaged. We found people complaining about "task switching" and email fatigue. We provided value first, then mentioned Meet Oscar as the solution.
-                    </p>
-                    <p>
-                      The Viral Loop: We gave users free months of access for every successful referral they brought in. This turned our early adopters into our sales force.
-                    </p>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H2: When to Fire Yourself: Hiring A-Players</strong>
-                    </p>
-                    <p>
-                      As the MRR grew, the "vibe-code" started to break. We needed security (CASA 2 approval for Google) and a custom Language Learning Model (LLM) to ensure we weren't just a wrapper on top of OpenAI.
-                    </p>
-                    <p>
-                      This is where many founders fail: they try to stay the employee of their own company. I realized early that I needed a technical co-founder who was better at AI than I was. I stopped touching the code and started focusing on leadership.
-                    </p>
-                    <p>
-                      My rule for 2026: Hire A-players before you pay yourself a massive salary. If you hire someone who is better at their job than you are, your ego might take a hit, but your bank account will thank you.
-                    </p>
-                    <p>
-                      <strong style={{ color: '#EAF0F7' }}>H3: Final Advice for 2026 Founders</strong>
-                    </p>
-                    <p>
-                      If you're sitting on a SaaS idea, stop fine-tuning your logo.
-                    </p>
-                    <p>
-                      Build a landing page today.
-                    </p>
-                    <p>
-                      Run $50 of ads.
-                    </p>
-                    <p>
-                      Ask for a $5 deposit.
-                    </p>
-                    <p>
-                      If nobody pays, you don't have a business; you have a hobby. If they do pay, you have the foundation of a $45k/month engine.
-                    </p>
-                  </div>
-                </div>
-              </CollapsibleContent>
-            </Collapsible>
-          </div>
         </div>
       </section>
 

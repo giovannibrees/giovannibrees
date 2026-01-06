@@ -348,6 +348,77 @@ const ExpertSpotlight = () => {
         </div>
       </section>
 
+      {/* Growth Roadmap Section */}
+      <section id="growth-roadmap" className="py-20 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#0D0D0D' }}>
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4" style={{ color: '#EAF0F7' }}>
+            Visualizing the Growth Engine
+          </h2>
+          <p className="text-lg mb-12" style={{ color: '#A7B1C2' }}>
+            The complete roadmap from zero to $45k MRR, broken into three distinct phases:
+          </p>
+
+          <div className="relative">
+            {/* Connecting Line */}
+            <div className="absolute left-8 top-0 bottom-0 w-0.5 hidden md:block" style={{ backgroundColor: '#00F0FF', opacity: 0.3 }} />
+
+            {/* Phase 1: Validation */}
+            <div className="relative flex gap-6 mb-8">
+              <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold z-10" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
+                1
+              </div>
+              <div className="flex-1 p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+                <div className="flex flex-wrap items-center gap-3 mb-3">
+                  <h3 className="text-xl font-bold" style={{ color: '#EAF0F7' }}>Validation</h3>
+                  <span className="px-3 py-1 rounded-full text-sm font-semibold" style={{ backgroundColor: 'rgba(0, 240, 255, 0.15)', color: '#00F0FF' }}>
+                    $0 - $1k MRR
+                  </span>
+                </div>
+                <p style={{ color: '#A7B1C2' }}>
+                  200 landing page variations, hyper-targeted Meta ads, and $5 queue-jump prepayments to validate demand before building.
+                </p>
+              </div>
+            </div>
+
+            {/* Phase 2: Traction */}
+            <div className="relative flex gap-6 mb-8">
+              <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold z-10" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
+                2
+              </div>
+              <div className="flex-1 p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+                <div className="flex flex-wrap items-center gap-3 mb-3">
+                  <h3 className="text-xl font-bold" style={{ color: '#EAF0F7' }}>Traction</h3>
+                  <span className="px-3 py-1 rounded-full text-sm font-semibold" style={{ backgroundColor: 'rgba(0, 240, 255, 0.15)', color: '#00F0FF' }}>
+                    $1k - $10k MRR
+                  </span>
+                </div>
+                <p style={{ color: '#A7B1C2' }}>
+                  Reinvesting 100% of revenue into winning ad sets and building organic growth through value-first Reddit engagement.
+                </p>
+              </div>
+            </div>
+
+            {/* Phase 3: Scale */}
+            <div className="relative flex gap-6">
+              <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold z-10" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
+                3
+              </div>
+              <div className="flex-1 p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
+                <div className="flex flex-wrap items-center gap-3 mb-3">
+                  <h3 className="text-xl font-bold" style={{ color: '#EAF0F7' }}>Scale</h3>
+                  <span className="px-3 py-1 rounded-full text-sm font-semibold" style={{ backgroundColor: 'rgba(0, 240, 255, 0.15)', color: '#00F0FF' }}>
+                    $10k - $45k MRR
+                  </span>
+                </div>
+                <p style={{ color: '#A7B1C2' }}>
+                  Implementing viral referral loops and hiring A-players to replace the "vibe-coded" prototype with a custom, secure LLM architecture.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FAQ Section */}
       <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
@@ -418,77 +489,6 @@ const ExpertSpotlight = () => {
                 You don't try to fix the "vibe-code" while scaling; you build the professional version in parallel. Brees hit a breaking point when scaling required CASA 2 security approval for Google and custom LLM stability. At this stage, you must hire a technical co-founder or A-player developers to architect a robust backend while your prototype continues to handle the front-end growth.
               </p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      {/* Growth Roadmap Section */}
-      <section id="growth-roadmap" className="py-20 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#0D0D0D' }}>
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4" style={{ color: '#EAF0F7' }}>
-            Visualizing the Growth Engine
-          </h2>
-          <p className="text-lg mb-12" style={{ color: '#A7B1C2' }}>
-            The complete roadmap from zero to $45k MRR, broken into three distinct phases:
-          </p>
-
-          <div className="relative">
-            {/* Connecting Line */}
-            <div className="absolute left-8 top-0 bottom-0 w-0.5 hidden md:block" style={{ backgroundColor: '#00F0FF', opacity: 0.3 }} />
-
-            {/* Phase 1: Validation */}
-            <div className="relative flex gap-6 mb-8">
-              <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold z-10" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
-                1
-              </div>
-              <div className="flex-1 p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
-                <div className="flex flex-wrap items-center gap-3 mb-3">
-                  <h3 className="text-xl font-bold" style={{ color: '#EAF0F7' }}>Validation</h3>
-                  <span className="px-3 py-1 rounded-full text-sm font-semibold" style={{ backgroundColor: 'rgba(0, 240, 255, 0.15)', color: '#00F0FF' }}>
-                    $0 - $1k MRR
-                  </span>
-                </div>
-                <p style={{ color: '#A7B1C2' }}>
-                  200 landing page variations, hyper-targeted Meta ads, and $5 queue-jump prepayments to validate demand before building.
-                </p>
-              </div>
-            </div>
-
-            {/* Phase 2: Traction */}
-            <div className="relative flex gap-6 mb-8">
-              <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold z-10" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
-                2
-              </div>
-              <div className="flex-1 p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
-                <div className="flex flex-wrap items-center gap-3 mb-3">
-                  <h3 className="text-xl font-bold" style={{ color: '#EAF0F7' }}>Traction</h3>
-                  <span className="px-3 py-1 rounded-full text-sm font-semibold" style={{ backgroundColor: 'rgba(0, 240, 255, 0.15)', color: '#00F0FF' }}>
-                    $1k - $10k MRR
-                  </span>
-                </div>
-                <p style={{ color: '#A7B1C2' }}>
-                  Reinvesting 100% of revenue into winning ad sets and building organic growth through value-first Reddit engagement.
-                </p>
-              </div>
-            </div>
-
-            {/* Phase 3: Scale */}
-            <div className="relative flex gap-6">
-              <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-xl font-bold z-10" style={{ backgroundColor: '#00F0FF', color: '#121212' }}>
-                3
-              </div>
-              <div className="flex-1 p-6 rounded-2xl border" style={{ backgroundColor: '#161616', borderColor: '#1E2732' }}>
-                <div className="flex flex-wrap items-center gap-3 mb-3">
-                  <h3 className="text-xl font-bold" style={{ color: '#EAF0F7' }}>Scale</h3>
-                  <span className="px-3 py-1 rounded-full text-sm font-semibold" style={{ backgroundColor: 'rgba(0, 240, 255, 0.15)', color: '#00F0FF' }}>
-                    $10k - $45k MRR
-                  </span>
-                </div>
-                <p style={{ color: '#A7B1C2' }}>
-                  Implementing viral referral loops and hiring A-players to replace the "vibe-coded" prototype with a custom, secure LLM architecture.
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </section>

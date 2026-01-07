@@ -7,7 +7,7 @@ const Hero = () => {
     <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 relative overflow-hidden">
       {/* Full-width hero background with Giovanni */}
       <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        className="absolute inset-0 bg-contain bg-right bg-no-repeat md:bg-cover"
         style={{ backgroundImage: `url(${heroComposite})` }}
       ></div>
       

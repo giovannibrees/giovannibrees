@@ -1,18 +1,18 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
-import heroImage from "@/assets/giovanni-photo.jpeg";
+import heroImage from "@/assets/giovanni-final.png";
 const Hero = () => {
   return (
     <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-background relative overflow-hidden">
-      {/* Original gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/20"></div>
+      {/* Hero background with Giovanni on the right */}
+      <div 
+        className="absolute inset-0 bg-cover bg-right bg-no-repeat"
+        style={{ backgroundImage: `url(${heroImage})` }}
+      ></div>
       
-      {/* Animated background elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/5 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
-      </div>
+      {/* Gradient overlay for text readability on left */}
+      <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
 
       <div className="container max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
         <article className="space-y-6 md:space-y-8 px-2">
@@ -65,18 +65,8 @@ const Hero = () => {
             </div>
           </div>
         </article>
-        <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 w-full max-w-md mx-auto">
-            <img 
-              src={heroImage}
-              alt="Giovanni Brees - Product Strategy Expert"
-              className="w-full object-contain mix-blend-luminosity opacity-90 transform hover:scale-105 transition-transform duration-700"
-            />
-            {/* Gradient overlay to blend edges */}
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50 pointer-events-none"></div>
-            <div className="absolute inset-0 bg-gradient-to-r from-background/30 via-transparent to-background/30 pointer-events-none"></div>
-          </div>
-        </aside>
+        {/* Empty column - image is in background */}
+        <aside className="hidden md:block"></aside>
       </div>
     </section>
   );

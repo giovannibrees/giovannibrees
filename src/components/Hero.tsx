@@ -1,22 +1,21 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
-import heroImage from "@/assets/giovanni-cutout.png";
-import heroBgImage from "@/assets/hero-bokeh-bg.png";
+import heroComposite from "@/assets/hero-composite.png";
 const Hero = () => {
   return (
     <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 relative overflow-hidden">
-      {/* Full-width bokeh background */}
+      {/* Full-width hero background with Giovanni */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBgImage})` }}
+        style={{ backgroundImage: `url(${heroComposite})` }}
       ></div>
       
-      {/* Subtle overlay for text readability */}
-      <div className="absolute inset-0 bg-background/30"></div>
+      {/* Subtle overlay for text readability on left side */}
+      <div className="absolute inset-0 bg-gradient-to-r from-background/60 via-background/30 to-transparent"></div>
 
       <div className="container max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
-        <article className="space-y-6 md:space-y-8 px-2">
+        <article className="space-y-6 md:space-y-8 px-2 md:col-span-1">
           <header>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
               The $1B+ Founder's Product Blueprint.
@@ -66,15 +65,8 @@ const Hero = () => {
             </div>
           </div>
         </article>
-        <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 w-full max-w-md mx-auto group">
-            <img 
-              src={heroImage}
-              alt="Giovanni Brees - Product Strategy Expert"
-              className="w-full object-contain transform group-hover:scale-105 transition-transform duration-700 drop-shadow-2xl"
-            />
-          </div>
-        </aside>
+        {/* Empty column - image is now in the background */}
+        <aside className="hidden md:block"></aside>
       </div>
     </section>
   );

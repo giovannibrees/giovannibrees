@@ -25,19 +25,19 @@ const Hero = () => {
             <p className="text-lg sm:text-xl text-accent/80 mt-2 font-medium animate-fade-in" style={{ animationDelay: '0.15s' }}>
               20+ Years of Founder-Led Product & Growth Strategy.
             </p>
+            
+            {/* Mobile-only centered image */}
+            <div className="flex justify-center md:hidden animate-fade-in mt-6" style={{ animationDelay: '0.2s' }}>
+              <img 
+                src={giovanniMobile} 
+                alt="Giovanni Brees"
+                className="w-64 h-auto"
+              />
+            </div>
           </header>
-          <p className="text-base sm:text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
+          <p className="text-base sm:text-lg text-white/80 max-w-xl animate-fade-in" style={{ animationDelay: '0.25s' }}>
             You have a brilliant idea, but the gap between 'ideal' and 'profitable' can feel overwhelming, or even impossible. I know that frustration. For over two decades, I've spent my career not just launching, but scaling multiple ventures to market dominance. Now, I leverage 20+ years of founder experience, market-tested frameworks, and data-driven product strategy to finally close that gap. My clients don't just launch, they see their brands skyrocket and achieve sustainable, explosive growth.
           </p>
-          
-          {/* Mobile-only centered image */}
-          <div className="flex justify-center md:hidden animate-fade-in" style={{ animationDelay: '0.3s' }}>
-            <img 
-              src={giovanniMobile} 
-              alt="Giovanni Brees"
-              className="w-64 h-auto"
-            />
-          </div>
           
           
           <div className="flex items-center justify-center md:justify-start">

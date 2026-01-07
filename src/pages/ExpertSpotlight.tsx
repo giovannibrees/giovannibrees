@@ -1,10 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import "@fontsource/outfit/400.css";
-import "@fontsource/outfit/500.css";
-import "@fontsource/outfit/600.css";
-import "@fontsource/outfit/700.css";
-import "@fontsource/outfit/800.css";
 import Footer from "@/components/Footer";
 import Logo from "@/components/Logo";
 import { Play } from "lucide-react";
@@ -164,7 +159,7 @@ const ExpertSpotlight = () => {
   }, []);
 
   return (
-    <main className="min-h-screen font-outfit" style={{ backgroundColor: '#121212' }}>
+    <main className="min-h-screen bg-background text-foreground">
       {/* Header Navigation */}
       <header className="fixed top-0 left-0 right-0 z-50 border-b" style={{ backgroundColor: 'rgba(18, 18, 18, 0.95)', borderColor: '#1E2732', backdropFilter: 'blur(12px)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

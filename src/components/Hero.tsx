@@ -1,21 +1,21 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
-import heroComposite from "@/assets/hero-composite.png";
+import heroImage from "@/assets/giovanni-hero.png";
 const Hero = () => {
   return (
-    <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 relative overflow-hidden">
-      {/* Full-width hero background with Giovanni */}
-      <div 
-        className="absolute inset-0 bg-contain bg-right bg-no-repeat md:bg-cover"
-        style={{ backgroundImage: `url(${heroComposite})` }}
-      ></div>
+    <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-background relative overflow-hidden">
+      {/* Original gradient background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-accent/20"></div>
       
-      {/* Subtle overlay for text readability on left side */}
-      <div className="absolute inset-0 bg-gradient-to-r from-background/60 via-background/30 to-transparent"></div>
+      {/* Animated background elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/5 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+      </div>
 
       <div className="container max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
-        <article className="space-y-6 md:space-y-8 px-2 md:col-span-1">
+        <article className="space-y-6 md:space-y-8 px-2">
           <header>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight animate-fade-in">
               The $1B+ Founder's Product Blueprint.
@@ -65,8 +65,18 @@ const Hero = () => {
             </div>
           </div>
         </article>
-        {/* Empty column - image is now in the background */}
-        <aside className="hidden md:block"></aside>
+        <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
+          <div className="relative z-10 w-full max-w-md mx-auto group">
+            <img 
+              src={heroImage}
+              alt="Giovanni Brees - Product Strategy Expert"
+              className="w-full object-contain transform group-hover:scale-105 transition-transform duration-700 drop-shadow-2xl"
+            />
+          </div>
+          {/* Enhanced glow effects */}
+          <div className="absolute -bottom-4 -right-4 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse"></div>
+          <div className="absolute -top-4 -left-4 w-48 h-48 bg-accent/10 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
+        </aside>
       </div>
     </section>
   );

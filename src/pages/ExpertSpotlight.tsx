@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "@fontsource/outfit/400.css";
 import "@fontsource/outfit/500.css";
@@ -7,8 +7,11 @@ import "@fontsource/outfit/700.css";
 import "@fontsource/outfit/800.css";
 import Footer from "@/components/Footer";
 import Logo from "@/components/Logo";
+import { Play } from "lucide-react";
+import saasCover from "@/assets/saas-cover.png";
 
 const ExpertSpotlight = () => {
+  const [isPlaying, setIsPlaying] = useState(false);
 
   useEffect(() => {
     // Combined Schema with @graph
@@ -214,10 +217,27 @@ const ExpertSpotlight = () => {
               </div>
             </div>
             
-            {/* Video Embed */}
+            {/* Video Embed with Cover */}
             <div className="relative aspect-video rounded-2xl overflow-hidden" style={{ boxShadow: '0 25px 50px -12px rgba(0, 240, 255, 0.15)' }}>
+              {!isPlaying && (
+                <div 
+                  className="absolute inset-0 z-10 cursor-pointer group"
+                  onClick={() => setIsPlaying(true)}
+                >
+                  <img 
+                    src={saasCover} 
+                    alt="SaaS AI Mastery - $45k MRR in 2 Months"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+                    <div className="w-20 h-20 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg" style={{ backgroundColor: '#00F0FF' }}>
+                      <Play className="w-8 h-8 fill-black ml-1" style={{ color: '#121212' }} />
+                    </div>
+                  </div>
+                </div>
+              )}
               <iframe
-                src="https://www.youtube-nocookie.com/embed/8dg1awui-g4?rel=0&modestbranding=1"
+                src={isPlaying ? "https://www.youtube-nocookie.com/embed/8dg1awui-g4?rel=0&modestbranding=1&autoplay=1" : "https://www.youtube-nocookie.com/embed/8dg1awui-g4?rel=0&modestbranding=1"}
                 title="SaaS AI Launch Strategy with Giovanni Brees"
                 className="absolute inset-0 w-full h-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

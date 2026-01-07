@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
 import heroImage from "@/assets/giovanni-final.png";
+import giovanniCutout from "@/assets/giovanni-cutout.png";
 const Hero = () => {
   return (
     <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-background relative overflow-hidden">
@@ -31,7 +32,7 @@ const Hero = () => {
           {/* Mobile-only centered image */}
           <div className="flex justify-center md:hidden animate-fade-in" style={{ animationDelay: '0.3s' }}>
             <img 
-              src={heroImage} 
+              src={giovanniCutout} 
               alt="Giovanni Brees"
               className="w-48 h-auto object-contain"
             />

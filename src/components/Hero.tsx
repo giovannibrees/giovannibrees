@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
-import heroImage from "@/assets/giovanni-hero.png";
+import heroImage from "@/assets/giovanni-dark-bg.png";
 const Hero = () => {
   return (
     <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-background relative overflow-hidden">

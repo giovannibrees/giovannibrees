@@ -1,7 +1,11 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Play } from "lucide-react";
+import { useState } from "react";
+import saasCover from "@/assets/saas-cover.png";
 
 const SaasShowcase = () => {
+  const [isPlaying, setIsPlaying] = useState(false);
+
   return (
     <section className="py-24 bg-background relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-accent/5 to-background"></div>
@@ -39,13 +43,30 @@ const SaasShowcase = () => {
             </div>
           </div>
           
-          {/* Right Content - YouTube Video */}
+          {/* Right Content - YouTube Video with Cover */}
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-br from-highlight/20 to-transparent rounded-2xl blur-3xl"></div>
             <div className="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
-              <div className="aspect-video">
+              <div className="aspect-video relative">
+                {!isPlaying && (
+                  <div 
+                    className="absolute inset-0 z-10 cursor-pointer group"
+                    onClick={() => setIsPlaying(true)}
+                  >
+                    <img 
+                      src={saasCover} 
+                      alt="SaaS AI Mastery - $45k MRR in 2 Months"
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+                      <div className="w-20 h-20 rounded-full bg-highlight flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg">
+                        <Play className="w-8 h-8 text-black fill-black ml-1" />
+                      </div>
+                    </div>
+                  </div>
+                )}
                 <iframe
-                  src="https://www.youtube.com/embed/8dg1awui-g4"
+                  src={isPlaying ? "https://www.youtube.com/embed/8dg1awui-g4?autoplay=1" : "https://www.youtube.com/embed/8dg1awui-g4"}
                   title="Giovanni Brees - SaaS AI Mastery Interview"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen

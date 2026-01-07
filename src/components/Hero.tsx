@@ -40,7 +40,7 @@ const Hero = () => {
           </div>
           
           
-          <div className="flex items-center">
+          <div className="flex items-center justify-center md:justify-start">
             <ContactFormDialog
               trigger={
                 <Button className="px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 animate-fade-in shadow-lg hover:shadow-xl" style={{ animationDelay: '0.4s' }}>

@@ -35,7 +35,7 @@ const Hero = () => {
             <img 
               src={giovanniMobile} 
               alt="Giovanni Brees"
-              className="w-48 h-auto object-contain"
+              className="w-48 h-auto object-cover rounded-full border-4 border-highlight/30 shadow-2xl"
             />
           </div>
           

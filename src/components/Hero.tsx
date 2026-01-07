@@ -2,6 +2,8 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
 import heroImage from "@/assets/giovanni-final.png";
+import giovanniMobile from "@/assets/giovanni-mobile.png";
+
 const Hero = () => {
   return (
     <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-background relative overflow-hidden">
@@ -28,7 +30,14 @@ const Hero = () => {
             You have a brilliant idea, but the gap between 'ideal' and 'profitable' can feel overwhelming, or even impossible. I know that frustration. For over two decades, I've spent my career not just launching, but scaling multiple ventures to market dominance. Now, I leverage 20+ years of founder experience, market-tested frameworks, and data-driven product strategy to finally close that gap. My clients don't just launch, they see their brands skyrocket and achieve sustainable, explosive growth.
           </p>
           
-
+          {/* Mobile-only centered image */}
+          <div className="flex justify-center md:hidden animate-fade-in" style={{ animationDelay: '0.3s' }}>
+            <img 
+              src={giovanniMobile} 
+              alt="Giovanni Brees"
+              className="w-48 h-auto object-contain"
+            />
+          </div>
           
           <div className="flex items-center">
             <ContactFormDialog

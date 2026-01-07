@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
-import heroImage from "@/assets/giovanni-dark-bg.png";
+import heroImage from "@/assets/giovanni-photo.jpeg";
 const Hero = () => {
   return (
     <section className="min-h-[80vh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-background relative overflow-hidden">
@@ -66,16 +66,16 @@ const Hero = () => {
           </div>
         </article>
         <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 w-full max-w-md mx-auto group">
+          <div className="relative z-10 w-full max-w-md mx-auto">
             <img 
               src={heroImage}
               alt="Giovanni Brees - Product Strategy Expert"
-              className="w-full object-contain transform group-hover:scale-105 transition-transform duration-700 drop-shadow-2xl"
+              className="w-full object-contain mix-blend-luminosity opacity-90 transform hover:scale-105 transition-transform duration-700"
             />
+            {/* Gradient overlay to blend edges */}
+            <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50 pointer-events-none"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-background/30 via-transparent to-background/30 pointer-events-none"></div>
           </div>
-          {/* Enhanced glow effects */}
-          <div className="absolute -bottom-4 -right-4 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse"></div>
-          <div className="absolute -top-4 -left-4 w-48 h-48 bg-accent/10 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
         </aside>
       </div>
     </section>

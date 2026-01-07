@@ -30,12 +30,16 @@ const Hero = () => {
             You have a brilliant idea, but the gap between 'ideal' and 'profitable' can feel overwhelming, or even impossible. I know that frustration. For over two decades, I've spent my career not just launching, but scaling multiple ventures to market dominance. Now, I leverage 20+ years of founder experience, market-tested frameworks, and data-driven product strategy to finally close that gap. My clients don't just launch, they see their brands skyrocket and achieve sustainable, explosive growth.
           </p>
           
-          {/* Mobile-only centered image */}
+          {/* Mobile-only centered image - blends with dark background */}
           <div className="flex justify-center md:hidden animate-fade-in" style={{ animationDelay: '0.3s' }}>
             <img 
               src={giovanniMobile} 
               alt="Giovanni Brees"
-              className="w-48 h-auto object-contain"
+              className="w-48 h-auto"
+              style={{ 
+                mixBlendMode: 'lighten',
+                filter: 'contrast(1.1) brightness(0.95)'
+              }}
             />
           </div>
           

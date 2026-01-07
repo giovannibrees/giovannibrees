@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ContactFormDialog from "./ContactFormDialog";
-import heroImage from "@/assets/giovanni-hero.png";
+import heroImage from "@/assets/giovanni-cutout.png";
 import heroBgImage from "@/assets/hero-bokeh-bg.png";
 const Hero = () => {
   return (
@@ -67,24 +67,13 @@ const Hero = () => {
           </div>
         </article>
         <aside className="relative animate-fade-in flex justify-center items-center mt-8 md:mt-0" style={{ animationDelay: '0.5s' }}>
-          <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl hover:scale-[1.02] transition-transform duration-500 w-full max-w-md mx-auto group">
-            {/* Animated pulse overlay on hover */}
-            <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
-            
-            {/* Animated border */}
-            <div className="absolute -inset-0.5 bg-gradient-to-r from-accent/50 to-white/30 rounded-3xl blur opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-500 animate-pulse"></div>
-            
+          <div className="relative z-10 w-full max-w-md mx-auto group">
             <img 
               src={heroImage}
-              alt="Giovanni Brees - Product Strategy Expert with blue bokeh background"
-              className="w-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+              alt="Giovanni Brees - Product Strategy Expert"
+              className="w-full object-contain transform group-hover:scale-105 transition-transform duration-700 drop-shadow-2xl"
             />
-            {/* Image overlay gradient */}
-            <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent opacity-40"></div>
           </div>
-          {/* Enhanced glow effects */}
-          <div className="absolute -bottom-4 -right-4 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse"></div>
-          <div className="absolute -top-4 -left-4 w-48 h-48 bg-accent/10 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
         </aside>
       </div>
     </section>

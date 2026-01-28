@@ -47,6 +47,18 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Robots-Tag = "index, follow, max-snippet:-1, max-image-preview:large"
 
+# Noindex for /api/* paths
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# Noindex for /signin
+[[headers]]
+  for = "/signin"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # Make sure XML files are served with the correct content type
 [[headers]]
   for = "*.xml"

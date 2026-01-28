@@ -42,69 +42,48 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type":   "Person",
-
-  "name":         "Giovanni Brees",
-  "alternateName":"Giovanni GJL Brees",
-  "url":          "https://giovannibrees.com",
-
-  "jobTitle": [
-    "Entrepreneur",
-    "Growth Strategist",
-    "Author",
-    "Film Producer"
-  ],
-
+  "@type": "Person",
+  "@id": "https://giovannibrees.com/#person",
+  "name": "Giovanni Brees",
+  "alternateName": "Giovanni GJL Brees",
+  "url": "https://giovannibrees.com",
+  "description": "Giovanni Brees is a software launch expert and founder with over 15 years of experience in SaaS validation and crowdfunding.",
+  "jobTitle": ["Entrepreneur", "Growth Strategist", "Author", "Film Producer", "Founder at BoostYourCampaign"],
   "worksFor": [
-    {
-      "@type": "Organization",
-      "name":  "BYC Media Group",
-      "url":   "https://www.bycmediagroup.com"
-    },
-    {
-      "@type": "Organization",
-      "name":  "Meet Oscar",
-      "url":   "https://www.meetoscar.com"
-    },
-    {
-      "@type": "Organization",
-      "name":  "Verya",
-      "url":   "https://www.verya.io"
-    },
-    {
-      "@type": "Organization",
-      "name":  "Café Lucetti",
-      "url":   "https://www.cafelucetti.be"
-    },
-    {
-      "@type": "Organization",
-      "name":  "MaxCapital",
-      "url":   "https://www.maxcapital.eu"
-    }
+    {"@type": "Organization", "name": "BYC Media Group", "url": "https://www.bycmediagroup.com"},
+    {"@type": "Organization", "name": "Meet Oscar", "url": "https://www.meetoscar.com"},
+    {"@type": "Organization", "name": "Verya", "url": "https://www.verya.io"},
+    {"@type": "Organization", "name": "Café Lucetti", "url": "https://www.cafelucetti.be"},
+    {"@type": "Organization", "name": "MaxCapital", "url": "https://www.maxcapital.eu"}
   ],
-
   "authorOf": {
-    "@type":        "Book",
-    "name":         "The Crowdfunding Quick‑Guide",
-    "datePublished":"2023-01-15",
-    "url":          "https://www.amazon.com/dp/B0BT519K7B"
+    "@type": "Book",
+    "name": "The Crowdfunding Quick-Guide",
+    "datePublished": "2023-01-15",
+    "url": "https://www.amazon.com/dp/B0BT519K7B"
   },
-
-  "knowsAbout": [
-    "Crowdfunding",
-    "Go‑to‑Market Strategy",
-    "Growth Marketing",
-    "Product Launches"
-  ],
-
+  "knowsAbout": ["Crowdfunding", "Go-to-Market Strategy", "Growth Marketing", "Product Launches"],
   "sameAs": [
-    "https://www.linkedin.com/in/giovannibrees",
-    "https://www.imdb.com/name/nm14952549/",
+    "https://www.youtube.com/watch?v=8dg1awui-g4",
+    "https://www.youtube.com/watch?v=HKL81KVLWeE",
+    "https://www.linkedin.com/in/giovannibrees/",
     "https://wikitia.com/wiki/Giovanni_Brees",
+    "https://www.imdb.com/name/nm14952549/",
+    "https://www.amazon.com/stores/Giovanni-Brees/author/B0BB71N3XJ",
+    "https://www.instagram.com/theindependentnomad/",
     "https://medium.com/@giovannibrees",
     "https://clarity.fm/giovannibrees",
-    "https://www.f6s.com/member/giovannibrees",
-    "https://www.amazon.com/stores/author/B0BB71N3XJ/about"
+    "https://www.f6s.com/member/giovannibrees"
+  ],
+  "subjectOf": [
+    {
+      "@type": "VideoObject",
+      "name": "Giovanni Brees Interview: The Future of Software Launching",
+      "description": "Expert interview with Giovanni Brees on SaaS MVP validation and digital product growth.",
+      "thumbnailUrl": "https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg",
+      "uploadDate": "2025-12-15",
+      "contentUrl": "https://www.youtube.com/watch?v=8dg1awui-g4"
+    }
   ]
 }
 </script>
@@ -149,40 +128,6 @@
 </head>
 
 <body>
-  <!-- Essential tracking pixels loaded immediately, no cookie consent required -->
-  <script>
-    // Visitor tracking without cookies - GDPR compliant
-    (function() {
-      try {
-        // Track page view without storing personal data
-        const pageData = {
-          url: window.location.href,
-          title: document.title,
-          timestamp: Date.now(),
-          referrer: document.referrer || 'direct'
-        };
-        
-        // Send to your analytics endpoint (replace with your actual endpoint)
-        fetch('/api/track', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(pageData)
-        }).catch(() => {}); // Silent fail
-        
-        // Google Analytics 4 - Measurement without cookies for essential data
-        window.gtag = window.gtag || function() { dataLayer.push(arguments); };
-        window.dataLayer = window.dataLayer || [];
-        gtag('js', new Date());
-        gtag('config', 'G-XXXXXXXXXX', {
-          'client_storage': 'none',
-          'anonymize_ip': true
-        });
-      } catch (e) {}
-    })();
-  </script>
-  
-  <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   
   <div id="root"></div>
   <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>

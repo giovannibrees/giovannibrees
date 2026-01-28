@@ -18,9 +18,10 @@ Allow: /
 User-agent: AdsBot-Google
 Allow: /
 
-# Disallow crawling of admin areas (if any)
+# Disallow crawling of utility paths
 Disallow: /admin/
 Disallow: /_netlify/
+Disallow: /api/
 
 # Sitemaps
 Sitemap: https://giovannibrees.com/sitemap.xml

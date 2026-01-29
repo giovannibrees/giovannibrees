@@ -12,6 +12,7 @@ import FindMe from "@/pages/FindMe";
 import Sitemap from "@/pages/Sitemap";
 import BlogPost from "@/pages/BlogPost";
 import BlogPostReddit from "@/pages/BlogPostReddit";
+import BlogPostHiring from "@/pages/BlogPostHiring";
 import ExpertSpotlight from "@/pages/ExpertSpotlight";
 
 import ScrollToTop from "@/components/ScrollToTop";
@@ -36,6 +37,7 @@ function App() {
               <Route path="/sitemap" element={<Sitemap />} />
               <Route path="/blog/giovanni-brees-lost-everything-twice" element={<BlogPost />} />
               <Route path="/blog/reddit-strategy-32k-month" element={<BlogPostReddit />} />
+              <Route path="/blog/why-i-stopped-hiring-cheap" element={<BlogPostHiring />} />
               <Route path="/saas-ai-launch-framework" element={<ExpertSpotlight />} />
             </Routes>
           </BrowserRouter>

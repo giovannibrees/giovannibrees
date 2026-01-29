@@ -10,7 +10,7 @@ const About = () => {
             I'm Giovanni Brees, a multi-time founder, product strategist, and growth partner. Over 20+ years, I've helped teams bring thousands of products to market and supported launches that collectively generated $500M+ in market value.
           </p>
           <p>
-            Today my focus is SaaS. After launching and scaling my first SaaS, I'm building my second venture and helping founders avoid the most expensive mistake: building based on polite feedback instead of paying-customer signals.
+            Today my focus is launches and AI automation. I help founders validate demand, sharpen positioning, and turn execution into repeatable systems, so growth comes from paying-customer signals, not opinions.
           </p>
         </div>
       </div>

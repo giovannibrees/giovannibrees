@@ -360,7 +360,7 @@ const BlogPostHiring = () => {
                 <p className="text-xl font-medium text-foreground mb-4">
                   Hire people who humble you. Then let them do their jobs.
                 </p>
-                <p className="text-lg text-foreground">
+                <p className="text-xl text-foreground">
                   That's how you stop being an employee in your own company and start being the leader it needs.
                 </p>
               </div>

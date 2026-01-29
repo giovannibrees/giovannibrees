@@ -1,4 +1,5 @@
 import Hero from "@/components/Hero";
+import About from "@/components/About";
 import Features from "@/components/Features";
 import SaasShowcase from "@/components/SaasShowcase";
 import Download from "@/components/Download";
@@ -12,6 +13,7 @@ const Index = () => {
     <main className="relative w-full overflow-x-hidden pt-16"> {/* Added pt-16 for navbar space */}
       <Navbar />
       <Hero />
+      <About />
       <Features />
       <SaasShowcase />
       <Download />

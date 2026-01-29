@@ -364,6 +364,27 @@ const BlogPostHiring = () => {
                   That's how you stop being an employee in your own company and start being the leader it needs.
                 </p>
               </div>
+
+              {/* Author Box */}
+              <div className="bg-gradient-to-r from-primary/10 to-accent/10 p-8 rounded-lg border border-accent/20 mt-16">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="w-16 h-16 rounded-full overflow-hidden">
+                    <img 
+                      src="/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png" 
+                      alt="Giovanni Brees"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-foreground">About Giovanni Brees</h3>
+                    <p className="text-muted">Founder | Launch strategy | AI automation</p>
+                  </div>
+                </div>
+                <p className="text-foreground leading-relaxed">
+                  Giovanni Brees is a founder and product strategist focused on product launches and AI automation. He builds high-signal validation and go-to-market systems that help teams move faster, reduce guesswork, and scale execution. He's helped businesses generate millions in revenue through platforms like Reddit, crowdfunding, and AI-powered tools.
+                  <a href="/" className="text-accent hover:underline ml-1">Learn more at giovannibrees.com.</a>
+                </p>
+              </div>
             </div>
           </article>
         </div>

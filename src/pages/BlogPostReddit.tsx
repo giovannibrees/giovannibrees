@@ -410,12 +410,12 @@ const BlogPostReddit = () => {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-foreground">About Giovanni Brees</h3>
-                    <p className="text-muted">Founder & Marketing Expert</p>
+                    <p className="text-muted">Founder | Launch strategy | AI automation</p>
                   </div>
                 </div>
                 <p className="text-foreground leading-relaxed">
-                  Giovanni owns the BYC Group, a group of 6 companies in the marketing and AI space and is an expert in unconventional marketing strategies. He's helped businesses generate millions in revenue through platforms like Reddit, crowdfunding, and AI-powered tools. 
-                  <a href="/" className="text-accent hover:underline ml-1">Learn more at giovannibrees.com</a>
+                  Giovanni Brees is a founder and product strategist focused on product launches and AI automation. He builds high-signal validation and go-to-market systems that help teams move faster, reduce guesswork, and scale execution. He's helped businesses generate millions in revenue through platforms like Reddit, crowdfunding, and AI-powered tools.
+                  <a href="/" className="text-accent hover:underline ml-1">Learn more at giovannibrees.com.</a>
                 </p>
               </div>
             </div>

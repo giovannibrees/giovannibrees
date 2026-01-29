@@ -13,7 +13,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-[#1a1d24] md:bg-background relative overflow-hidden">
+    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-[#1c2028] md:bg-background relative overflow-hidden">
       {/* Hero background with Giovanni on the right - desktop only */}
       <div 
         className="hidden md:block absolute inset-0 bg-cover bg-no-repeat"

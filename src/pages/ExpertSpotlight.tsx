@@ -9,152 +9,209 @@ const ExpertSpotlight = () => {
   const [isPlaying, setIsPlaying] = useState(false);
 
   useEffect(() => {
-    // Combined Schema with @graph
-    const schema = {
+    const baseUrl = "https://giovannibrees.com/saas-ai-launch-framework";
+    const logoUrl = "https://giovannibrees.com/lovable-uploads/0d987092-86a6-4cf3-9049-078b98abee17.png";
+    const ogImageUrl = "https://giovannibrees.com/lovable-uploads/b1a5eac0-185d-45fc-9739-28b7b67ba00b.png";
+
+    // Update page title and meta
+    document.title = "SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees";
+    
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute('content', 'The framework used to scale Meet Oscar to $45,000 MRR in 60 days using validation funnels, rapid landing page testing, and value-first growth loops.');
+    }
+
+    // Set canonical URL
+    let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = baseUrl;
+
+    // Open Graph tags
+    const ogTags = [
+      { property: 'og:title', content: 'SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees' },
+      { property: 'og:description', content: 'The framework used to scale Meet Oscar to $45,000 MRR in 60 days using validation funnels, rapid landing page testing, and value-first growth loops.' },
+      { property: 'og:url', content: baseUrl },
+      { property: 'og:type', content: 'article' },
+      { property: 'og:site_name', content: 'Giovanni Brees' },
+      { property: 'og:image', content: ogImageUrl }
+    ];
+
+    ogTags.forEach(tag => {
+      let meta = document.querySelector(`meta[property="${tag.property}"]`) as HTMLMetaElement;
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute('property', tag.property);
+        document.head.appendChild(meta);
+      }
+      meta.setAttribute('content', tag.content);
+    });
+
+    // Twitter tags
+    const twitterTags = [
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { name: 'twitter:title', content: 'SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees' },
+      { name: 'twitter:description', content: 'The framework used to scale Meet Oscar to $45,000 MRR in 60 days using validation funnels, rapid landing page testing, and value-first growth loops.' },
+      { name: 'twitter:image', content: ogImageUrl }
+    ];
+
+    twitterTags.forEach(tag => {
+      let meta = document.querySelector(`meta[name="${tag.name}"]`) as HTMLMetaElement;
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute('name', tag.name);
+        document.head.appendChild(meta);
+      }
+      meta.setAttribute('content', tag.content);
+    });
+
+    // BlogPosting JSON-LD
+    const blogPostingSchema = {
       "@context": "https://schema.org",
-      "@graph": [
+      "@type": "BlogPosting",
+      "@id": `${baseUrl}#blogposting`,
+      "mainEntityOfPage": { "@type": "WebPage", "@id": baseUrl },
+      "headline": "SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code",
+      "alternativeHeadline": "The Giovanni Brees Framework: Scaling SaaS AI to $45k MRR",
+      "description": "The framework used to scale Meet Oscar to $45,000 MRR in 60 days using validation funnels, rapid landing page testing, and value-first growth loops.",
+      "datePublished": "2025-01-15",
+      "dateModified": "2025-01-29",
+      "author": { "@type": "Person", "name": "Giovanni Brees", "url": "https://giovannibrees.com" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Giovanni Brees",
+        "url": "https://giovannibrees.com",
+        "logo": { "@type": "ImageObject", "url": logoUrl }
+      },
+      "image": [ogImageUrl],
+      "inLanguage": "en",
+      "articleSection": "Marketing Strategy",
+      "keywords": [
+        "SaaS validation",
+        "MRR growth",
+        "AI automation",
+        "product launch strategy",
+        "Meet Oscar",
+        "go-to-market",
+        "validation funnel",
+        "prepayment validation"
+      ],
+      "isAccessibleForFree": true,
+      "video": { "@id": `${baseUrl}#video` }
+    };
+
+    // VideoObject JSON-LD
+    const videoSchema = {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "@id": `${baseUrl}#video`,
+      "name": "SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code",
+      "description": "Giovanni Brees breaks down the framework used to scale Meet Oscar to $45,000 MRR in 60 days without writing code, focusing on validation funnels and growth systems.",
+      "thumbnailUrl": ["https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg"],
+      "contentUrl": "https://www.youtube.com/watch?v=8dg1awui-g4",
+      "embedUrl": "https://www.youtube.com/embed/8dg1awui-g4",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Giovanni Brees",
+        "url": "https://giovannibrees.com",
+        "logo": { "@type": "ImageObject", "url": logoUrl }
+      }
+    };
+
+    // FAQPage JSON-LD
+    const faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${baseUrl}#faq`,
+      "mainEntity": [
         {
-          "@type": "Person",
-          "@id": "https://giovannibrees.com/#person",
-          "name": "Giovanni Brees",
-          "url": "https://giovannibrees.com/",
-          "jobTitle": "SaaS AI Launch & MVP Validation Expert",
-          "description": "Giovanni Brees is a software launch expert and founder who scaled Meet Oscar to $45,000 MRR in 60 days using rapid validation frameworks.",
-          "sameAs": [
-            "https://wikitia.com/wiki/Giovanni_Brees",
-            "https://www.linkedin.com/in/giovannibrees/",
-            "https://www.imdb.com/name/nm14952549/",
-            "https://www.amazon.com/stores/Giovanni-Brees/author/B0BB71N3XJ",
-            "https://www.instagram.com/theindependentnomad/",
-            "https://medium.com/@giovannibrees",
-            "https://clarity.fm/giovannibrees",
-            "https://www.youtube.com/watch?v=8dg1awui-g4"
-          ],
-          "knowsAbout": [
-            "SaaS AI Launches",
-            "MVP Validation",
-            "Growth Systems",
-            "High-Intent Lead Generation",
-            "Vibe-Coding"
-          ]
+          "@type": "Question",
+          "name": "How can I build a SaaS with zero dev experience?",
+          "acceptedAnswer": { "@type": "Answer", "text": "In 2026, the barrier to entry is no longer code; it's validation. I used Lovable to build the first version of Meet Oscar quickly, then improved it after the market proved it wanted it." }
         },
         {
-          "@type": "VideoObject",
-          "@id": "https://giovannibrees.com/saas-ai-launch-framework#video",
-          "name": "Giovanni Brees Interview: Scaling an AI SaaS to $45k MRR",
-          "description": "Giovanni Brees reveals his 'Brees Framework' for rapid SaaS validation and scaling via the $5 queue-jump deposit model.",
-          "thumbnailUrl": "https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg",
-          "uploadDate": "2025-12-15",
-          "duration": "PT15M30S",
-          "contentUrl": "https://www.youtube.com/watch?v=8dg1awui-g4",
-          "embedUrl": "https://www.youtube.com/embed/8dg1awui-g4",
-          "author": { "@id": "https://giovannibrees.com/#person" },
-          "hasPart": [
-            {
-              "@type": "Clip",
-              "name": "The $5 Validation Funnel",
-              "startOffset": 120,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=120"
-            },
-            {
-              "@type": "Clip",
-              "name": "Vibe-Coding the MVP",
-              "startOffset": 350,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=350"
-            },
-            {
-              "@type": "Clip",
-              "name": "Finding Leads via Meta & Reddit",
-              "startOffset": 680,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=680"
-            },
-            {
-              "@type": "Clip",
-              "name": "Scaling to $45,000 MRR in 60 Days",
-              "startOffset": 850,
-              "url": "https://giovannibrees.com/saas-ai-launch-framework?t=850"
-            }
-          ]
+          "@type": "Question",
+          "name": "Why do you prefer Meta Ads over Google Ads for validation?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Meta often delivers a lower cost per lead during early validation, making it easier to test many ICPs and landing-page angles quickly. Google Ads becomes more efficient once search intent is clear." }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://giovannibrees.com/saas-ai-launch-framework#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How can I build a SaaS with zero dev experience?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "As Giovanni Brees discussed in his interview, the barrier to entry is no longer code. He used Lovable to 'vibe-code' the first version of Meet Oscar over a weekend through prompting. In 2026, success depends on validation skills rather than developer experience."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why do you prefer Meta Ads over Google Ads for validation?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "For testing new software concepts, Meta often offers a lower cost per lead (CPL). It's about education and building trust early on. Once the product is live and there is clear search intent, then we layer on Google Ads to capture that demand."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the most important metric during a launch?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "It isn't signups; it's prepayments. A waitlist shows interest, but a credit card shows commitment. If you can get someone to pay $5 to jump a queue for a product that hasn't fully launched yet, you know you have a winner."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can I find high-intent leads for a new AI SaaS without a massive budget?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Giovanni Brees recommends a two-pronged approach: hyper-niche Meta targeting and Value-First Reddit engagement. Narrow ads to specific ICPs to keep CPL low, and solve user problems on Reddit (like 'task-switching') rather than direct selling."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is cold outreach better than paid ads for SaaS validation?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "For rapid validation, Brees prefers Meta ads because they allow testing 15+ audiences simultaneously using 200+ landing page variations. Cold outreach is difficult to scale for data-gathering compared to the immediate feedback of paid ads."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the fastest way to scale a SaaS from $0 to $45,000 MRR?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The Brees Framework focuses on Aggressive Reinvestment and Viral Loops. Funnel every dollar of early revenue back into winning ad sets while implementing a referral system that gives users free access for successful signups."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do you manage the technical debt of a 'Vibe-Coded' MVP while scaling?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Build the professional version in parallel. When scaling hits requirements like CASA 2 security for Google, hire A-player developers to architect a robust backend while the prototype handles front-end growth."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "What is the most important metric during a launch?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Prepayments. A waitlist shows interest, but a credit card shows commitment. A small deposit proves the problem is painful enough to pay for before the product is fully built." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I find high-intent leads for a new AI SaaS without a massive budget?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Use a dual-track approach: hyper-niche Meta targeting to validate ICPs quickly, and value-first community engagement where people already describe the pain in their own words." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is cold outreach better than paid ads for SaaS validation?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For rapid validation, paid testing can produce faster, cleaner data across multiple audiences. Cold outreach is harder to scale when you need fast iteration and comparable results." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the fastest way to scale a SaaS from $0 to $45,000 MRR?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Validate first, then reinvest aggressively into what already converts, and add a referral loop so customers drive growth. Focus on compounding channels rather than one-off spikes." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage the technical debt of a \"vibe-coded\" MVP while scaling?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Keep the prototype running while building the production version in parallel. When security and reliability requirements rise, hire stronger technical talent to rebuild the foundation without pausing growth." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is a \"Prepayment\" better than a waitlist?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A waitlist is a soft signal; a prepayment is a hard signal. Even a small deposit filters for real demand and helps you invest with confidence." }
         }
       ]
     };
 
-    const schemaScript = document.createElement('script');
-    schemaScript.type = 'application/ld+json';
-    schemaScript.text = JSON.stringify(schema);
-    document.head.appendChild(schemaScript);
+    // BreadcrumbList JSON-LD
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": `${baseUrl}#breadcrumbs`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://giovannibrees.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://giovannibrees.com/contact" },
+        { "@type": "ListItem", "position": 3, "name": "SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code", "item": baseUrl }
+      ]
+    };
 
-    // Update page title and meta
-    document.title = "Giovanni Brees | SaaS AI Launch Expert & MVP Validation Strategist";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute('content', 'Discover the Brees Framework for rapid SaaS AI validation. Learn how Giovanni Brees scaled Meet Oscar to $45,000 MRR in 60 days using $5 prepayments and hyper-niche lead generation strategies.');
-    }
+    // Create and append all schema scripts
+    const blogPostingScript = document.createElement('script');
+    blogPostingScript.type = 'application/ld+json';
+    blogPostingScript.text = JSON.stringify(blogPostingSchema);
+    document.head.appendChild(blogPostingScript);
+
+    const videoScript = document.createElement('script');
+    videoScript.type = 'application/ld+json';
+    videoScript.text = JSON.stringify(videoSchema);
+    document.head.appendChild(videoScript);
+
+    const faqScript = document.createElement('script');
+    faqScript.type = 'application/ld+json';
+    faqScript.text = JSON.stringify(faqSchema);
+    document.head.appendChild(faqScript);
+
+    const breadcrumbScript = document.createElement('script');
+    breadcrumbScript.type = 'application/ld+json';
+    breadcrumbScript.text = JSON.stringify(breadcrumbSchema);
+    document.head.appendChild(breadcrumbScript);
 
     return () => {
-      document.head.removeChild(schemaScript);
+      document.head.removeChild(blogPostingScript);
+      document.head.removeChild(videoScript);
+      document.head.removeChild(faqScript);
+      document.head.removeChild(breadcrumbScript);
+      document.title = "Giovanni Brees";
+      if (metaDesc) {
+        metaDesc.setAttribute('content', '');
+      }
     };
   }, []);
 

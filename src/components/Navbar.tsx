@@ -46,7 +46,7 @@ const Navbar = () => {
             <Link to="/saas-ai-launch-framework" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               SaaS AI Framework
             </Link>
-            <Link to="/blog/giovanni-brees-lost-everything-twice" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            <Link to="/blog" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Blog
             </Link>
             <Link to="/signin">
@@ -79,7 +79,7 @@ const Navbar = () => {
               SaaS AI Framework
             </Link>
             <Link 
-              to="/blog/giovanni-brees-lost-everything-twice" 
+              to="/blog" 
               className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >

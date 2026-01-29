@@ -10,6 +10,7 @@ import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import CookiePolicy from "@/pages/CookiePolicy";
 import FindMe from "@/pages/FindMe";
 import Sitemap from "@/pages/Sitemap";
+import BlogIndex from "@/pages/BlogIndex";
 import BlogPost from "@/pages/BlogPost";
 import BlogPostReddit from "@/pages/BlogPostReddit";
 import BlogPostHiring from "@/pages/BlogPostHiring";
@@ -35,6 +36,7 @@ function App() {
               <Route path="/cookies" element={<CookiePolicy />} />
               <Route path="/find-me" element={<FindMe />} />
               <Route path="/sitemap" element={<Sitemap />} />
+              <Route path="/blog" element={<BlogIndex />} />
               <Route path="/blog/giovanni-brees-lost-everything-twice" element={<BlogPost />} />
               <Route path="/blog/reddit-strategy-32k-month" element={<BlogPostReddit />} />
               <Route path="/blog/why-i-stopped-hiring-cheap" element={<BlogPostHiring />} />

@@ -165,12 +165,12 @@ const BlogPost = () => {
 
           {/* Main Title */}
           <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-8 bg-gradient-to-r from-foreground via-foreground to-accent bg-clip-text text-transparent">
-            I Lost Everything. Twice. That's Why I Know How to Build for Real.
+            I Lost Everything. Twice. That's Why I Build Differently.
           </h1>
 
           {/* Subtitle */}
           <p className="text-xl md:text-2xl text-foreground leading-relaxed mb-12">
-            Most people tell their success story when they've won. I'm writing this because I didn't just lose once—I lost everything twice.
+            Most people write their story after they've won. I'm writing this because I didn't just lose once. I lost everything twice.
           </p>
 
           <Separator className="mb-12" />
@@ -178,117 +178,65 @@ const BlogPost = () => {
           {/* Article Content */}
           <article className="prose prose-lg max-w-none">
             <div className="space-y-8 text-lg leading-relaxed">
-              <h2 className="text-3xl font-bold mb-4 text-foreground">My Story</h2>
               <p className="text-xl font-medium text-foreground">
                 The second time was worse.
               </p>
 
-              <p>
-                I ended up living in a favela in Rio. Not metaphorically. Literally.<br />
-                Waking up with a mix of panic and shame that most business books don't cover.
+              <p className="text-foreground">
+                I ended up living in a favela in Rio. Not metaphorically. Literally.
               </p>
 
-              <p>
-                No capital. No co-founders. No safety net.<br />
-                Just one question repeating in my head: <em>"Can I really rebuild again?"</em>
+              <p className="text-foreground">
+                No capital. No co-founders. No safety net. Just one question on loop: <em>"Can I actually rebuild again?"</em>
               </p>
 
-              <div className="bg-gradient-to-r from-accent/5 to-secondary/5 p-8 rounded-lg border border-accent/20 my-12">
-                <h2 className="text-2xl font-bold mb-6 text-foreground">Fast-forward to today:</h2>
-                <ul className="space-y-3 text-foreground">
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    I own the BYC Group, a group of 6 companies in the marketing and AI space
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    We've raised over $500 million in crowdfunding alone
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    Trusted by some of the world's most iconic brands
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    I run new business like Meet Oscar and Veyra
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    And somehow, I even started a premium coffee brand (Cafe Lucetti) because… why not
-                  </li>
-                </ul>
-              </div>
-
-              <h2 className="text-3xl font-bold mb-4 text-foreground">Why This Blog Exists</h2>
-              <p className="text-xl font-medium">
-                This blog isn't a humblebrag. It's a promise.
+              <p className="text-xl font-medium text-foreground">
+                I did.
               </p>
 
-              <p className="text-xl font-medium">
-                I'm not here to sell you the "morning routine of millionaires."
+              <p className="text-foreground">
+                Over the last 20+ years, I've lived in the trenches of launches and product strategy. I've helped raise $500M+ through crowdfunding and supported $1B+ in combined outcomes across e-commerce and SaaS. I've built and operated companies in marketing and AI, and I'm currently building products like Meet Oscar and Veyra.
               </p>
 
-              <p className="text-xl font-medium">
-                I'm here to show you how I actually did it.<br />
-                And how you can too.
+              <p className="text-foreground">
+                This blog exists for one reason: to write down what actually works when you're building under pressure.
+              </p>
+
+              <p className="text-foreground">
+                Not motivational quotes. Not "my morning routine." Systems.
               </p>
 
               <div className="bg-gradient-to-r from-secondary/10 to-accent/10 p-8 rounded-lg border border-secondary/20 my-12">
-                <h2 className="text-xl font-bold mb-6 text-foreground">What You'll Learn:</h2>
+                <h2 className="text-xl font-bold mb-6 text-foreground">Here's what I'll share, in plain language:</h2>
                 <ul className="space-y-3 text-foreground">
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    The Reddit strategy we used to get 5,704 leads, before spending a cent on ads
+                    How we validate demand before we waste months building
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    The influencer playbook that works even when no one knows your name
+                    How we use Reddit and community channels without sounding like marketers
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    What 4,500+ product launches taught me about human behavior
+                    How we structure launches so momentum compounds instead of resetting every week
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    Why AI isn't a gimmick—and how we're using it inside real businesses
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    How to build back better when the first version breaks you
+                    How we use AI inside real workflows to remove bottlenecks (not as a gimmick)
                   </li>
                 </ul>
               </div>
 
-              <p>
-                And yeah, I'll talk about failure.<br />
-                Because that's where the sharpest edges of growth live.
+              <p className="text-foreground">
+                I'll also write about failure, because that's where the useful lessons live. The kind you don't get when everything's going well.
               </p>
 
-              <div className="bg-gradient-to-r from-primary/5 to-accent/5 p-8 rounded-lg border border-primary/20 my-12">
-                <h2 className="text-xl font-bold mb-4 text-foreground">Who This Is For:</h2>
-                <p className="mb-4 text-foreground">If you've ever:</p>
-                <ul className="space-y-3 text-foreground">
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    Hit rock bottom
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    Looking to build from nothing
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent font-bold">•</span>
-                    Or want to grow something real
-                  </li>
-                </ul>
-                <p className="mt-6 text-lg font-medium">You'll feel at home here.</p>
-              </div>
-
-              <p className="text-xl font-medium">
-                Let's build smart, bold, and for the long haul.
+              <p className="text-foreground">
+                If you're trying to build something real — especially if you've been humbled recently — you'll probably like it here.
               </p>
 
-              <p className="text-lg">
+              <p className="text-lg text-foreground">
                 See you in the next post.
               </p>
 

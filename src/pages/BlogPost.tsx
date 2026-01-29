@@ -310,12 +310,12 @@ const BlogPost = () => {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-foreground">About Giovanni Brees</h3>
-                    <p className="text-muted">Founder & Entrepreneur</p>
+                    <p className="text-muted">Founder | Launch strategy | AI automation</p>
                   </div>
                 </div>
                 <p className="text-foreground leading-relaxed">
-                  Giovanni Brees is the founder of BYC Group, Meet Oscar, Veyra and Cafe Lucetti. He's helped launch 4,500+ products and rebuild businesses from scratch. 
-                  <a href="/" className="text-accent hover:underline ml-1">Learn more at giovannibrees.com</a>
+                  Giovanni Brees is a founder and product strategist focused on product launches and AI automation. He builds high-signal validation and go-to-market systems that help teams move faster, reduce guesswork, and scale execution. He's helped businesses generate millions in revenue through platforms like Reddit, crowdfunding, and AI-powered tools.
+                  <a href="/" className="text-accent hover:underline ml-1">Learn more at giovannibrees.com.</a>
                 </p>
               </div>
             </div>

@@ -237,7 +237,7 @@ const ExpertSpotlight = () => {
       </header>
 
       {/* Hero Section with Video */}
-      <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+      <section className="min-h-screen flex items-center px-4 sm:px-6 lg:px-8 pt-16">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">

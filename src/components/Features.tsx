@@ -1,22 +1,22 @@
 import { Card } from "@/components/ui/card";
-import { Rocket, Target, Lightbulb } from "lucide-react";
+import { Search, Package, TrendingUp } from "lucide-react";
 
 const Features = () => {
   const features = [
     {
-      icon: <Rocket className="w-10 h-10" />,
-      title: "Craft a Bulletproof Product Roadmap",
-      description: "Develop the winning strategy: Stop guessing. Develop clear, de-risked roadmaps that perfectly align your business goals with proven market opportunities."
+      icon: <Search className="w-10 h-10" />,
+      title: "Extract real demand (not opinions)",
+      description: "We test messaging and offers in-market, fast. The goal is one thing: signals you can't fake: replies, bookings, deposits, or paid pilots."
     },
     {
-      icon: <Target className="w-10 h-10" />,
-      title: "Execute Flawless, High-Impact Launches",
-      description: "Guarantee your market entry: Execute flawless product launches using market-tested framework to maximize immediate impact and traction."
+      icon: <Package className="w-10 h-10" />,
+      title: "Build the smallest sellable version",
+      description: "We define the MVP that closes revenue, not the MVP that \"looks complete.\" Ship what customers pay for, then earn the right to expand."
     },
     {
-      icon: <Lightbulb className="w-10 h-10" />,
-      title: "Engineer Sustainable, Data-Driven Growth",
-      description: "Optimize for long-term profit: Implement data-driven growth loops and scaling strategies to ensure your product delivers predictable, sustainable, and explosive long-term profit."
+      icon: <TrendingUp className="w-10 h-10" />,
+      title: "Scale what's already converting",
+      description: "Once the signal is proven, we systemize acquisition: channels, creative testing, onboarding, retention. No guessing, only compounding."
     }
   ];
 
@@ -27,10 +27,10 @@ const Features = () => {
         {/* Centered Header */}
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white">
-            Expert Product Leadership
+            The high-signal system
           </h2>
           <p className="text-xl text-white/60 max-w-3xl mx-auto">
-            From concept to launch, I bring extensive experience in product development, go-to-market strategy, and startup scaling to help your business succeed.
+            Three moves that turn "interesting" into "paid" before you waste months building.
           </p>
         </div>
         
@@ -62,6 +62,11 @@ const Features = () => {
             </Card>
           ))}
         </div>
+
+        {/* Muted footer line */}
+        <p className="text-center text-sm text-white/50 mt-12">
+          SaaS-focused. Built from 20+ years of launches and product strategy.
+        </p>
       </div>
     </section>
   );

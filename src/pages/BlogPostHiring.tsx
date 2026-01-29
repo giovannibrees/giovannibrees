@@ -7,15 +7,18 @@ import { Calendar, User } from "lucide-react";
 
 const BlogPostHiring = () => {
   useEffect(() => {
-    document.title = "Why I Stopped Hiring Cheap – Giovanni Brees";
+    // Title
+    document.title = "Why I Stopped Hiring Cheap | Giovanni Brees";
     
+    // Meta description
     const metaDescription = document.querySelector('meta[name="description"]') || document.createElement('meta');
     metaDescription.setAttribute('name', 'description');
-    metaDescription.setAttribute('content', 'For years, I made the same hiring mistake. I kept my costs low, even when I didn\'t have to. It nearly killed my growth. Here\'s what changed.');
+    metaDescription.setAttribute('content', 'A hard lesson in hiring: why "B players" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.');
     if (!document.querySelector('meta[name="description"]')) {
       document.head.appendChild(metaDescription);
     }
 
+    // Meta keywords
     const metaKeywords = document.querySelector('meta[name="keywords"]') || document.createElement('meta');
     metaKeywords.setAttribute('name', 'keywords');
     metaKeywords.setAttribute('content', 'hiring strategy, A players, B players, startup hiring, founder advice, team building, leadership, Giovanni Brees');
@@ -23,67 +26,34 @@ const BlogPostHiring = () => {
       document.head.appendChild(metaKeywords);
     }
 
+    // Canonical URL
     const canonicalUrl = document.querySelector('link[rel="canonical"]') || document.createElement('link');
     canonicalUrl.setAttribute('rel', 'canonical');
-    canonicalUrl.setAttribute('href', 'https://www.giovannibrees.com/blog/why-i-stopped-hiring-cheap');
+    canonicalUrl.setAttribute('href', 'https://giovannibrees.com/blog/why-i-stopped-hiring-cheap');
     if (!document.querySelector('link[rel="canonical"]')) {
       document.head.appendChild(canonicalUrl);
     }
 
+    // Open Graph tags
     const ogTitle = document.querySelector('meta[property="og:title"]') || document.createElement('meta');
     ogTitle.setAttribute('property', 'og:title');
-    ogTitle.setAttribute('content', 'Why I Stopped Hiring Cheap – Giovanni Brees');
+    ogTitle.setAttribute('content', 'Why I Stopped Hiring Cheap | Giovanni Brees');
     if (!document.querySelector('meta[property="og:title"]')) {
       document.head.appendChild(ogTitle);
     }
 
     const ogDescription = document.querySelector('meta[property="og:description"]') || document.createElement('meta');
     ogDescription.setAttribute('property', 'og:description');
-    ogDescription.setAttribute('content', 'For years, I made the same hiring mistake. I kept my costs low, even when I didn\'t have to. It nearly killed my growth.');
+    ogDescription.setAttribute('content', 'A hard lesson in hiring: why "B players" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.');
     if (!document.querySelector('meta[property="og:description"]')) {
       document.head.appendChild(ogDescription);
     }
 
-    const ogImage = document.querySelector('meta[property="og:image"]') || document.createElement('meta');
-    ogImage.setAttribute('property', 'og:image');
-    ogImage.setAttribute('content', 'https://www.giovannibrees.com/preview.jpg');
-    if (!document.querySelector('meta[property="og:image"]')) {
-      document.head.appendChild(ogImage);
-    }
-
     const ogUrl = document.querySelector('meta[property="og:url"]') || document.createElement('meta');
     ogUrl.setAttribute('property', 'og:url');
-    ogUrl.setAttribute('content', 'https://www.giovannibrees.com/blog/why-i-stopped-hiring-cheap');
+    ogUrl.setAttribute('content', 'https://giovannibrees.com/blog/why-i-stopped-hiring-cheap');
     if (!document.querySelector('meta[property="og:url"]')) {
       document.head.appendChild(ogUrl);
-    }
-
-    const twitterCard = document.querySelector('meta[name="twitter:card"]') || document.createElement('meta');
-    twitterCard.setAttribute('name', 'twitter:card');
-    twitterCard.setAttribute('content', 'summary_large_image');
-    if (!document.querySelector('meta[name="twitter:card"]')) {
-      document.head.appendChild(twitterCard);
-    }
-
-    const twitterTitle = document.querySelector('meta[name="twitter:title"]') || document.createElement('meta');
-    twitterTitle.setAttribute('name', 'twitter:title');
-    twitterTitle.setAttribute('content', 'Why I Stopped Hiring Cheap – Giovanni Brees');
-    if (!document.querySelector('meta[name="twitter:title"]')) {
-      document.head.appendChild(twitterTitle);
-    }
-
-    const twitterDescription = document.querySelector('meta[name="twitter:description"]') || document.createElement('meta');
-    twitterDescription.setAttribute('name', 'twitter:description');
-    twitterDescription.setAttribute('content', 'For years, I made the same hiring mistake. Here\'s what changed and what I learned about A players vs B players.');
-    if (!document.querySelector('meta[name="twitter:description"]')) {
-      document.head.appendChild(twitterDescription);
-    }
-
-    const twitterImage = document.querySelector('meta[name="twitter:image"]') || document.createElement('meta');
-    twitterImage.setAttribute('name', 'twitter:image');
-    twitterImage.setAttribute('content', 'https://www.giovannibrees.com/preview.jpg');
-    if (!document.querySelector('meta[name="twitter:image"]')) {
-      document.head.appendChild(twitterImage);
     }
 
     const ogType = document.querySelector('meta[property="og:type"]') || document.createElement('meta');
@@ -93,33 +63,108 @@ const BlogPostHiring = () => {
       document.head.appendChild(ogType);
     }
 
-    const jsonLd = document.querySelector('script[type="application/ld+json"]') || document.createElement('script');
-    jsonLd.setAttribute('type', 'application/ld+json');
-    jsonLd.textContent = JSON.stringify({
+    const ogSiteName = document.querySelector('meta[property="og:site_name"]') || document.createElement('meta');
+    ogSiteName.setAttribute('property', 'og:site_name');
+    ogSiteName.setAttribute('content', 'Giovanni Brees');
+    if (!document.querySelector('meta[property="og:site_name"]')) {
+      document.head.appendChild(ogSiteName);
+    }
+
+    const ogImage = document.querySelector('meta[property="og:image"]') || document.createElement('meta');
+    ogImage.setAttribute('property', 'og:image');
+    ogImage.setAttribute('content', 'https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png');
+    if (!document.querySelector('meta[property="og:image"]')) {
+      document.head.appendChild(ogImage);
+    }
+
+    // Twitter Card tags
+    const twitterCard = document.querySelector('meta[name="twitter:card"]') || document.createElement('meta');
+    twitterCard.setAttribute('name', 'twitter:card');
+    twitterCard.setAttribute('content', 'summary_large_image');
+    if (!document.querySelector('meta[name="twitter:card"]')) {
+      document.head.appendChild(twitterCard);
+    }
+
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]') || document.createElement('meta');
+    twitterTitle.setAttribute('name', 'twitter:title');
+    twitterTitle.setAttribute('content', 'Why I Stopped Hiring Cheap | Giovanni Brees');
+    if (!document.querySelector('meta[name="twitter:title"]')) {
+      document.head.appendChild(twitterTitle);
+    }
+
+    const twitterDescription = document.querySelector('meta[name="twitter:description"]') || document.createElement('meta');
+    twitterDescription.setAttribute('name', 'twitter:description');
+    twitterDescription.setAttribute('content', 'A hard lesson in hiring: why "B players" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.');
+    if (!document.querySelector('meta[name="twitter:description"]')) {
+      document.head.appendChild(twitterDescription);
+    }
+
+    const twitterImage = document.querySelector('meta[name="twitter:image"]') || document.createElement('meta');
+    twitterImage.setAttribute('name', 'twitter:image');
+    twitterImage.setAttribute('content', 'https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png');
+    if (!document.querySelector('meta[name="twitter:image"]')) {
+      document.head.appendChild(twitterImage);
+    }
+
+    // JSON-LD BlogPosting schema
+    const blogPostingSchema = {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
+      "@id": "https://giovannibrees.com/blog/why-i-stopped-hiring-cheap#blogposting",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://giovannibrees.com/blog/why-i-stopped-hiring-cheap"
+      },
       "headline": "Why I Stopped Hiring Cheap",
-      "description": "For years, I made the same hiring mistake. I kept my costs low, even when I didn't have to. It nearly killed my growth.",
+      "description": "A hard lesson in hiring: why \"B players\" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.",
+      "datePublished": "2025-01-29",
+      "dateModified": "2025-01-29",
       "author": {
         "@type": "Person",
-        "@id": "https://giovannibrees.com/#person",
-        "name": "Giovanni Brees"
+        "name": "Giovanni Brees",
+        "url": "https://giovannibrees.com"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Giovanni Brees",
+        "url": "https://giovannibrees.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.giovannibrees.com/logo.png"
+          "url": "https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png"
         }
       },
-      "datePublished": "2025-01-29",
-      "url": "https://www.giovannibrees.com/blog/why-i-stopped-hiring-cheap"
-    });
-    if (!document.querySelector('script[type="application/ld+json"]')) {
-      document.head.appendChild(jsonLd);
-    }
+      "image": [
+        "https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png"
+      ],
+      "inLanguage": "en"
+    };
 
+    // JSON-LD BreadcrumbList schema
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://giovannibrees.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://giovannibrees.com/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Why I Stopped Hiring Cheap", "item": "https://giovannibrees.com/blog/why-i-stopped-hiring-cheap" }
+      ]
+    };
+
+    // Remove existing JSON-LD scripts and add new ones
+    const existingJsonLd = document.querySelectorAll('script[type="application/ld+json"]');
+    existingJsonLd.forEach(script => script.remove());
+
+    const blogPostingScript = document.createElement('script');
+    blogPostingScript.setAttribute('type', 'application/ld+json');
+    blogPostingScript.textContent = JSON.stringify(blogPostingSchema);
+    document.head.appendChild(blogPostingScript);
+
+    const breadcrumbScript = document.createElement('script');
+    breadcrumbScript.setAttribute('type', 'application/ld+json');
+    breadcrumbScript.textContent = JSON.stringify(breadcrumbSchema);
+    document.head.appendChild(breadcrumbScript);
+
+    // Cleanup function
     return () => {
       document.title = "Giovanni Brees - Product Strategist";
       const metaDesc = document.querySelector('meta[name="description"]');

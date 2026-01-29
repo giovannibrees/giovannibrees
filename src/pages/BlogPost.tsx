@@ -165,12 +165,12 @@ const BlogPost = () => {
 
           {/* Main Title */}
           <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-8 bg-gradient-to-r from-foreground via-foreground to-accent bg-clip-text text-transparent">
-            I Lost Everything. Twice. That's Why I Build Differently.
+            I Lost Everything. Twice. That's Why I Build for Real.
           </h1>
 
           {/* Subtitle */}
           <p className="text-xl md:text-2xl text-foreground leading-relaxed mb-12">
-            Most people write their story after they've won. I'm writing this because I didn't just lose once. I lost everything twice.
+            Most people tell their success story after they've won. I'm writing this because I didn't just lose once. I lost everything twice.
           </p>
 
           <Separator className="mb-12" />
@@ -183,11 +183,15 @@ const BlogPost = () => {
               </p>
 
               <p className="text-foreground">
-                I ended up living in a favela in Rio. Not metaphorically. Literally.
+                I ended up living in a favela in Rio. Not metaphorically. Literally. Waking up with a mix of panic and shame that most business books don't cover.
               </p>
 
               <p className="text-foreground">
-                No capital. No co-founders. No safety net. Just one question on loop: <em>"Can I actually rebuild again?"</em>
+                No capital. No co-founders. No safety net.
+              </p>
+
+              <p className="text-foreground">
+                Just one question repeating in my head: <em>"Can I rebuild again?"</em>
               </p>
 
               <p className="text-xl font-medium text-foreground">
@@ -195,7 +199,7 @@ const BlogPost = () => {
               </p>
 
               <p className="text-foreground">
-                Over the last 20+ years, I've lived in the trenches of launches and product strategy. I've helped raise $500M+ through crowdfunding and supported $1B+ in combined outcomes across e-commerce and SaaS. I've built and operated companies in marketing and AI, and I'm currently building products like Meet Oscar and Veyra.
+                Over the last 20+ years, I've worked at the intersection of launches and product strategy. I've helped raise $500M+ through crowdfunding and supported $1B+ in combined outcomes across e-commerce and SaaS.
               </p>
 
               <p className="text-foreground">
@@ -203,37 +207,37 @@ const BlogPost = () => {
               </p>
 
               <p className="text-foreground">
-                Not motivational quotes. Not "my morning routine." Systems.
+                Not motivational quotes. Not "morning routines." Systems.
               </p>
 
               <div className="bg-gradient-to-r from-secondary/10 to-accent/10 p-8 rounded-lg border border-secondary/20 my-12">
-                <h2 className="text-xl font-bold mb-6 text-foreground">Here's what I'll share, in plain language:</h2>
+                <h2 className="text-xl font-bold mb-6 text-foreground">What you'll find here:</h2>
                 <ul className="space-y-3 text-foreground">
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    How we validate demand before we waste months building
+                    Validation methods that force truth (so you stop building on polite feedback)
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    How we use Reddit and community channels without sounding like marketers
+                    Launch playbooks that create momentum without burning months
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    How we structure launches so momentum compounds instead of resetting every week
+                    Community growth that doesn't feel like marketing (Reddit included)
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-accent font-bold">•</span>
-                    How we use AI inside real workflows to remove bottlenecks (not as a gimmick)
+                    AI automation that removes bottlenecks inside real businesses
                   </li>
                 </ul>
               </div>
 
               <p className="text-foreground">
-                I'll also write about failure, because that's where the useful lessons live. The kind you don't get when everything's going well.
+                I'll also write about failure. Not as a dramatic arc, but because that's where the useful rules get carved out.
               </p>
 
               <p className="text-foreground">
-                If you're trying to build something real — especially if you've been humbled recently — you'll probably like it here.
+                If you've ever hit rock bottom, rebuilt from zero, or you're trying to grow something real without losing yourself in the process, you'll feel at home here.
               </p>
 
               <p className="text-lg text-foreground">

@@ -289,19 +289,32 @@ const BlogPostReddit = () => {
                 <p className="mt-6 text-lg font-medium">That means our comments keep working for months, even years.</p>
               </div>
 
-              <h2 className="text-3xl font-bold mb-4 text-foreground">Step 2: Avoid getting banned (Reddit will wreck you if you're lazy)</h2>
+              <h2 className="text-3xl font-bold mb-4 text-foreground">Step 2: Stay alive on Reddit (or your comments won't last)</h2>
 
               <p>
-                Reddit hates new accounts promoting products. You'll get removed, shadowbanned, or worse.
+                Reddit doesn't hate marketing. It hates lazy marketing.
               </p>
 
               <p>
-                <strong>So we use aged, high-karma accounts. We buy them.</strong><br />
-                And we keep them active via VAs and backend ops so they stay in good standing.
+                If you show up with a brand new account, drop a "recommendation," and disappear, you'll get removed. Sometimes instantly.
               </p>
 
+              <p className="text-xl font-medium text-foreground">
+                So we do the boring stuff most people won't:
+              </p>
+
+              <div className="bg-gradient-to-r from-accent/5 to-secondary/5 p-6 rounded-lg border border-accent/20 my-8">
+                <ul className="space-y-2 text-foreground">
+                  <li>• Use real operator accounts with real history</li>
+                  <li>• Participate in the subreddit before we ever mention anything</li>
+                  <li>• Match the culture (tone, formatting, level of detail)</li>
+                  <li>• Avoid links unless the thread explicitly asks for them</li>
+                  <li>• If we mention a tool, we mention it like a human would, not like a landing page</li>
+                </ul>
+              </div>
+
               <p>
-                Yes, it's a system. No, we don't use bots. Just structure and discipline.
+                The goal is simple: comments that survive, rank, and keep sending traffic without creating moderator problems.
               </p>
 
               <h2 className="text-3xl font-bold mb-4 text-foreground">Step 3: Write comments that don't feel like ads</h2>
@@ -351,22 +364,40 @@ const BlogPostReddit = () => {
                 That's it. No hype. No CTA. Just helpful, discoverable content.
               </p>
 
-              <h2 className="text-3xl font-bold mb-4 text-foreground">Step 4: Rank your comment with a slow-burn upvote strategy</h2>
+              <h2 className="text-3xl font-bold mb-4 text-foreground">Step 4: Make the comment win on merit (not tricks)</h2>
 
               <p>
-                If your comment isn't near the top, it won't convert. Period.
+                If your comment sits at the bottom, it won't convert. Period.
+              </p>
+
+              <p className="text-xl font-medium text-foreground">
+                So we write to earn top placement naturally:
               </p>
 
               <div className="bg-gradient-to-r from-accent/5 to-secondary/5 p-8 rounded-lg border border-accent/20 my-12">
-                <h3 className="text-xl font-bold mb-6 text-foreground">Our upvote strategy:</h3>
-                <ol className="space-y-3 text-foreground list-decimal ml-6">
-                  <li>Post your comment</li>
-                  <li>Wait 2–3 days</li>
-                  <li>Then add 1–2 upvotes/day, spaced out naturally</li>
-                  <li>Monitor performance, boost only as needed</li>
-                </ol>
-                <p className="mt-6 text-lg font-medium">We avoid sudden spikes. Slow and natural wins on Reddit.</p>
+                <ul className="space-y-3 text-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    We answer the question directly in the first line
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    We add a specific insight others won't (tradeoffs, pitfalls, what to avoid)
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    We keep it short, human, and useful
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent font-bold">•</span>
+                    We come back later to reply to follow-up questions (this is what gets upvotes)
+                  </li>
+                </ul>
               </div>
+
+              <p>
+                When a comment is genuinely helpful, it rises. And once it's near the top on a thread that ranks on Google, it becomes an asset.
+              </p>
 
               <h2 className="text-3xl font-bold mb-4 text-foreground">Step 5: Track the winners and scale what works</h2>
 

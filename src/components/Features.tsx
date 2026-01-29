@@ -65,7 +65,7 @@ const Features = () => {
 
         {/* Muted footer line */}
         <p className="text-center text-sm text-white/50 mt-12">
-          SaaS-focused. Built from 20+ years of launches and product strategy.
+          Built from 20+ years of launches and product strategy.
         </p>
       </div>
     </section>

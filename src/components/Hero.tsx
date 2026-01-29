@@ -17,7 +17,7 @@ const Hero = () => {
       {/* Hero background with Giovanni on the right - desktop only */}
       <div 
         className="hidden md:block absolute inset-0 bg-cover bg-no-repeat"
-        style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: 'right top' }}
+        style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: 'calc(100% + 50px) top' }}
       ></div>
       
       {/* Gradient overlay for text readability on left */}
@@ -67,7 +67,7 @@ const Hero = () => {
             />
             <button 
               onClick={scrollToAbout}
-              className="text-white/80 hover:text-white underline underline-offset-4 text-base sm:text-lg transition-colors"
+              className="text-white/80 hover:text-white underline underline-offset-4 text-base sm:text-lg transition-colors whitespace-nowrap"
             >
               Read my bio
             </button>

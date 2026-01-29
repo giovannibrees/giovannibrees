@@ -14,9 +14,9 @@ const Hero = () => {
 
   return (
     <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-background relative overflow-hidden">
-      {/* Hero background with Giovanni on the right */}
+      {/* Hero background with Giovanni on the right - desktop only */}
       <div 
-        className="absolute inset-0 bg-cover bg-no-repeat"
+        className="hidden md:block absolute inset-0 bg-cover bg-no-repeat"
         style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: 'right top' }}
       ></div>
       

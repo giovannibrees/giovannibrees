@@ -7,7 +7,7 @@ const About = () => {
         </h2>
         <div className="space-y-5 text-lg sm:text-xl text-white/80 leading-relaxed">
           <p>
-            I'm Giovanni Brees — a multi-time founder, product strategist, and growth partner. Over 20+ years, I've helped teams bring thousands of products to market and supported launches that collectively generated $500M+ in market value.
+            I'm Giovanni Brees, a multi-time founder, product strategist, and growth partner. Over 20+ years, I've helped teams bring thousands of products to market and supported launches that collectively generated $500M+ in market value.
           </p>
           <p>
             Today my focus is SaaS. After launching and scaling my first SaaS, I'm building my second venture and helping founders avoid the most expensive mistake: building based on polite feedback instead of paying-customer signals.

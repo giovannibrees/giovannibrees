@@ -52,7 +52,7 @@ const Hero = () => {
 
           {/* Proof line */}
           <p className="text-sm text-white/60 animate-fade-in" style={{ animationDelay: '0.25s' }}>
-            20+ years in launches and product strategy, $500M+ in market value supported, now focused fully on SaaS.
+            20+ years in launches and product strategy, $500M+ raised in crowdfunding, and $1B+ across e-commerce and SaaS.
           </p>
           
           {/* CTAs */}

@@ -7,96 +7,53 @@ import { Calendar, User } from "lucide-react";
 
 const BlogPostReddit = () => {
   useEffect(() => {
-    // Set meta tags for SEO
-    document.title = "How We Made $32,605/Month with a $3.5K Tool, Using Only Reddit Comments – Giovanni Brees";
+    // Title
+    document.title = "How We Made $32,605/Month Using Only Reddit Comments | Giovanni Brees";
     
+    // Meta description
     const metaDescription = document.querySelector('meta[name="description"]') || document.createElement('meta');
     metaDescription.setAttribute('name', 'description');
-    metaDescription.setAttribute('content', 'Learn the exact Reddit strategy that generated $32,605/month from a simple AI tool. Step-by-step playbook with real results and proven tactics.');
+    metaDescription.setAttribute('content', 'A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.');
     if (!document.querySelector('meta[name="description"]')) {
       document.head.appendChild(metaDescription);
     }
 
-    // Add meta keywords
+    // Meta keywords
     const metaKeywords = document.querySelector('meta[name="keywords"]') || document.createElement('meta');
     metaKeywords.setAttribute('name', 'keywords');
-    metaKeywords.setAttribute('content', 'Reddit marketing, Reddit strategy, social media marketing, AI headshot generator, Reddit comments, digital marketing, growth hacking, Giovanni Brees');
+    metaKeywords.setAttribute('content', 'Reddit marketing, comment marketing, go-to-market, AI tools, growth strategy, Giovanni Brees');
     if (!document.querySelector('meta[name="keywords"]')) {
       document.head.appendChild(metaKeywords);
     }
 
+    // Canonical URL
     const canonicalUrl = document.querySelector('link[rel="canonical"]') || document.createElement('link');
     canonicalUrl.setAttribute('rel', 'canonical');
-    canonicalUrl.setAttribute('href', 'https://www.giovannibrees.com/blog/reddit-strategy-32k-month');
+    canonicalUrl.setAttribute('href', 'https://giovannibrees.com/blog/reddit-strategy-32k-month');
     if (!document.querySelector('link[rel="canonical"]')) {
       document.head.appendChild(canonicalUrl);
     }
 
-    // Set Open Graph tags
+    // Open Graph tags
     const ogTitle = document.querySelector('meta[property="og:title"]') || document.createElement('meta');
     ogTitle.setAttribute('property', 'og:title');
-    ogTitle.setAttribute('content', 'How We Made $32,605/Month with a $3.5K Tool, Using Only Reddit Comments – Giovanni Brees');
+    ogTitle.setAttribute('content', 'How We Made $32,605/Month Using Only Reddit Comments | Giovanni Brees');
     if (!document.querySelector('meta[property="og:title"]')) {
       document.head.appendChild(ogTitle);
     }
 
     const ogDescription = document.querySelector('meta[property="og:description"]') || document.createElement('meta');
     ogDescription.setAttribute('property', 'og:description');
-    ogDescription.setAttribute('content', 'Learn the exact Reddit strategy that generated $32,605/month from a simple AI tool. Step-by-step playbook with real results and proven tactics.');
+    ogDescription.setAttribute('content', 'A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.');
     if (!document.querySelector('meta[property="og:description"]')) {
       document.head.appendChild(ogDescription);
     }
 
-    // Add Open Graph image and URL
-    const ogImage = document.querySelector('meta[property="og:image"]') || document.createElement('meta');
-    ogImage.setAttribute('property', 'og:image');
-    ogImage.setAttribute('content', 'https://www.giovannibrees.com/preview.jpg');
-    if (!document.querySelector('meta[property="og:image"]')) {
-      document.head.appendChild(ogImage);
-    }
-
     const ogUrl = document.querySelector('meta[property="og:url"]') || document.createElement('meta');
     ogUrl.setAttribute('property', 'og:url');
-    ogUrl.setAttribute('content', 'https://www.giovannibrees.com/blog/reddit-strategy-32k-month');
+    ogUrl.setAttribute('content', 'https://giovannibrees.com/blog/reddit-strategy-32k-month');
     if (!document.querySelector('meta[property="og:url"]')) {
       document.head.appendChild(ogUrl);
-    }
-
-    // Add Twitter Card meta tags
-    const twitterCard = document.querySelector('meta[name="twitter:card"]') || document.createElement('meta');
-    twitterCard.setAttribute('name', 'twitter:card');
-    twitterCard.setAttribute('content', 'summary_large_image');
-    if (!document.querySelector('meta[name="twitter:card"]')) {
-      document.head.appendChild(twitterCard);
-    }
-
-    const twitterTitle = document.querySelector('meta[name="twitter:title"]') || document.createElement('meta');
-    twitterTitle.setAttribute('name', 'twitter:title');
-    twitterTitle.setAttribute('content', 'How We Made $32,605/Month with a $3.5K Tool, Using Only Reddit Comments');
-    if (!document.querySelector('meta[name="twitter:title"]')) {
-      document.head.appendChild(twitterTitle);
-    }
-
-    const twitterDescription = document.querySelector('meta[name="twitter:description"]') || document.createElement('meta');
-    twitterDescription.setAttribute('name', 'twitter:description');
-    twitterDescription.setAttribute('content', 'Exact Reddit marketing playbook that generated $32,605/month. Real strategies, proven results.');
-    if (!document.querySelector('meta[name="twitter:description"]')) {
-      document.head.appendChild(twitterDescription);
-    }
-
-    const twitterImage = document.querySelector('meta[name="twitter:image"]') || document.createElement('meta');
-    twitterImage.setAttribute('name', 'twitter:image');
-    twitterImage.setAttribute('content', 'https://www.giovannibrees.com/preview.jpg');
-    if (!document.querySelector('meta[name="twitter:image"]')) {
-      document.head.appendChild(twitterImage);
-    }
-
-    // Add favicon
-    const favicon = document.querySelector('link[rel="icon"]') || document.createElement('link');
-    favicon.setAttribute('rel', 'icon');
-    favicon.setAttribute('href', 'https://www.giovannibrees.com/favicon.ico');
-    if (!document.querySelector('link[rel="icon"]')) {
-      document.head.appendChild(favicon);
     }
 
     const ogType = document.querySelector('meta[property="og:type"]') || document.createElement('meta');
@@ -106,38 +63,120 @@ const BlogPostReddit = () => {
       document.head.appendChild(ogType);
     }
 
-    // Add JSON-LD structured data
-    const jsonLd = document.querySelector('script[type="application/ld+json"]') || document.createElement('script');
-    jsonLd.setAttribute('type', 'application/ld+json');
-    jsonLd.textContent = JSON.stringify({
+    const ogSiteName = document.querySelector('meta[property="og:site_name"]') || document.createElement('meta');
+    ogSiteName.setAttribute('property', 'og:site_name');
+    ogSiteName.setAttribute('content', 'Giovanni Brees');
+    if (!document.querySelector('meta[property="og:site_name"]')) {
+      document.head.appendChild(ogSiteName);
+    }
+
+    const ogImage = document.querySelector('meta[property="og:image"]') || document.createElement('meta');
+    ogImage.setAttribute('property', 'og:image');
+    ogImage.setAttribute('content', 'https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png');
+    if (!document.querySelector('meta[property="og:image"]')) {
+      document.head.appendChild(ogImage);
+    }
+
+    // Twitter Card tags
+    const twitterCard = document.querySelector('meta[name="twitter:card"]') || document.createElement('meta');
+    twitterCard.setAttribute('name', 'twitter:card');
+    twitterCard.setAttribute('content', 'summary_large_image');
+    if (!document.querySelector('meta[name="twitter:card"]')) {
+      document.head.appendChild(twitterCard);
+    }
+
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]') || document.createElement('meta');
+    twitterTitle.setAttribute('name', 'twitter:title');
+    twitterTitle.setAttribute('content', 'How We Made $32,605/Month Using Only Reddit Comments | Giovanni Brees');
+    if (!document.querySelector('meta[name="twitter:title"]')) {
+      document.head.appendChild(twitterTitle);
+    }
+
+    const twitterDescription = document.querySelector('meta[name="twitter:description"]') || document.createElement('meta');
+    twitterDescription.setAttribute('name', 'twitter:description');
+    twitterDescription.setAttribute('content', 'A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.');
+    if (!document.querySelector('meta[name="twitter:description"]')) {
+      document.head.appendChild(twitterDescription);
+    }
+
+    const twitterImage = document.querySelector('meta[name="twitter:image"]') || document.createElement('meta');
+    twitterImage.setAttribute('name', 'twitter:image');
+    twitterImage.setAttribute('content', 'https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png');
+    if (!document.querySelector('meta[name="twitter:image"]')) {
+      document.head.appendChild(twitterImage);
+    }
+
+    // JSON-LD BlogPosting schema
+    const blogPostingSchema = {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
+      "@id": "https://giovannibrees.com/blog/reddit-strategy-32k-month#blogposting",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://giovannibrees.com/blog/reddit-strategy-32k-month"
+      },
       "headline": "How We Made $32,605/Month with a $3.5K Tool, Using Only Reddit Comments",
-      "description": "Learn the exact Reddit strategy that generated $32,605/month from a simple AI tool. Step-by-step playbook with real results and proven tactics.",
+      "description": "A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.",
+      "datePublished": "2025-09-05",
+      "dateModified": "2025-09-05",
       "author": {
         "@type": "Person",
-        "name": "Giovanni Brees"
+        "name": "Giovanni Brees",
+        "url": "https://giovannibrees.com"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Giovanni Brees",
+        "url": "https://giovannibrees.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.giovannibrees.com/logo.png"
+          "url": "https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png"
         }
       },
-      "datePublished": "2025-09-05",
-      "url": "https://www.giovannibrees.com/blog/reddit-strategy-32k-month"
-    });
-    if (!document.querySelector('script[type="application/ld+json"]')) {
-      document.head.appendChild(jsonLd);
-    }
+      "image": [
+        "https://giovannibrees.com/lovable-uploads/79bc1d36-61da-4add-8149-8a4bb5a6a764.png"
+      ],
+      "inLanguage": "en",
+      "articleSection": "Marketing Strategy",
+      "keywords": [
+        "Reddit marketing",
+        "comment marketing",
+        "go-to-market",
+        "AI tools",
+        "growth strategy"
+      ]
+    };
+
+    // JSON-LD BreadcrumbList schema
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://giovannibrees.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://giovannibrees.com/blog" },
+        { "@type": "ListItem", "position": 3, "name": "How We Made $32,605/Month Using Only Reddit Comments", "item": "https://giovannibrees.com/blog/reddit-strategy-32k-month" }
+      ]
+    };
+
+    // Remove existing JSON-LD scripts and add new ones
+    const existingJsonLd = document.querySelectorAll('script[type="application/ld+json"]');
+    existingJsonLd.forEach(script => script.remove());
+
+    const blogPostingScript = document.createElement('script');
+    blogPostingScript.setAttribute('type', 'application/ld+json');
+    blogPostingScript.textContent = JSON.stringify(blogPostingSchema);
+    document.head.appendChild(blogPostingScript);
+
+    const breadcrumbScript = document.createElement('script');
+    breadcrumbScript.setAttribute('type', 'application/ld+json');
+    breadcrumbScript.textContent = JSON.stringify(breadcrumbSchema);
+    document.head.appendChild(breadcrumbScript);
 
     // Cleanup function
     return () => {
-      document.title = "Giovanni Brees - Digital Marketing & AI Expert";
+      document.title = "Giovanni Brees - Product Strategist";
       const metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc) metaDesc.setAttribute('content', 'Digital Marketing & AI Expert helping businesses grow through innovative strategies and cutting-edge technology solutions.');
+      if (metaDesc) metaDesc.setAttribute('content', 'Founder and product strategist focused on high-signal validation and growth systems.');
     };
   }, []);
 

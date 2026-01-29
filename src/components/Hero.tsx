@@ -27,7 +27,7 @@ const Hero = () => {
         <article className="space-y-5 md:space-y-6 px-2">
           {/* Eyebrow */}
           <p className="text-sm sm:text-base text-highlight font-medium animate-fade-in">
-            Founder and product strategist (SaaS)
+            Founder and product strategist
           </p>
 
           <header>

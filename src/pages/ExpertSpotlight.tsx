@@ -113,6 +113,8 @@ const ExpertSpotlight = () => {
       "thumbnailUrl": ["https://img.youtube.com/vi/8dg1awui-g4/maxresdefault.jpg"],
       "contentUrl": "https://www.youtube.com/watch?v=8dg1awui-g4",
       "embedUrl": "https://www.youtube.com/embed/8dg1awui-g4",
+      "uploadDate": "2025-12-15",
+      "duration": "PT15M",
       "publisher": {
         "@type": "Organization",
         "name": "Giovanni Brees",

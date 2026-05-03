@@ -38,7 +38,7 @@ const Hero = () => {
 
           <header>
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight animate-fade-in" style={{ animationDelay: '0.1s' }}>
-              I've spent 20 years turning ideas into businesses. Now I build businesses that run themselves.
+              I build businesses that run themselves.
             </h1>
             
             {/* Mobile-only centered image */}

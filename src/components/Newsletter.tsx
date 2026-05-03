@@ -33,7 +33,7 @@ const Newsletter = () => {
           The Zero-Employee Playbook
         </h2>
         <p className="text-xl text-white/70 leading-relaxed">
-          One email per week. What's actually working in building companies with no full-time staff. No theory. No recycled content. Written by someone doing it.
+         The latest on AI agents, automation, and what's actually working in building companies without staff. No theory. No recycled content. Written by someone doing it.
         </p>
         <form
           onSubmit={onSubmit}

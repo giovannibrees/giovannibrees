@@ -10,7 +10,7 @@ const Download = () => {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center space-y-8">
           <h2 className="text-4xl md:text-5xl font-bold text-white">
-            Want to build something like this?
+            Want a business that runs without you?
           </h2>
           <p className="text-xl text-white/60 max-w-2xl mx-auto">
             Product strategy, AI systems, or just a conversation about what's possible - let's talk.

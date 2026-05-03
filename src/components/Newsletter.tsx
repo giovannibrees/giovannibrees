@@ -12,6 +12,7 @@ const Newsletter = () => {
     e.preventDefault();
     setSubmitting(true);
     const { error } = await supabase.from('form_submissions').insert({
+      name: 'Newsletter subscriber',
       email,
       source_page: 'newsletter-zerop',
     });

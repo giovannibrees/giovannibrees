@@ -28,7 +28,7 @@ const Footer = () => {
           
           <div className="pt-6 border-t border-white/10 w-full">
             <p className="text-center text-white/60">
-              © 2025 Giovanni Brees. All rights reserved.
+              © 2026 Giovanni Brees. All rights reserved.
             </p>
           </div>
         </div>

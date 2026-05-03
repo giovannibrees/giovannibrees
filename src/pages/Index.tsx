@@ -1,7 +1,7 @@
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Features from "@/components/Features";
-import SaasShowcase from "@/components/SaasShowcase";
+import Newsletter from "@/components/Newsletter";
 import Download from "@/components/Download";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -15,7 +15,7 @@ const Index = () => {
       <Hero />
       <About />
       <Features />
-      <SaasShowcase />
+      <Newsletter />
       <Download />
       <Footer />
       <CookieBanner />

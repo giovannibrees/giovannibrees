@@ -1,37 +1,63 @@
 import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { Search, Package, TrendingUp } from "lucide-react";
+import { useState } from "react";
+import { supabase } from "@/integrations/supabase/client";
+import { toast } from "@/hooks/use-toast";
 
 const Features = () => {
+  const [showWaitlist, setShowWaitlist] = useState(false);
+  const [waitlistName, setWaitlistName] = useState("");
+  const [waitlistEmail, setWaitlistEmail] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+
+  const submitWaitlist = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitting(true);
+    const { error } = await supabase.from('form_submissions').insert({
+      name: waitlistName,
+      email: waitlistEmail,
+      source_page: 'kentohq-waitlist',
+    });
+    setSubmitting(false);
+    if (error) {
+      toast({ title: "Something went wrong", description: error.message, variant: "destructive" });
+      return;
+    }
+    toast({ title: "You're on the list", description: "We'll be in touch with early access details." });
+    setWaitlistName("");
+    setWaitlistEmail("");
+    setShowWaitlist(false);
+  };
+
   const features = [
     {
       icon: <Search className="w-10 h-10" />,
-      title: "Extract real demand (not opinions)",
-      description: "We test messaging and offers in-market, fast. The goal is one thing: signals you can't fake: replies, bookings, deposits, or paid pilots."
+      title: "CiteEngine",
+      description: "AI citation monitoring for B2B companies. Helping brands get found by ChatGPT and Perplexity - not just Google. Fully agent-operated."
     },
     {
       icon: <Package className="w-10 h-10" />,
-      title: "Build the smallest sellable version",
-      description: "We define the MVP that closes revenue, not the MVP that \"looks complete.\" Ship what customers pay for, then earn the right to expand."
+      title: "ClawRize",
+      description: "AI automation for small businesses. Outreach, follow-up, and operations - running autonomously from day one."
     },
     {
       icon: <TrendingUp className="w-10 h-10" />,
-      title: "Scale what's already converting",
-      description: "Once the signal is proven, we systemize acquisition: channels, creative testing, onboarding, retention. No guessing, only compounding."
+      title: "KentoHQ",
+      description: "Secure, managed AI agent infrastructure deployed directly into your business. Private development. Early access open."
     }
   ];
 
   return (
-    <section id="features" className="py-24 bg-background relative">
+    <section id="building" className="py-24 bg-background relative">
       <div className="absolute inset-0 bg-accent/5 backdrop-blur-3xl"></div>
       <div className="max-w-7xl mx-auto px-4 relative z-10">
         {/* Centered Header */}
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white">
-            The high-signal system
+            What I'm building now.
           </h2>
-          <p className="text-xl text-white/60 max-w-3xl mx-auto">
-            Three moves that turn "interesting" into "paid" before you waste months building.
-          </p>
         </div>
         
         {/* Three Column Layout */}
@@ -58,15 +84,47 @@ const Features = () => {
                 <p className="text-white/70 leading-relaxed">
                   {feature.description}
                 </p>
+                {feature.title === "KentoHQ" && (
+                  <div className="pt-4">
+                    {!showWaitlist ? (
+                      <Button
+                        onClick={() => setShowWaitlist(true)}
+                        className="bg-highlight hover:bg-highlight/90 text-black font-semibold"
+                      >
+                        Join the waitlist
+                      </Button>
+                    ) : (
+                      <form onSubmit={submitWaitlist} className="space-y-3">
+                        <Input
+                          placeholder="Your name"
+                          value={waitlistName}
+                          onChange={(e) => setWaitlistName(e.target.value)}
+                          required
+                          className="bg-white/5 border-white/10 text-white"
+                        />
+                        <Input
+                          type="email"
+                          placeholder="Your email"
+                          value={waitlistEmail}
+                          onChange={(e) => setWaitlistEmail(e.target.value)}
+                          required
+                          className="bg-white/5 border-white/10 text-white"
+                        />
+                        <Button
+                          type="submit"
+                          disabled={submitting}
+                          className="w-full bg-highlight hover:bg-highlight/90 text-black font-semibold"
+                        >
+                          {submitting ? "Joining..." : "Join the waitlist"}
+                        </Button>
+                      </form>
+                    )}
+                  </div>
+                )}
               </div>
             </Card>
           ))}
         </div>
-
-        {/* Muted footer line */}
-        <p className="text-center text-sm text-white/50 mt-12">
-          Built from 20+ years of launches and product strategy.
-        </p>
       </div>
     </section>
   );

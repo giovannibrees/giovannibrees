@@ -7,10 +7,10 @@ const About = () => {
         </h2>
         <div className="space-y-5 text-lg sm:text-xl text-white/80 leading-relaxed">
           <p>
-            I'm Giovanni Brees, a multi-time founder, product strategist, and growth partner. Over 20+ years, I've worked at the intersection of launches and product strategy, helped raise $500M+ through crowdfunding & product launches, and supported $1B+ in combined results across e-commerce and SaaS.
+            I'm Giovanni Brees - founder, product strategist, and the person building one of the most unconventional business portfolios in Europe.
           </p>
           <p>
-            Today my focus is launches and AI automation. I help founders validate demand, sharpen positioning, and turn execution into repeatable systems, so growth comes from paying-customer signals, not opinions.
+            Two decades of product launches, agencies, and helping founders raise half a billion dollars gave me one clear insight: the bottleneck is always the same. People. Time. Overhead. So I rebuilt everything. Today I run CiteEngine and ClawRize with no full-time employees - only AI agents that handle outreach, content, pipelines, and operations autonomously. Every day. Whether I'm in the room or not. Now I'm building KentoHQ - the infrastructure that lets other businesses do the same.
           </p>
         </div>
       </div>

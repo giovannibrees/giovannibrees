@@ -10,7 +10,10 @@ const About = () => {
             I'm Giovanni Brees - Serial founder and product strategist, and the person building one of the most unconventional business portfolios.
           </p>
           <p>
-            Two decades of product launches & validations, running agencies, and helping founders raise half a billion dollars gave me one clear insight: the bottleneck is always the same. People. Time. Overhead. So I rebuilt everything. Today I run CiteEngine and ClawRize with no full-time employees - only AI agents that handle outreach, content, pipelines, and operations autonomously. Every day. Whether I'm in the room or not. Now I'm building KentoHQ - the infrastructure that lets other businesses do the same.
+            Two decades of product launches & validations, running agencies, and helping founders raise half a billion dollars gave me one clear insight: the bottleneck is always the same. People. Time. Overhead. So I rebuilt everything.
+          </p>
+          <p>
+            Today I run CiteEngine and ClawRize with no full-time employees - only AI agents that handle outreach, content, pipelines, and operations autonomously. Every day. Whether I'm in the room or not. Now I'm building KentoHQ - the infrastructure that lets other businesses do the same.
           </p>
         </div>
       </div>

@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import ContactFormDialog from "./ContactFormDialog";
 import heroImage from "@/assets/giovanni-final.png";
 import giovanniMobile from "@/assets/giovanni-dark-bg.png";
 
@@ -9,6 +8,13 @@ const Hero = () => {
     const aboutSection = document.getElementById('about');
     if (aboutSection) {
       aboutSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const scrollToBuilding = () => {
+    const section = document.getElementById('building');
+    if (section) {
+      section.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
@@ -32,7 +38,7 @@ const Hero = () => {
 
           <header>
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight animate-fade-in" style={{ animationDelay: '0.1s' }}>
-              High-signal validation that finds paying customers fast.
+              I've spent 20 years turning ideas into businesses. Now I build businesses that run themselves.
             </h1>
             
             {/* Mobile-only centered image */}
@@ -47,29 +53,23 @@ const Hero = () => {
 
           {/* Subheadline */}
           <p className="text-lg sm:text-xl text-white/90 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            I build validation and growth systems that prevent "polite feedback" from wasting months of build time.
-          </p>
-
-          {/* Proof line */}
-          <p className="text-sm text-white/60 animate-fade-in" style={{ animationDelay: '0.25s' }}>
-            20+ years in launches and product strategy, $500M+ raised in crowdfunding & product launches, and $1B+ across e-commerce and SaaS.
+            $500M+ raised in crowdfunding and product launches. $1B+ across e-commerce and SaaS. Today I run multiple companies with zero full-time staff - using AI agent systems that execute while I focus on what matters.
           </p>
           
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2 animate-fade-in" style={{ animationDelay: '0.3s' }}>
-            <ContactFormDialog
-              trigger={
-                <Button className="px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
-                  <span>Talk validation and growth</span>
-                  <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
-                </Button>
-              }
-            />
+            <Button
+              onClick={scrollToBuilding}
+              className="px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
+            >
+              <span>See what I'm building</span>
+              <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
+            </Button>
             <button 
               onClick={scrollToAbout}
               className="text-white/80 hover:text-white underline underline-offset-4 text-base sm:text-lg transition-colors whitespace-nowrap"
             >
-              Read my bio
+              Read my story
             </button>
           </div>
         </article>

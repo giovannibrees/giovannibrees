@@ -79,34 +79,53 @@ const BookACall = () => {
               title="Conversation with Giovanni"
             />
           ) : (
-            <div
-              className="relative w-full aspect-video flex flex-col items-center justify-center gap-6 rounded-xl border border-white/10 px-6 text-center overflow-hidden bg-cover bg-center"
-              style={{ backgroundImage: `url(${assistantBg})` }}
-            >
-              <div className="absolute inset-0 bg-black/50" />
-              <div className="relative w-14 h-14 rounded-full bg-white/10 backdrop-blur-sm flex items-center justify-center">
-                <Video className="w-6 h-6 text-white/80" />
+            <div className="relative w-full aspect-video flex flex-col md:flex-row rounded-xl border border-white/10 overflow-hidden">
+              {/* Left side — image */}
+              <div className="relative md:w-1/2 w-full h-1/2 md:h-full">
+                <img
+                  src={assistantBg}
+                  alt="Giovanni AI Assistant"
+                  className="w-full h-full object-cover object-left"
+                />
+                <div className="absolute inset-1 bg-black/30" />
               </div>
-              <div className="relative space-y-2 max-w-md">
-                <h2 className="font-playfair text-2xl text-white">Talk to Giovanni now</h2>
-                <p className="text-sm text-white/80">
-                  Start a live AI-powered conversation. Make sure your camera and microphone are enabled.
-                </p>
+              {/* Right side — content */}
+              <div className="md:w-1/2 w-full h-1/2 md:h-full flex flex-col items-center justify-center gap-4 p-6 text-center bg-black/20 backdrop-blur-sm">
+                <div className="w-14 h-14 rounded-full bg-white/10 backdrop-blur-sm flex items-center justify-center">
+                  <Video className="w-6 h-6 text-white/80" />
+                </div>
+                <div className="space-y-2 max-w-md">
+                  <h2 className="font-playfair text-2xl text-white">Talk to Giovanni now</h2>
+                  <p className="text-sm text-white/80">
+                    Start a live AI-powered conversation. Make sure your camera and microphone are enabled.
+                  </p>
+                </div>
+                <div className="space-y-3">
+                  <Button
+                    size="lg"
+                    onClick={startConversation}
+                    disabled={loading}
+                    className="bg-white text-black hover:bg-white/90"
+                  >
+                    {loading ? (
+                      <>
+                        <Loader2 className="w-4 h-4 mr-2 animate-spin" /> Connecting...
+                      </>
+                    ) : (
+                      "Book a call with my AI assistant"
+                    )}
+                  </Button>
+                  <p className="text-sm text-white/70 font-medium">
+                    OR CALL:{" "}
+                    <a
+                      href="tel:+12012525024"
+                      className="underline hover:text-white transition-colors"
+                    >
+                      +1 (201) 252 5024
+                    </a>
+                  </p>
+                </div>
               </div>
-              <Button
-                size="lg"
-                onClick={startConversation}
-                disabled={loading}
-                className="relative bg-white text-black hover:bg-white/90"
-              >
-                {loading ? (
-                  <>
-                    <Loader2 className="w-4 h-4 mr-2 animate-spin" /> Connecting...
-                  </>
-                ) : (
-                  "Book a call with my AI assistant"
-                )}
-              </Button>
             </div>
           )}
         </div>

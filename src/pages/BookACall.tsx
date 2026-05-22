@@ -91,7 +91,7 @@ const BookACall = () => {
                     <Video className="w-6 h-6 text-white/80" />
                   </div>
                   <div className="space-y-2 max-w-md">
-                    <h2 className="font-playfair text-2xl text-white">Talk to Giovanni now</h2>
+                    <h2 className="font-playfair text-2xl text-white">Talk to Giovanni's Assistant now</h2>
                     <p className="text-sm text-white/80">
                       Start a live AI-powered conversation. Make sure your camera and microphone are enabled.
                     </p>

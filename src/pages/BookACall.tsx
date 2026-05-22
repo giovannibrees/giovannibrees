@@ -1,8 +1,15 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { Button } from "@/components/ui/button";
+import { supabase } from "@/integrations/supabase/client";
+import { Loader2, Video } from "lucide-react";
+import { toast } from "sonner";
 
 const BookACall = () => {
+  const [conversationUrl, setConversationUrl] = useState<string | null>(null);
+  const [loading, setLoading] = useState(false);
+
   useEffect(() => {
     const baseUrl = "https://giovannibrees.com/book-a-call";
     document.title = "Book a Call with Giovanni Brees";
@@ -24,6 +31,21 @@ const BookACall = () => {
     canonical.href = baseUrl;
   }, []);
 
+  const startConversation = async () => {
+    setLoading(true);
+    try {
+      const { data, error } = await supabase.functions.invoke("create-tavus-conversation");
+      if (error) throw error;
+      if (!data?.conversation_url) throw new Error("No conversation URL returned");
+      setConversationUrl(data.conversation_url);
+    } catch (err) {
+      console.error(err);
+      toast.error("Could not start the call. Please try again.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <main className="relative w-full min-h-screen overflow-x-hidden pt-16 bg-background">
       <Navbar />
@@ -38,13 +60,40 @@ const BookACall = () => {
         </header>
 
         <div className="glass-effect border border-white/10 rounded-2xl p-4 sm:p-6 backdrop-blur-xl">
-          {/* Tavus embed placeholder — replace this block with the Tavus embed snippet */}
-          <div
-            id="tavus-embed"
-            className="w-full aspect-video flex items-center justify-center rounded-xl bg-white/5 border border-dashed border-white/15 text-white/50 text-sm"
-          >
-            Tavus embed will load here
-          </div>
+          {conversationUrl ? (
+            <iframe
+              src={conversationUrl}
+              allow="camera; microphone; autoplay; fullscreen; display-capture"
+              className="w-full aspect-video rounded-xl border border-white/10"
+              title="Conversation with Giovanni"
+            />
+          ) : (
+            <div className="w-full aspect-video flex flex-col items-center justify-center gap-6 rounded-xl bg-white/5 border border-white/10 px-6 text-center">
+              <div className="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center">
+                <Video className="w-6 h-6 text-white/80" />
+              </div>
+              <div className="space-y-2 max-w-md">
+                <h2 className="font-playfair text-2xl text-white">Talk to Giovanni now</h2>
+                <p className="text-sm text-white/60">
+                  Start a live AI-powered conversation. Make sure your camera and microphone are enabled.
+                </p>
+              </div>
+              <Button
+                size="lg"
+                onClick={startConversation}
+                disabled={loading}
+                className="bg-white text-black hover:bg-white/90"
+              >
+                {loading ? (
+                  <>
+                    <Loader2 className="w-4 h-4 mr-2 animate-spin" /> Connecting...
+                  </>
+                ) : (
+                  "Start the call"
+                )}
+              </Button>
+            </div>
+          )}
         </div>
       </section>
       <Footer />

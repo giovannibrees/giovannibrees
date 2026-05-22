@@ -49,9 +49,6 @@ const Navbar = () => {
             <Link to="/blog" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Blog
             </Link>
-            <Link to="/book-a-call" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Book a Call
-            </Link>
             <Link to="/signin">
               <Button className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
                 Sign in
@@ -87,13 +84,6 @@ const Navbar = () => {
               onClick={() => setIsMenuOpen(false)}
             >
               Blog
-            </Link>
-            <Link
-              to="/book-a-call"
-              className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Book a Call
             </Link>
             <Link to="/signin" onClick={() => setIsMenuOpen(false)}>
               <Button className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-medium">

@@ -38,9 +38,14 @@ const BookACall = () => {
       if (error) throw error;
       if (!data?.conversation_url) throw new Error("No conversation URL returned");
       setConversationUrl(data.conversation_url);
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
-      toast.error("Could not start the call. Please try again.");
+      const msg = err?.message || "";
+      if (msg.toLowerCase().includes("credits")) {
+        toast.error("Out of Tavus credits. Please top up at tavus.io/billing.");
+      } else {
+        toast.error("Could not start the call. Please try again.");
+      }
     } finally {
       setLoading(false);
     }
@@ -89,7 +94,7 @@ const BookACall = () => {
                     <Loader2 className="w-4 h-4 mr-2 animate-spin" /> Connecting...
                   </>
                 ) : (
-                  "Start the call"
+                  "Book a call with my AI assistant"
                 )}
               </Button>
             </div>

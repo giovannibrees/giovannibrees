@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { Loader2, Video } from "lucide-react";
 import { toast } from "sonner";
+import assistantBg from "@/assets/giovanni-ai-assistant.png";
 
 const BookACall = () => {
   const [conversationUrl, setConversationUrl] = useState<string | null>(null);
@@ -78,13 +79,17 @@ const BookACall = () => {
               title="Conversation with Giovanni"
             />
           ) : (
-            <div className="w-full aspect-video flex flex-col items-center justify-center gap-6 rounded-xl bg-white/5 border border-white/10 px-6 text-center">
-              <div className="w-14 h-14 rounded-full bg-white/10 flex items-center justify-center">
+            <div
+              className="relative w-full aspect-video flex flex-col items-center justify-center gap-6 rounded-xl border border-white/10 px-6 text-center overflow-hidden bg-cover bg-center"
+              style={{ backgroundImage: `url(${assistantBg})` }}
+            >
+              <div className="absolute inset-0 bg-black/50" />
+              <div className="relative w-14 h-14 rounded-full bg-white/10 backdrop-blur-sm flex items-center justify-center">
                 <Video className="w-6 h-6 text-white/80" />
               </div>
-              <div className="space-y-2 max-w-md">
+              <div className="relative space-y-2 max-w-md">
                 <h2 className="font-playfair text-2xl text-white">Talk to Giovanni now</h2>
-                <p className="text-sm text-white/60">
+                <p className="text-sm text-white/80">
                   Start a live AI-powered conversation. Make sure your camera and microphone are enabled.
                 </p>
               </div>
@@ -92,7 +97,7 @@ const BookACall = () => {
                 size="lg"
                 onClick={startConversation}
                 disabled={loading}
-                className="bg-white text-black hover:bg-white/90"
+                className="relative bg-white text-black hover:bg-white/90"
               >
                 {loading ? (
                   <>

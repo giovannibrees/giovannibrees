@@ -43,6 +43,9 @@ const Navbar = () => {
           
           {/* Desktop Navigation */}
           <div className="hidden sm:flex items-center gap-6">
+            <Link to="/blog" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Blog
+            </Link>
             <Link to="/saas-ai-launch-framework" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               SaaS AI Framework
             </Link>

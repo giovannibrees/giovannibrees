@@ -60,7 +60,7 @@ const BookACall = () => {
   return (
     <main className="relative w-full min-h-screen overflow-x-hidden pt-16 bg-background">
       <Navbar />
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
         <header className="text-center space-y-6 mb-12">
           <h1 className="font-playfair text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight">
             Book a Call

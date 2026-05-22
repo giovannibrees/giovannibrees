@@ -15,6 +15,7 @@ import BlogPost from "@/pages/BlogPost";
 import BlogPostReddit from "@/pages/BlogPostReddit";
 import BlogPostHiring from "@/pages/BlogPostHiring";
 import ExpertSpotlight from "@/pages/ExpertSpotlight";
+import BookACall from "@/pages/BookACall";
 
 import ScrollToTop from "@/components/ScrollToTop";
 
@@ -41,6 +42,7 @@ function App() {
               <Route path="/blog/reddit-strategy-32k-month" element={<BlogPostReddit />} />
               <Route path="/blog/why-i-stopped-hiring-cheap" element={<BlogPostHiring />} />
               <Route path="/saas-ai-launch-framework" element={<ExpertSpotlight />} />
+              <Route path="/book-a-call" element={<BookACall />} />
             </Routes>
           </BrowserRouter>
         </TooltipProvider>

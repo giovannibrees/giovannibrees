@@ -43,6 +43,9 @@ const Navbar = () => {
           
           {/* Desktop Navigation */}
           <div className="hidden sm:flex items-center gap-6">
+            <Link to="/blog" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Blog
+            </Link>
             <Link to="/saas-ai-launch-framework" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               SaaS AI Framework
             </Link>
@@ -68,6 +71,13 @@ const Navbar = () => {
       {isMenuOpen && (
         <div className="sm:hidden bg-background border-t border-white/10">
           <div className="px-4 py-4 space-y-4">
+            <Link 
+              to="/blog" 
+              className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Blog
+            </Link>
             <Link 
               to="/saas-ai-launch-framework" 
               className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"

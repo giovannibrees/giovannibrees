@@ -35,12 +35,22 @@ const BookACall = () => {
     setLoading(true);
     try {
       const { data, error } = await supabase.functions.invoke("create-tavus-conversation");
+
+      // Edge function may return Tavus error in data body even when HTTP status is 4xx
+      if (data?.error || data?.details?.message) {
+        const msg = data?.details?.message || data?.error || "";
+        if (msg.toLowerCase().includes("credits")) {
+          throw new Error("Out of Tavus credits. Please top up at tavus.io/billing.");
+        }
+        throw new Error(msg);
+      }
+
       if (error) throw error;
       if (!data?.conversation_url) throw new Error("No conversation URL returned");
       setConversationUrl(data.conversation_url);
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
-      toast.error("Could not start the call. Please try again.");
+      toast.error(err?.message || "Could not start the call. Please try again.");
     } finally {
       setLoading(false);
     }
@@ -89,7 +99,7 @@ const BookACall = () => {
                     <Loader2 className="w-4 h-4 mr-2 animate-spin" /> Connecting...
                   </>
                 ) : (
-                  "Start the call"
+                  "Book a call with my AI assistant"
                 )}
               </Button>
             </div>

@@ -46,9 +46,6 @@ const Navbar = () => {
             <Link to="/saas-ai-launch-framework" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               SaaS AI Framework
             </Link>
-            <Link to="/blog" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Blog
-            </Link>
             <Link to="/signin">
               <Button className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
                 Sign in

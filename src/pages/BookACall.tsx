@@ -33,7 +33,7 @@ const BookACall = () => {
             Book a Call
           </h1>
           <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto">
-            Product strategy, AI systems, or just a conversation about what's possible — let's talk.
+            Product strategy, AI systems, or just a conversation about what's possible - let's talk.
           </p>
         </header>
 

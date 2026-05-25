@@ -1,10 +1,22 @@
 
-import React from "react";
+import React, { useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Separator } from "@/components/ui/separator";
 
 const PrivacyPolicy = () => {
+  useEffect(() => {
+    document.title = "Privacy Policy | Giovanni Brees";
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', 'How Giovanni Brees collects, uses, and protects personal data on giovannibrees.com.');
+    let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = 'https://giovannibrees.com/privacy';
+  }, []);
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <Navbar />

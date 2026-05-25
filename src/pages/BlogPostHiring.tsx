@@ -13,7 +13,7 @@ const BlogPostHiring = () => {
     // Meta description
     const metaDescription = document.querySelector('meta[name="description"]') || document.createElement('meta');
     metaDescription.setAttribute('name', 'description');
-    metaDescription.setAttribute('content', 'A hard lesson in hiring: why "B players" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.');
+    metaDescription.setAttribute('content', 'Why B players secretly cost more, how A players change your company, and the framework I use to hire and fire now.');
     if (!document.querySelector('meta[name="description"]')) {
       document.head.appendChild(metaDescription);
     }
@@ -44,7 +44,7 @@ const BlogPostHiring = () => {
 
     const ogDescription = document.querySelector('meta[property="og:description"]') || document.createElement('meta');
     ogDescription.setAttribute('property', 'og:description');
-    ogDescription.setAttribute('content', 'A hard lesson in hiring: why "B players" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.');
+    ogDescription.setAttribute('content', 'Why B players secretly cost more, how A players change your company, and the framework I use to hire and fire now.');
     if (!document.querySelector('meta[property="og:description"]')) {
       document.head.appendChild(ogDescription);
     }
@@ -94,7 +94,7 @@ const BlogPostHiring = () => {
 
     const twitterDescription = document.querySelector('meta[name="twitter:description"]') || document.createElement('meta');
     twitterDescription.setAttribute('name', 'twitter:description');
-    twitterDescription.setAttribute('content', 'A hard lesson in hiring: why "B players" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.');
+    twitterDescription.setAttribute('content', 'Why B players secretly cost more, how A players change your company, and the framework I use to hire and fire now.');
     if (!document.querySelector('meta[name="twitter:description"]')) {
       document.head.appendChild(twitterDescription);
     }

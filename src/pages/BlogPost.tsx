@@ -8,7 +8,7 @@ import { Clock, Calendar, User } from "lucide-react";
 const BlogPost = () => {
   useEffect(() => {
     // Set meta tags for SEO
-    document.title = "I Lost Everything. Twice. Here's How I Rebuilt It All – Giovanni Brees";
+    document.title = "I Lost Everything Twice. How I Rebuilt | Giovanni Brees";
     
     const metaDescription = document.querySelector('meta[name="description"]') || document.createElement('meta');
     metaDescription.setAttribute('name', 'description');
@@ -35,7 +35,7 @@ const BlogPost = () => {
     // Set Open Graph tags
     const ogTitle = document.querySelector('meta[property="og:title"]') || document.createElement('meta');
     ogTitle.setAttribute('property', 'og:title');
-    ogTitle.setAttribute('content', 'I Lost Everything. Twice. Here\'s How I Rebuilt It All – Giovanni Brees');
+    ogTitle.setAttribute('content', 'I Lost Everything Twice. How I Rebuilt | Giovanni Brees');
     if (!document.querySelector('meta[property="og:title"]')) {
       document.head.appendChild(ogTitle);
     }
@@ -72,7 +72,7 @@ const BlogPost = () => {
 
     const twitterTitle = document.querySelector('meta[name="twitter:title"]') || document.createElement('meta');
     twitterTitle.setAttribute('name', 'twitter:title');
-    twitterTitle.setAttribute('content', 'I Lost Everything. Twice. Here\'s How I Rebuilt It All – Giovanni Brees');
+    twitterTitle.setAttribute('content', 'I Lost Everything Twice. How I Rebuilt | Giovanni Brees');
     if (!document.querySelector('meta[name="twitter:title"]')) {
       document.head.appendChild(twitterTitle);
     }

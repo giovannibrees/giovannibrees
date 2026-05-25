@@ -1,8 +1,21 @@
 
+import { useEffect } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
 const CookiePolicy = () => {
+  useEffect(() => {
+    document.title = "Cookie Policy | Giovanni Brees";
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', 'How giovannibrees.com uses cookies and similar tracking technologies, and the choices available to you.');
+    let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = 'https://giovannibrees.com/cookies';
+  }, []);
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Navbar />

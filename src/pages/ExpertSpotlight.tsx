@@ -14,7 +14,7 @@ const ExpertSpotlight = () => {
     const ogImageUrl = "https://giovannibrees.com/lovable-uploads/b1a5eac0-185d-45fc-9739-28b7b67ba00b.png";
 
     // Update page title and meta
-    document.title = "SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees";
+    document.title = "SaaS AI Launch Framework | Giovanni Brees";
     
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
@@ -32,7 +32,7 @@ const ExpertSpotlight = () => {
 
     // Open Graph tags
     const ogTags = [
-      { property: 'og:title', content: 'SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees' },
+      { property: 'og:title', content: 'SaaS AI Launch Framework | Giovanni Brees' },
       { property: 'og:description', content: 'The framework used to scale Meet Oscar to $45,000 MRR in 60 days using validation funnels, rapid landing page testing, and value-first growth loops.' },
       { property: 'og:url', content: baseUrl },
       { property: 'og:type', content: 'article' },
@@ -53,7 +53,7 @@ const ExpertSpotlight = () => {
     // Twitter tags
     const twitterTags = [
       { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: 'SaaS AI Mastery: How I Scaled to $45k MRR Without Writing a Single Line of Code | Giovanni Brees' },
+      { name: 'twitter:title', content: 'SaaS AI Launch Framework | Giovanni Brees' },
       { name: 'twitter:description', content: 'The framework used to scale Meet Oscar to $45,000 MRR in 60 days using validation funnels, rapid landing page testing, and value-first growth loops.' },
       { name: 'twitter:image', content: ogImageUrl }
     ];

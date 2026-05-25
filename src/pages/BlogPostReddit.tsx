@@ -8,12 +8,12 @@ import { Calendar, User } from "lucide-react";
 const BlogPostReddit = () => {
   useEffect(() => {
     // Title
-    document.title = "How We Made $32,605/Month Using Only Reddit Comments | Giovanni Brees";
+    document.title = "$32K/Month with Reddit Comments | Giovanni Brees";
     
     // Meta description
     const metaDescription = document.querySelector('meta[name="description"]') || document.createElement('meta');
     metaDescription.setAttribute('name', 'description');
-    metaDescription.setAttribute('content', 'A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.');
+    metaDescription.setAttribute('content', 'How we found high-intent Reddit threads, wrote helpful replies, and turned organic comments into $32,605/month without paid ads.');
     if (!document.querySelector('meta[name="description"]')) {
       document.head.appendChild(metaDescription);
     }
@@ -37,14 +37,14 @@ const BlogPostReddit = () => {
     // Open Graph tags
     const ogTitle = document.querySelector('meta[property="og:title"]') || document.createElement('meta');
     ogTitle.setAttribute('property', 'og:title');
-    ogTitle.setAttribute('content', 'How We Made $32,605/Month Using Only Reddit Comments | Giovanni Brees');
+    ogTitle.setAttribute('content', '$32K/Month with Reddit Comments | Giovanni Brees');
     if (!document.querySelector('meta[property="og:title"]')) {
       document.head.appendChild(ogTitle);
     }
 
     const ogDescription = document.querySelector('meta[property="og:description"]') || document.createElement('meta');
     ogDescription.setAttribute('property', 'og:description');
-    ogDescription.setAttribute('content', 'A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.');
+    ogDescription.setAttribute('content', 'How we found high-intent Reddit threads, wrote helpful replies, and turned organic comments into $32,605/month without paid ads.');
     if (!document.querySelector('meta[property="og:description"]')) {
       document.head.appendChild(ogDescription);
     }
@@ -87,14 +87,14 @@ const BlogPostReddit = () => {
 
     const twitterTitle = document.querySelector('meta[name="twitter:title"]') || document.createElement('meta');
     twitterTitle.setAttribute('name', 'twitter:title');
-    twitterTitle.setAttribute('content', 'How We Made $32,605/Month Using Only Reddit Comments | Giovanni Brees');
+    twitterTitle.setAttribute('content', '$32K/Month with Reddit Comments | Giovanni Brees');
     if (!document.querySelector('meta[name="twitter:title"]')) {
       document.head.appendChild(twitterTitle);
     }
 
     const twitterDescription = document.querySelector('meta[name="twitter:description"]') || document.createElement('meta');
     twitterDescription.setAttribute('name', 'twitter:description');
-    twitterDescription.setAttribute('content', 'A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.');
+    twitterDescription.setAttribute('content', 'How we found high-intent Reddit threads, wrote helpful replies, and turned organic comments into $32,605/month without paid ads.');
     if (!document.querySelector('meta[name="twitter:description"]')) {
       document.head.appendChild(twitterDescription);
     }

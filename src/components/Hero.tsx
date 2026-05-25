@@ -46,6 +46,8 @@ const Hero = () => {
               <img 
                 src={giovanniMobile} 
                 alt="Giovanni Brees"
+                fetchPriority="high"
+                decoding="async"
                 className="w-56 h-auto"
               />
             </div>

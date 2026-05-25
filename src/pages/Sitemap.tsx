@@ -15,7 +15,7 @@ const Sitemap = () => {
     // Update meta description
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Explore all pages and resources available on Giovanni Brees' website - from product strategy and growth consulting to professional profiles and policies.");
+      metaDescription.setAttribute("content", "Browse all pages on Giovanni Brees' site — strategy, growth consulting, blog posts, and policies.");
     }
     
     // Update canonical URL

@@ -1,0 +1,25 @@
+# Giovanni Brees
+
+> Founder, product launch expert, and growth strategist helping entrepreneurs bring ideas to market and scale brands into sustained, profitable growth.
+
+Giovanni Brees has raised $500M+ in crowdfunding and product launches and driven $1B+ across e-commerce and SaaS. He now runs multiple companies with zero full-time staff using AI agent systems.
+
+## Pages
+
+- [Home](/): Overview of Giovanni Brees, his work, and approach to building businesses.
+- [Blog](/blog): Essays on SaaS validation, growth strategy, team building, and founder lessons.
+- [SaaS AI Launch Framework](/saas-ai-launch-framework): The framework used to scale Meet Oscar to $45k MRR in 60 days.
+- [Book a Call](/book-a-call): Talk to Giovanni's AI assistant about product strategy, AI systems, and growth.
+- [Find Me](/find-me): Where to connect with Giovanni across social and professional networks.
+
+## Blog
+
+- [I Lost Everything Twice](/blog/giovanni-brees-lost-everything-twice): Failures, lessons, and the comeback that shaped Giovanni's approach.
+- [$32K/Month with Reddit Comments](/blog/reddit-strategy-32k-month): A Reddit comment marketing case study without paid ads.
+- [Why I Stopped Hiring Cheap](/blog/why-i-stopped-hiring-cheap): The hidden cost of budget talent and the case for A players.
+
+## Optional
+
+- [Privacy Policy](/privacy)
+- [Cookie Policy](/cookies)
+- [Sitemap](/sitemap)

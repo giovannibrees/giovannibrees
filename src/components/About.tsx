@@ -12,7 +12,7 @@ const About = () => {
           </h2>
           <div className="space-y-5">
             <p className="text-[20px] sm:text-[21px] leading-[1.65] text-ink max-w-[640px]">
-              I'm Giovanni Brees - Serial founder and product strategist, building one of the most unconventional business portfolios.
+              I'm Giovanni Brees - Serial founder and product strategist, and the person building one of the most unconventional business portfolios.
             </p>
             <p className="text-[18px] sm:text-[19px] leading-[1.65] text-ink-soft max-w-[640px]">
               Two decades of product launches &amp; validations, running agencies, and helping founders raise half a billion dollars gave me one clear insight: the bottleneck is always the same. People. Time. Overhead. So I rebuilt everything.

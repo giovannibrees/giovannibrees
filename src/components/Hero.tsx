@@ -20,8 +20,8 @@ const Hero = () => {
     <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-8 bg-[#1c2028] md:bg-background relative overflow-hidden">
       {/* Hero background with Giovanni on the right - desktop only */}
       <div 
-        className="hidden md:block absolute inset-0 bg-cover bg-no-repeat"
-        style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: '75% top' }}
+        className="hidden md:block absolute inset-0 bg-no-repeat"
+        style={{ backgroundImage: `url(${heroImage})`, backgroundSize: 'auto 72%', backgroundPosition: '88% bottom' }}
       ></div>
 
       {/* Soft ambient glow + gradient overlay for text readability on left */}

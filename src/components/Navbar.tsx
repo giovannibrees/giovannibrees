@@ -30,11 +30,11 @@ const Navbar = () => {
   return (
     <nav 
       ref={navRef}
-      className="bg-background/80 backdrop-blur-md border-b border-white/10 w-full fixed top-0 z-50 opacity-0 transition-opacity"
+      className="w-full fixed top-0 z-50 opacity-0 transition-opacity bg-gradient-to-b from-background/85 via-background/40 to-transparent backdrop-blur-sm"
       style={{ transition: "opacity 0.1s" }}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between h-16 items-center">
+      <div className="max-w-[1320px] mx-auto px-6 sm:px-10 lg:px-12">
+        <div className="flex justify-between h-[78px] items-center">
           <div className="flex-shrink-0 flex items-center">
             <Link to="/" className="flex items-center">
               <Logo />
@@ -42,17 +42,20 @@ const Navbar = () => {
           </div>
           
           {/* Desktop Navigation */}
-          <div className="hidden sm:flex items-center gap-6">
-            <Link to="/saas-ai-launch-framework" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              SaaS AI Framework
-            </Link>
-            <Link to="/blog" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Blog
-            </Link>
-            <Link to="/signin">
-              <Button className="bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
-                Sign in
-              </Button>
+          <div className="hidden sm:flex items-center gap-9">
+            <div className="flex items-center gap-9 text-[15px] font-medium text-ink">
+              <Link to="/saas-ai-launch-framework" className="transition-colors hover:text-highlight">
+                SaaS AI Framework
+              </Link>
+              <Link to="/blog" className="transition-colors hover:text-highlight">
+                Blog
+              </Link>
+            </div>
+            <Link
+              to="/signin"
+              className="bg-highlight hover:bg-[#ffc54d] text-background px-[22px] py-[10px] rounded-full text-[14.5px] font-semibold tracking-[-0.005em] transition-all hover:-translate-y-px"
+            >
+              Sign in
             </Link>
           </div>
 
@@ -69,24 +72,24 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <div className="sm:hidden bg-background border-t border-white/10">
+        <div className="sm:hidden bg-background border-t border-hairline">
           <div className="px-4 py-4 space-y-4">
             <Link 
               to="/saas-ai-launch-framework" 
-              className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
+              className="block text-[15px] font-medium text-ink hover:text-highlight transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >
               SaaS AI Framework
             </Link>
             <Link 
               to="/blog" 
-              className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-2"
+              className="block text-[15px] font-medium text-ink hover:text-highlight transition-colors py-2"
               onClick={() => setIsMenuOpen(false)}
             >
               Blog
             </Link>
             <Link to="/signin" onClick={() => setIsMenuOpen(false)}>
-              <Button className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-medium">
+              <Button className="w-full bg-highlight hover:bg-[#ffc54d] text-background font-semibold rounded-full">
                 Sign in
               </Button>
             </Link>

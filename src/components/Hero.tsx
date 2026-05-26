@@ -1,5 +1,3 @@
-import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
 import heroImage from "@/assets/giovanni-final.png";
 import giovanniMobile from "@/assets/giovanni-dark-bg.png";
 
@@ -25,19 +23,28 @@ const Hero = () => {
         className="hidden md:block absolute inset-0 bg-cover bg-no-repeat"
         style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: '75% top' }}
       ></div>
-      
-      {/* Gradient overlay for text readability on left */}
-      <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
 
-      <div className="container max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
-        <article className="space-y-5 md:space-y-6 px-2">
+      {/* Soft ambient glow + gradient overlay for text readability on left */}
+      <div className="hidden md:block absolute inset-0 pointer-events-none"
+        style={{
+          background:
+            'radial-gradient(45% 60% at 75% 55%, rgba(245,180,23,0.06), transparent 65%), radial-gradient(60% 70% at 78% 80%, rgba(255,255,255,0.025), transparent 70%)',
+        }}
+      ></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-transparent"></div>
+
+      <div className="container max-w-[1320px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
+        <article className="space-y-7 md:space-y-8 px-2 md:pl-[3vw]">
           {/* Eyebrow */}
-          <p className="text-sm sm:text-base text-highlight font-medium animate-fade-in">
+          <p className="text-[15px] font-semibold text-highlight tracking-[-0.005em] animate-fade-in">
             Founder and product strategist
           </p>
 
           <header>
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight animate-fade-in" style={{ animationDelay: '0.1s' }}>
+            <h1
+              className="font-sans text-[44px] sm:text-[56px] md:text-[64px] lg:text-[80px] font-extrabold text-ink leading-[1.02] tracking-[-0.035em] text-balance animate-fade-in"
+              style={{ animationDelay: '0.1s' }}
+            >
               I build businesses that run themselves.
             </h1>
             
@@ -54,22 +61,22 @@ const Hero = () => {
           </header>
 
           {/* Subheadline */}
-          <p className="text-lg sm:text-xl text-white/90 max-w-xl animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            $500M+ raised in crowdfunding and product launches. $1B+ across e-commerce and SaaS. Today I run multiple companies with zero full-time staff - using AI agent systems that execute while I focus on what matters.
+          <p className="text-[18px] sm:text-[18.5px] leading-[1.6] text-ink-soft max-w-[540px] animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <b className="text-ink font-semibold whitespace-nowrap">$500M+</b> raised in crowdfunding and product launches. <b className="text-ink font-semibold whitespace-nowrap">$1B+</b> across e-commerce and SaaS. Today I run multiple companies with zero full-time staff - using AI agent systems that execute while I focus on what matters.
           </p>
           
           {/* CTAs */}
-          <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2 animate-fade-in" style={{ animationDelay: '0.3s' }}>
-            <Button
+          <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-5 pt-2 animate-fade-in" style={{ animationDelay: '0.3s' }}>
+            <button
               onClick={scrollToBuilding}
-              className="px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg bg-white text-black hover:bg-white/90 flex items-center gap-2 hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
+              className="group inline-flex items-center gap-2 hover:gap-3 transition-all bg-ink text-background hover:bg-white px-6 py-[13px] rounded-full text-[15.5px] font-semibold tracking-[-0.005em]"
             >
               <span>See what I'm building</span>
-              <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
-            </Button>
+              <span aria-hidden>→</span>
+            </button>
             <button 
               onClick={scrollToAbout}
-              className="text-white/80 hover:text-white underline underline-offset-4 text-base sm:text-lg transition-colors whitespace-nowrap"
+              className="text-ink hover:text-highlight border-b border-ink hover:border-highlight pb-[2px] text-[15.5px] font-semibold tracking-[-0.005em] transition-colors whitespace-nowrap"
             >
               Read my story
             </button>

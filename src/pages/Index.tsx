@@ -10,7 +10,7 @@ import CookieBanner from "@/components/CookieBanner";
 
 const Index = () => {
   return (
-    <main className="relative w-full overflow-x-hidden pt-16"> {/* Added pt-16 for navbar space */}
+    <main className="relative w-full overflow-x-hidden">
       <Navbar />
       <Hero />
       <About />

@@ -26,43 +26,43 @@ const Newsletter = () => {
   };
 
   return (
-    <section className="py-24 bg-background relative overflow-hidden">
-      <div className="max-w-3xl mx-auto px-4 relative z-10">
-        <div className="relative rounded-3xl p-[1px] bg-gradient-to-br from-highlight/60 via-white/10 to-accent/40 shadow-[0_20px_80px_-20px_hsl(var(--highlight)/0.35)]">
-          {/* Glow */}
-          <div className="absolute -inset-12 bg-highlight/10 blur-3xl rounded-full pointer-events-none -z-10"></div>
-          <div className="rounded-3xl bg-background/95 backdrop-blur-xl px-6 sm:px-12 py-12 sm:py-14 text-center space-y-6">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-highlight/40 bg-highlight/10 text-highlight text-xs font-semibold uppercase tracking-wider">
-              <span className="w-1.5 h-1.5 rounded-full bg-highlight animate-pulse"></span>
+    <section className="py-24 sm:py-32 bg-background border-t border-hairline">
+      <div className="max-w-[1320px] mx-auto px-6 sm:px-10 lg:px-12">
+        <div className="bg-surface-soft border border-hairline rounded-3xl p-10 sm:p-16 grid grid-cols-1 md:grid-cols-[1.1fr_1fr] gap-10 md:gap-16 items-center">
+          <div>
+            <div className="text-[14px] font-semibold tracking-[0.02em] uppercase text-highlight mb-3">
               Free newsletter
-            </span>
-            <h2 className="text-4xl md:text-5xl font-bold text-white">
+            </div>
+            <h2 className="font-sans text-[36px] sm:text-[44px] lg:text-[56px] font-bold text-ink leading-none tracking-[-0.035em] mb-5">
               The Zero-Employee Playbook
             </h2>
-            <p className="text-lg md:text-xl text-white/70 leading-relaxed max-w-2xl mx-auto">
+            <p className="text-[17px] leading-[1.65] text-ink-soft max-w-[460px] m-0">
               The latest on AI, AI agents, automation, and what's actually working in building companies without staff. No theory. No recycled content. Written by someone doing it.
             </p>
+          </div>
+          <div>
             <form
               onSubmit={onSubmit}
-              className="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto pt-2"
+              className="flex items-center gap-1.5 bg-background border border-hairline-strong focus-within:border-highlight rounded-full p-1.5 transition-colors"
             >
-              <Input
+              <input
                 type="email"
                 placeholder="you@example.com"
+                aria-label="Email address"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="bg-white/5 border-white/10 text-white h-12"
+                className="flex-1 bg-transparent border-0 outline-none px-4 py-3 text-[15px] text-ink placeholder:text-ink-mute"
               />
-              <Button
+              <button
                 type="submit"
                 disabled={submitting}
-                className="h-12 px-6 bg-highlight hover:bg-highlight/90 text-black font-semibold"
+                className="bg-ink hover:bg-white text-background px-5 py-3 rounded-full text-[14.5px] font-semibold transition-colors disabled:opacity-60"
               >
-                {submitting ? "Subscribing..." : "Subscribe free"}
-              </Button>
+                {submitting ? "..." : "Subscribe free"}
+              </button>
             </form>
-            <p className="text-xs text-white/40 pt-1">No spam. Unsubscribe anytime.</p>
+            <p className="text-[13px] text-ink-mute mt-4 ml-1">No spam. Unsubscribe anytime.</p>
           </div>
         </div>
       </div>

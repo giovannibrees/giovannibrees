@@ -21,7 +21,7 @@ const Hero = () => {
       {/* Hero background with Giovanni on the right - desktop only */}
       <div 
         className="hidden md:block absolute inset-0 bg-cover bg-no-repeat"
-        style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: '75% top' }}
+        style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: '75% 120px' }}
       ></div>
 
       {/* Soft ambient glow + gradient overlay for text readability on left */}

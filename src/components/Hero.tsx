@@ -55,8 +55,13 @@ const Hero = () => {
                 alt="Giovanni Brees"
                 fetchPriority="high"
                 decoding="async"
-                className="w-64 h-auto mix-blend-normal"
-                style={{ background: 'transparent' }}
+                className="w-64 h-auto"
+                style={{
+                  WebkitMaskImage:
+                    'radial-gradient(ellipse 70% 80% at 50% 45%, #000 55%, transparent 100%)',
+                  maskImage:
+                    'radial-gradient(ellipse 70% 80% at 50% 45%, #000 55%, transparent 100%)',
+                }}
               />
             </div>
           </header>

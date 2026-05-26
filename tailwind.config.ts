@@ -19,30 +19,46 @@ export default {
     },
     extend: {
       fontFamily: {
-        'logo': ['Playfair Display', 'serif'],
-        'outfit': ['Outfit', 'sans-serif'],
+        sans: ['Switzer', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        serif: ['Sentient', 'ui-serif', 'Georgia', 'serif'],
+        'logo': ['Sentient', 'serif'],
       },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
-        background: "#0F1115",
-        foreground: "#FFFFFF",
+        background: "#0a0a0a",
+        foreground: "#f5f4f0",
+        ink: {
+          DEFAULT: "#f5f4f0",
+          soft: "#b0aea7",
+          mute: "#6e6c66",
+        },
+        surface: {
+          DEFAULT: "#0a0a0a",
+          soft: "#131313",
+          elev: "#1a1a1a",
+        },
+        hairline: {
+          DEFAULT: "rgba(245,244,240,0.10)",
+          strong: "rgba(245,244,240,0.20)",
+        },
         primary: {
           DEFAULT: "#141413",
-          foreground: "#FFFFFF",
+          foreground: "#f5f4f0",
         },
         secondary: {
           DEFAULT: "#E6E4DD",
           foreground: "#141413",
         },
         accent: {
-          DEFAULT: "#8989DE",
-          foreground: "#FFFFFF",
+          DEFAULT: "#f5b417",
+          foreground: "#0a0a0a",
         },
         highlight: {
-          DEFAULT: "#F59E0B",
-          foreground: "#000000",
+          DEFAULT: "#f5b417",
+          foreground: "#0a0a0a",
+          hi: "#ffc54d",
         },
         muted: {
           DEFAULT: "#828179",

@@ -36,7 +36,7 @@ const Hero = () => {
       <div className="container max-w-[1320px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
         <article className="space-y-7 md:space-y-8 px-2 md:pl-[3vw]">
           {/* Eyebrow */}
-          <p className="text-[15px] font-semibold text-highlight tracking-[-0.005em] animate-fade-in">
+          <p className="hidden md:block text-[15px] font-semibold text-highlight tracking-[-0.005em] animate-fade-in">
             Founder and product strategist
           </p>
 
@@ -55,7 +55,8 @@ const Hero = () => {
                 alt="Giovanni Brees"
                 fetchPriority="high"
                 decoding="async"
-                className="w-56 h-auto"
+                className="w-64 h-auto mix-blend-normal"
+                style={{ background: 'transparent' }}
               />
             </div>
           </header>

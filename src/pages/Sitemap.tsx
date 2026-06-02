@@ -44,6 +44,7 @@ const Sitemap = () => {
 
   const blogPosts = [
     { title: "SaaS AI Launch Framework", path: "/saas-ai-launch-framework", description: "How I scaled Meet Oscar to $45k MRR in 60 days without writing a single line of code." },
+    { title: "AI Becomes Useful When You Give It Context", path: "/blog/ai-becomes-useful-when-you-give-it-context", description: "Why context — not smarter models — unlocks AI, and the three connections every founder should make first." },
     { title: "I lost everything twice", path: "/blog/giovanni-brees-lost-everything-twice", description: "The entrepreneurial journey of Giovanni Brees through failures and successes." },
     { title: "Reddit Strategy: $32K/Month", path: "/blog/reddit-strategy-32k-month", description: "How we used Reddit to generate $32,605 per month with strategic marketing." },
     { title: "Why I Stopped Hiring Cheap", path: "/blog/why-i-stopped-hiring-cheap", description: "The hidden costs of budget talent and why investing in A-players changed everything." },

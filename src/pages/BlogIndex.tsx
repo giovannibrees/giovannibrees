@@ -16,21 +16,21 @@ const blogPosts = [
     slug: "/blog/giovanni-brees-lost-everything-twice",
     title: "I Lost Everything Twice. Here's What I Learned.",
     description: "A raw look at the failures, lessons, and comebacks that shaped my approach to building products and companies.",
-    date: "September 24, 2025",
+    date: "January 15, 2025",
     category: "Founder Story"
   },
   {
     slug: "/blog/reddit-strategy-32k-month",
     title: "How We Made $32,605/Month with a $3.5K Tool, Using Only Reddit Comments",
     description: "A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.",
-    date: "September 5, 2025",
+    date: "August 5, 2025",
     category: "Marketing Strategy"
   },
   {
     slug: "/blog/why-i-stopped-hiring-cheap",
     title: "Why I Stopped Hiring Cheap",
     description: "The hidden costs of budget talent and why investing in A-players changed everything about how I build teams.",
-    date: "January 29, 2025",
+    date: "December 15, 2026",
     category: "Team Building"
   }
 ];

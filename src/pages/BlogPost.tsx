@@ -126,7 +126,7 @@ const BlogPost = () => {
           "url": "https://www.giovannibrees.com/logo.png"
         }
       },
-      "datePublished": "2025-08-07",
+      "datePublished": "2025-01-15",
       "url": "https://www.giovannibrees.com/blog/giovanni-brees-lost-everything-twice"
     });
     if (!document.querySelector('script[type="application/ld+json"]')) {
@@ -159,7 +159,7 @@ const BlogPost = () => {
             </div>
             <div className="flex items-center gap-2">
               <Calendar className="w-4 h-4" />
-              <span>March 10, 2025</span>
+              <span>January 15, 2025</span>
             </div>
           </div>
 

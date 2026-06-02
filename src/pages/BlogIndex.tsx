@@ -30,7 +30,7 @@ const blogPosts = [
     slug: "/blog/why-i-stopped-hiring-cheap",
     title: "Why I Stopped Hiring Cheap",
     description: "The hidden costs of budget talent and why investing in A-players changed everything about how I build teams.",
-    date: "December 15, 2026",
+    date: "December 15, 2025",
     category: "Team Building"
   }
 ];

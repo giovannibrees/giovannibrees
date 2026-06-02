@@ -17,6 +17,7 @@ Giovanni Brees has raised $500M+ in crowdfunding and product launches and driven
 - [I Lost Everything Twice](/blog/giovanni-brees-lost-everything-twice): Failures, lessons, and the comeback that shaped Giovanni's approach.
 - [$32K/Month with Reddit Comments](/blog/reddit-strategy-32k-month): A Reddit comment marketing case study without paid ads.
 - [Why I Stopped Hiring Cheap](/blog/why-i-stopped-hiring-cheap): The hidden cost of budget talent and the case for A players.
+- [AI Becomes Useful When You Give It Context](/blog/ai-becomes-useful-when-you-give-it-context): Why context — not smarter models — unlocks AI, and the three connections every founder should make first.
 
 ## Optional
 

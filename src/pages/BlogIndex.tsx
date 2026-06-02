@@ -6,6 +6,13 @@ import { ArrowRight } from "lucide-react";
 
 const blogPosts = [
   {
+    slug: "/blog/ai-becomes-useful-when-you-give-it-context",
+    title: "AI Becomes Useful When You Give It Context",
+    description: "I built a SaaS around Inbox Zero, then burned out on it. Here's what finally fixed the hum — and the three places every business owner should connect AI first.",
+    date: "June 2, 2026",
+    category: "AI & Operations"
+  },
+  {
     slug: "/blog/giovanni-brees-lost-everything-twice",
     title: "I Lost Everything Twice. Here's What I Learned.",
     description: "A raw look at the failures, lessons, and comebacks that shaped my approach to building products and companies.",

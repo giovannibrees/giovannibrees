@@ -117,8 +117,8 @@ const BlogPostHiring = () => {
       },
       "headline": "Why I Stopped Hiring Cheap",
       "description": "A hard lesson in hiring: why \"B players\" secretly cost more, how A players change your company, and the framework I use to hire (and fire) now.",
-      "datePublished": "2026-12-15",
-      "dateModified": "2026-12-15",
+      "datePublished": "2025-12-15",
+      "dateModified": "2025-12-15",
       "author": {
         "@type": "Person",
         "name": "Giovanni Brees",
@@ -190,7 +190,7 @@ const BlogPostHiring = () => {
             </div>
             <div className="flex items-center gap-2">
               <Calendar className="w-4 h-4" />
-              <span>December 15, 2026</span>
+              <span>December 15, 2025</span>
             </div>
           </div>
 

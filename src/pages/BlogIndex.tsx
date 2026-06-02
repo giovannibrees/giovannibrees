@@ -89,30 +89,32 @@ const BlogIndex = () => {
           </p>
           
           <div className="space-y-8">
-            {blogPosts.map((post) => (
-              <article 
-                key={post.slug}
-                className="group border border-white/10 rounded-xl p-6 hover:border-highlight/50 transition-colors"
-              >
-                <Link to={post.slug} className="block">
-                  <div className="flex items-center gap-3 mb-3">
-                    <span className="text-xs font-medium px-3 py-1 rounded-full bg-highlight/10 text-highlight">
-                      {post.category}
+            {[...blogPosts]
+              .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+              .map((post) => (
+                <article
+                  key={post.slug}
+                  className="group border border-white/10 rounded-xl p-6 hover:border-highlight/50 transition-colors"
+                >
+                  <Link to={post.slug} className="block">
+                    <div className="flex items-center gap-3 mb-3">
+                      <span className="text-xs font-medium px-3 py-1 rounded-full bg-highlight/10 text-highlight">
+                        {post.category}
+                      </span>
+                      <span className="text-sm text-muted-foreground">{post.date}</span>
+                    </div>
+                    <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-2 group-hover:text-highlight transition-colors">
+                      {post.title}
+                    </h2>
+                    <p className="text-muted-foreground mb-4">
+                      {post.description}
+                    </p>
+                    <span className="inline-flex items-center text-highlight font-medium text-sm group-hover:gap-2 transition-all">
+                      Read article <ArrowRight className="ml-1 w-4 h-4" />
                     </span>
-                    <span className="text-sm text-muted-foreground">{post.date}</span>
-                  </div>
-                  <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-2 group-hover:text-highlight transition-colors">
-                    {post.title}
-                  </h2>
-                  <p className="text-muted-foreground mb-4">
-                    {post.description}
-                  </p>
-                  <span className="inline-flex items-center text-highlight font-medium text-sm group-hover:gap-2 transition-all">
-                    Read article <ArrowRight className="ml-1 w-4 h-4" />
-                  </span>
-                </Link>
-              </article>
-            ))}
+                  </Link>
+                </article>
+              ))}
           </div>
         </div>
       </section>

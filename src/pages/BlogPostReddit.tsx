@@ -117,8 +117,8 @@ const BlogPostReddit = () => {
       },
       "headline": "How We Made $32,605/Month with a $3.5K Tool, Using Only Reddit Comments",
       "description": "A Reddit comment marketing case study: how we found high-intent threads, wrote helpful replies, tracked winners, and turned it into $32,605/month without paid ads.",
-      "datePublished": "2025-09-05",
-      "dateModified": "2025-09-05",
+      "datePublished": "2025-08-05",
+      "dateModified": "2025-08-05",
       "author": {
         "@type": "Person",
         "name": "Giovanni Brees",
@@ -198,7 +198,7 @@ const BlogPostReddit = () => {
             </div>
             <div className="flex items-center gap-2">
               <Calendar className="w-4 h-4" />
-              <span>September 5, 2025</span>
+              <span>August 5, 2025</span>
             </div>
           </div>
 

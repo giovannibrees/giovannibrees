@@ -1,8 +1,3 @@
-import {
-  ArrowRight,
-  ExternalLink,
-} from "lucide-react";
-
 const Features = () => {
   const features = [
     {
@@ -10,14 +5,12 @@ const Features = () => {
       description:
         "AI citation monitoring for B2B companies. Helping brands get found by ChatGPT and Perplexity - not just Google. Fully agent-operated.",
       cta: "Visit",
-      href: "https://citeengine.com",
     },
     {
       title: "ClawRize",
       description:
         "AI automation for small businesses. Outreach, follow-up, and operations - running autonomously from day one.",
       cta: "Visit",
-      href: "https://clawrize.com",
     },
     {
       title: "KentoHQ",
@@ -41,13 +34,10 @@ const Features = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-hairline border-y border-hairline">
-          {features.map((feature) => (
-            <a
-              key={feature.title}
-              href={feature.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-background hover:bg-surface-soft transition-colors p-9 flex flex-col gap-5 min-h-[320px] group"
+          {features.map((feature, index) => (
+            <article
+              key={index}
+              className="bg-background hover:bg-surface-soft transition-colors p-9 flex flex-col gap-5 min-h-[320px]"
             >
               <h3 className="font-sans text-[32px] font-bold text-ink tracking-[-0.025em] leading-none m-0">
                 {feature.title}
@@ -56,12 +46,24 @@ const Features = () => {
                 {feature.description}
               </p>
               <div className="pt-4 border-t border-hairline">
-                <span className="inline-flex items-center gap-2 text-highlight group-hover:text-[#ffc54d] text-[15px] font-semibold transition-colors">
-                  <span>{feature.cta}</span>
-                  <ExternalLink className="w-4 h-4" aria-hidden="true" />
-                </span>
+                {feature.href ? (
+                  <a
+                    href={feature.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-2 hover:gap-3 transition-all text-highlight hover:text-[#ffc54d] text-[15px] font-semibold"
+                  >
+                    <span>{feature.cta}</span>
+                    <span aria-hidden>→</span>
+                  </a>
+                ) : (
+                  <span className="inline-flex items-center gap-2 text-highlight text-[15px] font-semibold">
+                    <span>{feature.cta}</span>
+                    <span aria-hidden>→</span>
+                  </span>
+                )}
               </div>
-            </a>
+            </article>
           ))}
         </div>
       </div>

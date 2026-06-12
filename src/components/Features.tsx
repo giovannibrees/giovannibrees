@@ -1,34 +1,4 @@
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { useState } from "react";
-import { supabase } from "@/integrations/supabase/client";
-import { toast } from "@/hooks/use-toast";
-
 const Features = () => {
-  const [showWaitlist, setShowWaitlist] = useState(false);
-  const [waitlistName, setWaitlistName] = useState("");
-  const [waitlistEmail, setWaitlistEmail] = useState("");
-  const [submitting, setSubmitting] = useState(false);
-
-  const submitWaitlist = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitting(true);
-    const { error } = await supabase.from('form_submissions').insert({
-      name: waitlistName,
-      email: waitlistEmail,
-      source_page: 'kentohq-waitlist',
-    });
-    setSubmitting(false);
-    if (error) {
-      toast({ title: "Something went wrong", description: error.message, variant: "destructive" });
-      return;
-    }
-    toast({ title: "You're on the list", description: "We'll be in touch with early access details." });
-    setWaitlistName("");
-    setWaitlistEmail("");
-    setShowWaitlist(false);
-  };
-
   const features = [
     {
       title: "CiteEngine",
@@ -46,7 +16,8 @@ const Features = () => {
       title: "KentoHQ",
       description:
         "Secure, managed AI agent infrastructure deployed directly into your business. Private development. Early access open.",
-      cta: "Join the waitlist",
+      cta: "Visit",
+      href: "https://kentohq.com",
     },
   ];
 
@@ -75,41 +46,16 @@ const Features = () => {
                 {feature.description}
               </p>
               <div className="pt-4 border-t border-hairline">
-                {feature.title === "KentoHQ" ? (
-                  !showWaitlist ? (
-                    <button
-                      onClick={() => setShowWaitlist(true)}
-                      className="group inline-flex items-center gap-2 hover:gap-3 transition-all text-highlight hover:text-[#ffc54d] text-[15px] font-semibold"
-                    >
-                      <span>Join the waitlist</span>
-                      <span aria-hidden>→</span>
-                    </button>
-                  ) : (
-                    <form onSubmit={submitWaitlist} className="space-y-3">
-                      <Input
-                        placeholder="Your name"
-                        value={waitlistName}
-                        onChange={(e) => setWaitlistName(e.target.value)}
-                        required
-                        className="bg-surface-soft border-hairline-strong text-ink"
-                      />
-                      <Input
-                        type="email"
-                        placeholder="Your email"
-                        value={waitlistEmail}
-                        onChange={(e) => setWaitlistEmail(e.target.value)}
-                        required
-                        className="bg-surface-soft border-hairline-strong text-ink"
-                      />
-                      <Button
-                        type="submit"
-                        disabled={submitting}
-                        className="w-full bg-highlight hover:bg-[#ffc54d] text-background font-semibold rounded-full"
-                      >
-                        {submitting ? "Joining..." : "Join the waitlist"}
-                      </Button>
-                    </form>
-                  )
+                {feature.href ? (
+                  <a
+                    href={feature.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-2 hover:gap-3 transition-all text-highlight hover:text-[#ffc54d] text-[15px] font-semibold"
+                  >
+                    <span>{feature.cta}</span>
+                    <span aria-hidden>→</span>
+                  </a>
                 ) : (
                   <span className="inline-flex items-center gap-2 text-highlight text-[15px] font-semibold">
                     <span>{feature.cta}</span>

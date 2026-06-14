@@ -17,7 +17,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-28 pb-8 md:py-8 bg-[#1c2028] md:bg-background relative overflow-hidden">
+    <section className="min-h-screen w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-28 pb-8 md:pt-24 md:pb-8 bg-[#1c2028] md:bg-background relative overflow-hidden">
       {/* Hero background with Giovanni on the right - desktop only */}
       <div 
         className="hidden md:block absolute inset-0 bg-cover bg-no-repeat"
@@ -35,11 +35,6 @@ const Hero = () => {
 
       <div className="container max-w-[1320px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center relative z-10">
         <article className="space-y-7 md:space-y-8 px-2 md:pl-[3vw]">
-          {/* Eyebrow */}
-          <p className="hidden md:block text-[15px] font-semibold text-highlight tracking-[-0.005em] animate-fade-in">
-            Founder and product strategist
-          </p>
-
           <header>
             <h1
               className="font-sans text-[44px] sm:text-[56px] md:text-[64px] lg:text-[80px] font-extrabold text-ink leading-[1.02] tracking-[-0.035em] text-balance animate-fade-in"

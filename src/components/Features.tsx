@@ -4,13 +4,15 @@ const Features = () => {
       title: "CiteEngine",
       description:
         "AI citation monitoring for B2B companies. Helping brands get found by ChatGPT and Perplexity - not just Google. Fully agent-operated.",
-      cta: "Visit",
+      cta: "Visit Us",
+      href: "https://citeengine.com/",
     },
     {
       title: "ClawRize",
       description:
         "AI automation for small businesses. Outreach, follow-up, and operations - running autonomously from day one.",
       cta: "Visit",
+      href: "https://www.clawrize.com/",
     },
     {
       title: "KentoHQ",

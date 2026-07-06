@@ -24,7 +24,7 @@ The operating model for one-person businesses built on AI agents - what to autom
 
 ## Elsewhere
 
-- [giovannibrees.com](https://giovannibrees.com) - personal site (this repository is its source)
+- [giovannibrees.com](https://giovannibrees.com) - personal site
 - [Medium](https://medium.com/@giovannibrees)
 - [LinkedIn](https://www.linkedin.com/in/giovannibrees/)
 

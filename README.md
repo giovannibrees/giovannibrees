@@ -1,71 +1,31 @@
-# Welcome to your GPT Engineer project
+# Giovanni Brees
 
-## Project info
+**Author of _The Zero-Employee Company_. I build one-person companies run by AI agents.**
 
-**URL**: https://run.gptengineer.app/projects/dedf1346-02b9-4baa-9273-6df78b702788/improve
+[![The Zero-Employee Company by Giovanni Brees](https://thezeroemployeecompany.com/assets/og-cover.jpg)](https://thezeroemployeecompany.com)
 
-## How can I edit this code?
+For fifteen years I helped founders bring products to market - more than **4,500 launches** and over **half a billion dollars raised**. Then I exited and built what came next around one rule: **no employees**. Today I run several companies on systems and a couple dozen AI agents I designed, wired together, and watch over myself.
 
-There are several ways of editing your application.
+## The book
 
-**Use GPT Engineer**
+_The Zero-Employee Company: What if scaling never meant another hire?_
 
-Simply visit the GPT Engineer project at [GPT Engineer](https://gptengineer.app/projects/dedf1346-02b9-4baa-9273-6df78b702788/improve) and start prompting.
+The operating model for one-person businesses built on AI agents - what to automate, what to delegate to agents, what to keep human, and the memory systems that let one operator compound what they know.
 
-Changes made via gptengineer.app will be committed automatically to this repo.
+- **Website:** [thezeroemployeecompany.com](https://thezeroemployeecompany.com)
+- **Get it on Amazon:** [amazon.com/dp/B0H72KCZ6Y](https://www.amazon.com/dp/B0H72KCZ6Y)
+- The book's website was built and deployed end to end by an AI agent - [see the repo](https://github.com/giovannibrees/The-Zero-Employee-Company)
 
-**Use your preferred IDE**
+## Ventures
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in the GPT Engineer UI.
+- [KentoHQ](https://kentohq.com)
+- [Meet Oscar](https://meetoscar.com)
+- [CiteEngine](https://citeengine.com)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Elsewhere
 
-Follow these steps:
+- [giovannibrees.com](https://giovannibrees.com) - personal site (this repository is its source)
+- [Medium](https://medium.com/@giovannibrees)
+- [LinkedIn](https://www.linkedin.com/in/giovannibrees/)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with .
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-All GPT Engineer projects can be deployed directly via the GPT Engineer app.
-
-Simply visit your project at [GPT Engineer](https://gptengineer.app/projects/dedf1346-02b9-4baa-9273-6df78b702788/improve) and click on Share -> Publish.
-
-## I want to use a custom domain - is that possible?
-
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.gptengineer.app/tips-tricks/custom-domain/)
+> "I'd rather be early to what's coming than on time for what's leaving."
